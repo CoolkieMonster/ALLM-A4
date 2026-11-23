@@ -1,10 +1,10 @@
 # Case Study 4: Answer Template — v1 (evidence-backed draft)
 
-**Student name(s):** [Fill in]
+**Student name(s):** [Xing]
 
-**Student number(s):** [Fill in]
+**Student number(s):** [s4707443]
 
-**Date:** [Fill in on submission]
+**Date:** [2026-11-24]
 
 **Models used:** Model A: **Gemini 3.1 Flash-Lite** (`gemini-3.1-flash-lite`) | Model B: **Qwen 3.5 9B** (`qwen3.5:9b-budget1024`)
 
