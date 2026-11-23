@@ -1,0 +1,3 @@
+run,model,llm_calls,successes,json_validation_failures,task_validation_retries,total_retries,terminal_fails,json_failure_attempts_per_100_calls
+E2_gemini_60min,gemini-3.1-flash-lite,875,874,0,0,0,0,0.0
+E2_qwen_60min,qwen3.5:9b-budget1024,1039,1038,0,0,0,0,0.0

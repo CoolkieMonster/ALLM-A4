@@ -1,0 +1,7 @@
+run,condition,agent,broad_blocks,broad_unique_activities,broad_max_minutes,broad_blocks_gt_90min,broad_meal_break_mentions,broad_total_schedule_minutes,detailed_blocks,detailed_unique_activities,detailed_max_minutes,detailed_blocks_gt_90min,detailed_meal_break_mentions,detailed_total_schedule_minutes,unique_observed_actions,conversations_involving_agent,utterances_by_agent,mean_valence,sd_valence,memory_count
+E4_originalplan_gemini_60min,originalplan,Bernard Lowe,16,16,60.0,0,2,1440.0,37,35,60.0,0,3,1440.0,10,3,7,0.06976744186046512,1.1831223588697772,43
+E4_originalplan_gemini_60min,originalplan,Dolores Abernathy,16,16,60.0,0,2,1440.0,42,40,60.0,0,4,1440.0,13,3,8,0.16071428571428573,3.132102318741349,56
+E4_originalplan_gemini_60min,originalplan,Maeve Millay,16,16,60.0,0,3,1440.0,40,38,60.0,0,10,1440.0,11,2,4,-0.5789473684210527,2.50146156107194,19
+E4_newplan_gemini_60min,newplan,Bernard Lowe,6,6,240.0,3,1,1440.0,26,25,240.0,2,2,1440.0,7,2,2,-0.058823529411764705,1.9193289268418179,17
+E4_newplan_gemini_60min,newplan,Dolores Abernathy,15,15,60.0,0,3,1440.0,37,35,60.0,0,5,1440.0,9,1,2,-0.4,2.4727081741050063,15
+E4_newplan_gemini_60min,newplan,Maeve Millay,16,16,60.0,0,3,1440.0,40,38,60.0,0,10,1440.0,10,1,1,-0.6,2.836272984824353,10
