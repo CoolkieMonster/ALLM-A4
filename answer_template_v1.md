@@ -1,14 +1,12 @@
-# Case Study 4: Answer Template — v1 (evidence-backed draft)
+# Case Study 4: Answer Template
 
-**Student name(s):** [Xing]
+**Student name(s):** [Xuzhang Zheng, Xing He]
 
-**Student number(s):** [s4707443]
+**Student number(s):** [s4414268, s4707443]
 
 **Date:** [2026-11-24]
 
 **Models used:** Model A: **Gemini 3.1 Flash-Lite** (`gemini-3.1-flash-lite`) | Model B: **Qwen 3.5 9B** (`qwen3.5:9b-budget1024`)
-
-> **Draft status:** This is a first version completed from `E1-E4_outputs.zip` and the reproduced outputs of `analyze.py`. Review and personalize the interpretation before submission. Unless stated otherwise, Exercise 1/2/4 observations cover **08:00–09:00 simulated time**, Exercise 3 **08:00–12:00**. The model logs include pre-opening LLM calls. Both models in Exercise 2 use the `nomic-embed-text` embedding model via the same local endpoint. The Gemini condition in Exercise 2 and the original-plan condition in Exercise 4 are copies of `E1_persona3_gemini_60min`, not independent simulation replications.
 
 ---
 
@@ -156,7 +154,7 @@ Both models preserve Bernard's demanding managerial role, but the recorded **Gem
 
 ### 2.3 Valence comparison
 
-![Model A vs Model B valence trajectories](../analysis/exercise2/valence.png)
+![Model A vs Model B valence trajectories](analysis/exercise2/valence.png)
 
 *Figure source: `analysis/exercise2/valence.png` (08:00–09:00; scores attached to stored memories).* 
 
@@ -210,7 +208,7 @@ The LLM is an active component of the agent system, not a neutral executor of a 
 
 ### 3.1 Valence trajectories
 
-![Dolores vs Maeve valence trajectories](../analysis/exercise3/valence.png)
+![Dolores vs Maeve valence trajectories](analysis/exercise3/valence.png)
 
 *Figure source: `analysis/exercise3/valence.png` (08:00–12:00; stored memory valence).* The plotted memory scores are discrete, model-produced measures, so the curves are descriptive rather than clinical psychological measurements.
 
