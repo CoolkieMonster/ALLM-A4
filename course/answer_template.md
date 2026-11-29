@@ -11,10 +11,10 @@ All simulations use the same café world, three agents, and `nomic-embed-text` e
 
 | Exercise | Text model | Bernard personality | Dolores memory | Task decomposition | Simulation time |
 |---|---|---|---|---|---|
-| E1 | Gemini | **P1 / P2 / P3** | Unbiased | Original | 00:00–11:00 (×3) |
-| E2 | **Gemini / Qwen** | P3 | Unbiased | Original | 00:00–09:00 (×2) |
-| E3 | Gemini | P3 | **Bias on (×3) / off (×1)** | Original | 00:00–08:00 (+1 day; ×4) |
-| E4 | Gemini | P3 | Unbiased | **Original / revised** | 00:00–09:00 (×2) |
+| E1 | Gemini | **P1 / P2 / P3** | Unbiased | Original | 00:00–11:00 |
+| E2 | **Gemini / Qwen** | P3 | Unbiased | Original | 00:00–09:00 |
+| E3 | Gemini | P3 | **Bias on (×3) / off (×1)** | Original | 00:00– the next day 08:00 |
+| E4 | Gemini | P3 | Unbiased | **Original / revised** | 00:00–09:00 |
 
 All clocks start on **13 February 2023**. The café observation period starts at **08:00**; results use 08:00–11:00 for E1, 08:00–09:00 for E2/E4, and 08:00 on 13 February to 08:00 on 14 February for E3. The simulation may advance slightly beyond a target time before stopping. E2/Gemini and E4/original reuse the matching first hour of E1/P3; E3 has three separate biased histories and one unbiased control history. Exact configurations and provenance are recorded in `experiments.yaml` and the run folders' `run_info.json` files.
 
