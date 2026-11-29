@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🔓",
+      "description": "opening the cafe and managing operations (disarming the security alarm) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating task distribution to ensure the coffee station is prepared for Bernard's arrival @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I see you've already started on the espresso machines. We need to make sure everything is perfectly prepped before Bernard arrives at eight; do you think we're on track for that?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Yes, I've got the machines warming up now. If we divide the tasks—I'll finish wiping down the counters while you handle the rest of the beans—we should definitely be ready for him by eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a perfect plan, Maeve. I'll get right on the beans so we can have everything ready for him."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating task distribution to ensure the coffee station is prepared for Bernard's arrival @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I see you've already started on the espresso machines. We need to make sure everything is perfectly prepped before Bernard arrives at eight; do you think we're on track for that?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Yes, I've got the machines warming up now. If we divide the tasks—I'll finish wiping down the counters while you handle the rest of the beans—we should definitely be ready for him by eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a perfect plan, Maeve. I'll get right on the beans so we can have everything ready for him."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:10:50"
+  }
+}

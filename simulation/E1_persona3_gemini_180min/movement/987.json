@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing cafe operations and inspecting barista stations (observing the baristas setting up their workstations) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the cafe for an upcoming inspection by finalizing equipment calibration and restocking supplies @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the condiment station looks prepared. Have you finished calibrating the coffee machine? Bernard will be here for the inspection soon, and I want to make sure everything is ready."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just finishing the final calibration on the second grinder now. I'll have it perfect in a moment, then I just need to double-check the display case. We have to be ready before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I will focus on restocking the beans and ensuring the display case is spotless. We need to make sure everything is perfect for him."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the cafe for an upcoming inspection by finalizing equipment calibration and restocking supplies @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the condiment station looks prepared. Have you finished calibrating the coffee machine? Bernard will be here for the inspection soon, and I want to make sure everything is ready."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just finishing the final calibration on the second grinder now. I'll have it perfect in a moment, then I just need to double-check the display case. We have to be ready before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I will focus on restocking the beans and ensuring the display case is spotless. We need to make sure everything is perfect for him."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:43:30"
+  }
+}

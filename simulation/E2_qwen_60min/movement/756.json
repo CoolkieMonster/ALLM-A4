@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        21
+      ],
+      "pronunciato": "🚶‍♂️🌦️",
+      "description": "walking to Hobbs Cafe (checking the weather conditions) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        116,
+        37
+      ],
+      "pronunciato": "💬",
+      "description": "confirming readiness to head to hobbs cafe @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Ready to head to Hobbs Cafe?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning! Yeah, I'm all set. Just finishing up my toast. Ready to head out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. See you at Hobbs then."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        116,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "confirming readiness to head to hobbs cafe @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Ready to head to Hobbs Cafe?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning! Yeah, I'm all set. Just finishing up my toast. Ready to head out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. See you at Hobbs then."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:05:00"
+  }
+}

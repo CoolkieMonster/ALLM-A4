@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to complete specific cafe preparation tasks under a strict deadline @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The cafe needs to be fully prepped and ready for customers by 8:00 sharp. Check the station now and report to me when it is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I am checking the station right now and will report back to you as soon as it is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you understand, show me. I want the espresso machine calibrated and the counters wiped down immediately. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I am on it, Bernard. I'm calibrating the machine now and will have the counters wiped down in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep moving. I expect the beans restocked and the display case organized right after that. Do not waste time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I am restocking the beans now and will organize the display case immediately after."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me find any dust or empty bins when I return to inspect. I have other matters to attend to, so finish these tasks without further delay."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will have everything completed and ready for your inspection before the doors open."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to complete specific cafe preparation tasks under a strict deadline @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The cafe needs to be fully prepped and ready for customers by 8:00 sharp. Check the station now and report to me when it is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I am checking the station right now and will report back to you as soon as it is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you understand, show me. I want the espresso machine calibrated and the counters wiped down immediately. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "I am on it, Bernard. I'm calibrating the machine now and will have the counters wiped down in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep moving. I expect the beans restocked and the display case organized right after that. Do not waste time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I am restocking the beans now and will organize the display case immediately after."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me find any dust or empty bins when I return to inspect. I have other matters to attend to, so finish these tasks without further delay."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will have everything completed and ready for your inspection before the doors open."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        104,
+        39
+      ],
+      "pronunciato": "🚶💼",
+      "description": "walking to Hobbs Cafe (gathering personal belongings for work) @ the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:05:50"
+  }
+}

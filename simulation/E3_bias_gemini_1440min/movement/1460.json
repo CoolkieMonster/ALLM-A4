@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "👀📋",
+      "description": "overseeing customer service and workflow (observing current customer queue length) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the division of labor to manage a busy cafe queue @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, thank you for checking. The queue is growing, but I have the supplies ready now. If you could handle the register, I will focus on the steam wand to keep the orders moving quickly."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Dolores. I'll take the register immediately to manage the queue. Let's keep the workflow steady so we can stay ahead of the rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds right. I'll get started on these drinks immediately."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the division of labor to manage a busy cafe queue @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, thank you for checking. The queue is growing, but I have the supplies ready now. If you could handle the register, I will focus on the steam wand to keep the orders moving quickly."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Dolores. I'll take the register immediately to manage the queue. Let's keep the workflow steady so we can stay ahead of the rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds right. I'll get started on these drinks immediately."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:02:20"
+  }
+}

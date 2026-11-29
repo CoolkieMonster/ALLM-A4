@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing stern, task-oriented instructions to a subordinate to ensure cafe preparation standards are met @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I've finished restocking the bean hoppers and the espresso machines are cleaned and ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there waiting for praise. The sink is still full of cleaning runoff. Drain it, sanitize the basin, and check the pastry display. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I'll take care of the sink and the display immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just acknowledge it, execute it. I expect the display to be perfectly aligned and the sink spotless before the first customer arrives. Do not let me find another reason to reprimand you."
+        ],
+        [
+          "Maeve Millay",
+          "I understand. I am moving to the sink now to finish the sanitization and will proceed immediately to the pastry display. It will be ready."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🏃",
+      "description": "handling busy afternoon rushes with Maeve (coordinating drink assembly with Maeve) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing stern, task-oriented instructions to a subordinate to ensure cafe preparation standards are met @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I've finished restocking the bean hoppers and the espresso machines are cleaned and ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there waiting for praise. The sink is still full of cleaning runoff. Drain it, sanitize the basin, and check the pastry display. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I'll take care of the sink and the display immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just acknowledge it, execute it. I expect the display to be perfectly aligned and the sink spotless before the first customer arrives. Do not let me find another reason to reprimand you."
+        ],
+        [
+          "Maeve Millay",
+          "I understand. I am moving to the sink now to finish the sanitization and will proceed immediately to the pastry display. It will be ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:41:50"
+  }
+}

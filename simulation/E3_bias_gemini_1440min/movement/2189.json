@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate efficiency and task completion from a subordinate @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, your pace is unacceptable. Stop wasting time gathering supplies and get the tables finished immediately. We have a schedule to maintain, and you are falling behind."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, I'm heading to the tables now to finish them immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you understand; demonstrate it through your output. I want those tables spotless and the station fully stocked within five minutes. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I am moving to the tables now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💳🛒",
+      "description": "processing transactions and helping customers with their orders (organizing the point of sale area) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate efficiency and task completion from a subordinate @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, your pace is unacceptable. Stop wasting time gathering supplies and get the tables finished immediately. We have a schedule to maintain, and you are falling behind."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, I'm heading to the tables now to finish them immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you understand; demonstrate it through your output. I want those tables spotless and the station fully stocked within five minutes. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I am moving to the tables now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:03:50"
+  }
+}

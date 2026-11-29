@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs cafe (observing the morning commute) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "collaborating to calibrate coffee equipment and prepare the station for an inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm here to help with the station. Bernard is expecting everything to be perfectly calibrated by eight o'clock sharp, so we should stay focused on getting these grinders ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. You're right, we need to be quick. I've already started on the espresso machine, but the grinders still need some work to ensure we meet Bernard's deadline."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll take the second grinder then. Let's make sure the consistency is spot on so we don't have any issues when he comes by for his inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a plan. I'll finish up the settings on the first one and then move on to the display case. We really need to have everything spotless before he walks through those doors."
+        ],
+        [
+          "Maeve Millay",
+          "Agreed. I'll focus on the second grinder now, and we can touch base once we've both finished our tasks. Let's get to work."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "collaborating to calibrate coffee equipment and prepare the station for an inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm here to help with the station. Bernard is expecting everything to be perfectly calibrated by eight o'clock sharp, so we should stay focused on getting these grinders ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. You're right, we need to be quick. I've already started on the espresso machine, but the grinders still need some work to ensure we meet Bernard's deadline."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll take the second grinder then. Let's make sure the consistency is spot on so we don't have any issues when he comes by for his inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a plan. I'll finish up the settings on the first one and then move on to the display case. We really need to have everything spotless before he walks through those doors."
+        ],
+        [
+          "Maeve Millay",
+          "Agreed. I'll focus on the second grinder now, and we can touch base once we've both finished our tasks. Let's get to work."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:23:30"
+  }
+}

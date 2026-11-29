@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for social distractions and demanding immediate operational efficiency @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop the chatter with Maeve. The hand-offs are lagging. Focus on your station and ensure the inventory is fully stocked immediately. I expect maximum efficiency, not social distractions."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am checking the inventory levels now and will have the station fully stocked immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me find you distracted again. Get to it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for social distractions and demanding immediate operational efficiency @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop the chatter with Maeve. The hand-offs are lagging. Focus on your station and ensure the inventory is fully stocked immediately. I expect maximum efficiency, not social distractions."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am checking the inventory levels now and will have the station fully stocked immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me find you distracted again. Get to it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕🏃",
+      "description": "managing the morning rush under Bernard Lowe's supervision (steaming milk for espresso drinks) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:22:40"
+  }
+}

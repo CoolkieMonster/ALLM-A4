@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to resume operational duties @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the water is not going to pull the shots for you. Your break is over. Get back to the machine and ensure the station is fully operational immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "I apologize, Bernard. I am returning to the station now to ensure everything is calibrated and operational."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        73,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to resume operational duties @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the water is not going to pull the shots for you. Your break is over. Get back to the machine and ensure the station is fully operational immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "I apologize, Bernard. I am returning to the station now to ensure everything is calibrated and operational."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "📝🍽️",
+      "description": "managing the lunch rush with Dolores (taking customer orders efficiently) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:30:10"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "👀☕",
+      "description": "monitoring the work of the baristas and checking inventory (observing barista workflow efficiency) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating inventory and equipment maintenance to meet a strict operational deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished checking the milk and syrup inventory. Bernard is watching our workflow closely today, so we need to ensure everything is perfectly stocked for the morning rush. How is the espresso machine pressure looking on your end?"
+        ],
+        [
+          "Maeve Millay",
+          "The pressure is holding steady at the correct level, thank you for checking the inventory so quickly. If you can get the milk restocked now, we should be perfectly on track for Bernard's fifteen-minute window."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, I will restock the milk immediately to ensure we meet the fifteen-minute window and remain prepared for the rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating inventory and equipment maintenance to meet a strict operational deadline @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished checking the milk and syrup inventory. Bernard is watching our workflow closely today, so we need to ensure everything is perfectly stocked for the morning rush. How is the espresso machine pressure looking on your end?"
+        ],
+        [
+          "Maeve Millay",
+          "The pressure is holding steady at the correct level, thank you for checking the inventory so quickly. If you can get the milk restocked now, we should be perfectly on track for Bernard's fifteen-minute window."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, I will restock the milk immediately to ensure we meet the fifteen-minute window and remain prepared for the rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:05:50"
+  }
+}

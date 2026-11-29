@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving instructions from a supervisor regarding inventory preparation for the upcoming shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I have arrived for my shift and am currently preparing the station for service. I will report to you once the inventory check is complete."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not waste time with pleasantries. Focus on the inventory and ensure everything is stocked before the doors open. Report to me immediately when you are finished."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving instructions from a supervisor regarding inventory preparation for the upcoming shift @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I have arrived for my shift and am currently preparing the station for service. I will report to you once the inventory check is complete."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not waste time with pleasantries. Focus on the inventory and ensure everything is stocked before the doors open. Report to me immediately when you are finished."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕🔓",
+      "description": "preparing the coffee machines and serving customers (unlocking the cafe entrance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:03:50"
+  }
+}

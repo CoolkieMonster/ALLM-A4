@@ -1,0 +1,377 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 14, 2023, 07:59:50",
+  "curr_tile": [
+    89,
+    37
+  ],
+  "daily_plan_req": "Maeve Millay spends her Tuesday balancing her duties as a diligent barista at Hobbs Cafe under the watchful eye of her manager, followed by a peaceful evening walk in Johnson Park and quiet time in her room.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "It is Tuesday, February 14, and Maeve Millay is heading to Hobbs Cafe for her 8am shift, feeling determined to maintain high efficiency with her register reports to avoid Bernard Lowe's scrutiny.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 13,
+  "importance_ele_n": 25,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm",
+    "walk in Johnson Park from 4:00 pm to 7:00 pm",
+    "have dinner at 8:00 pm",
+    "spend time in room from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine (waking up and stretching)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (brushing teeth and washing face)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (choosing work clothes and dressing)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (preparing and eating breakfast)",
+      15
+    ],
+    [
+      "waking up and completing the morning routine (cleaning up breakfast dishes)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (gathering work essentials and keys)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (walking to the cafe)",
+      10
+    ],
+    [
+      "working as a barista at Hobbs Cafe (unlocking the cafe entrance)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (turning on the espresso machine)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (setting up the condiment station)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (preparing the milk pitchers)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+      10
+    ],
+    [
+      "working as a barista at Hobbs Cafe (greeting early morning customers)",
+      10
+    ],
+    [
+      "working as a barista at Hobbs Cafe (taking and fulfilling drink orders)",
+      10
+    ],
+    [
+      "working as a barista at Hobbs Cafe (wiping down the counter surfaces)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (restocking napkins and stirrers)",
+      5
+    ],
+    [
+      "carefully managing register reports at Hobbs Cafe",
+      60
+    ],
+    [
+      "serving coffee to customers at Hobbs Cafe",
+      60
+    ],
+    [
+      "assisting Dolores with cafe orders",
+      60
+    ],
+    [
+      "preparing beverages under Bernard Lowe's supervision",
+      60
+    ],
+    [
+      "cleaning the cafe workspace",
+      60
+    ],
+    [
+      "handling register transactions at the cafe",
+      60
+    ],
+    [
+      "finishing up the final barista shift tasks",
+      60
+    ],
+    [
+      "walking in Johnson Park",
+      60
+    ],
+    [
+      "strolling along the park paths",
+      60
+    ],
+    [
+      "observing the scenery in Johnson Park",
+      60
+    ],
+    [
+      "finishing the walk in Johnson Park",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "spending quiet time in her room",
+      60
+    ],
+    [
+      "relaxing in her room before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine",
+      60
+    ],
+    [
+      "working as a barista at Hobbs Cafe",
+      60
+    ],
+    [
+      "carefully managing register reports at Hobbs Cafe",
+      60
+    ],
+    [
+      "serving coffee to customers at Hobbs Cafe",
+      60
+    ],
+    [
+      "assisting Dolores with cafe orders",
+      60
+    ],
+    [
+      "preparing beverages under Bernard Lowe's supervision",
+      60
+    ],
+    [
+      "cleaning the cafe workspace",
+      60
+    ],
+    [
+      "handling register transactions at the cafe",
+      60
+    ],
+    [
+      "finishing up the final barista shift tasks",
+      60
+    ],
+    [
+      "walking in Johnson Park",
+      60
+    ],
+    [
+      "strolling along the park paths",
+      60
+    ],
+    [
+      "observing the scenery in Johnson Park",
+      60
+    ],
+    [
+      "finishing the walk in Johnson Park",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "spending quiet time in her room",
+      60
+    ],
+    [
+      "relaxing in her room before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+  "act_start_time": "February 14, 2023, 07:50:00",
+  "act_duration": 10,
+  "act_description": "waking up and completing the morning routine (walking to the cafe)",
+  "act_pronunciatio": "🌅☕",
+  "act_event": [
+    "Maeve Millay",
+    "completing",
+    "morning routine"
+  ],
+  "act_obj_description": "unoccupied",
+  "act_obj_pronunciatio": "🪑📭",
+  "act_obj_event": [
+    "cafe customer seating unoccupied",
+    "is",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {},
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      88,
+      37
+    ],
+    [
+      87,
+      37
+    ],
+    [
+      86,
+      37
+    ],
+    [
+      85,
+      37
+    ],
+    [
+      84,
+      37
+    ],
+    [
+      83,
+      37
+    ],
+    [
+      82,
+      37
+    ],
+    [
+      81,
+      37
+    ],
+    [
+      80,
+      37
+    ],
+    [
+      79,
+      37
+    ],
+    [
+      78,
+      37
+    ],
+    [
+      77,
+      37
+    ],
+    [
+      77,
+      36
+    ],
+    [
+      77,
+      35
+    ],
+    [
+      77,
+      34
+    ],
+    [
+      77,
+      33
+    ],
+    [
+      77,
+      32
+    ],
+    [
+      77,
+      31
+    ],
+    [
+      77,
+      30
+    ],
+    [
+      77,
+      29
+    ],
+    [
+      77,
+      28
+    ],
+    [
+      77,
+      27
+    ],
+    [
+      77,
+      26
+    ],
+    [
+      77,
+      25
+    ],
+    [
+      78,
+      25
+    ],
+    [
+      79,
+      25
+    ]
+  ]
+}

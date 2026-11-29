@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🔒🚶",
+      "description": "closing the cafe and walking home (locking the storage room doors) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        34
+      ],
+      "pronunciato": "💬",
+      "description": "enjoying a peaceful break in the park after their cafe shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Oh, hello Maeve. I didn't expect to see you here in the park after our shift. It is... a relief to be away from the cafe for a while, isn't it?"
+        ],
+        [
+          "Maeve Millay",
+          "It really is. The silence here is such a welcome change from the constant noise and scrutiny at the cafe. I feel like I can finally breathe again."
+        ],
+        [
+          "Dolores Abernathy",
+          "It truly is. I think I just need to sit quietly and read for a bit to clear my head. I hope you enjoy your walk, Maeve. See you tomorrow at the cafe."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        32
+      ],
+      "pronunciato": "💬",
+      "description": "enjoying a peaceful break in the park after their cafe shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Oh, hello Maeve. I didn't expect to see you here in the park after our shift. It is... a relief to be away from the cafe for a while, isn't it?"
+        ],
+        [
+          "Maeve Millay",
+          "It really is. The silence here is such a welcome change from the constant noise and scrutiny at the cafe. I feel like I can finally breathe again."
+        ],
+        [
+          "Dolores Abernathy",
+          "It truly is. I think I just need to sit quietly and read for a bit to clear my head. I hope you enjoy your walk, Maeve. See you tomorrow at the cafe."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:33:00"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🧹☕",
+      "description": "supervising the final hours of cafe operations (conducting a floor sweep for cleanliness) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the completion of routine closing duties to leave work promptly @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished reviewing the daily sales logs. Are you nearly finished with the espresso machine so we can finalize the closing duties?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I am almost done here. I just need a moment to finish wiping this down so we can get out of here before Bernard comes back to check on us again."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I will finish locking the register and then we can head out."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the completion of routine closing duties to leave work promptly @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished reviewing the daily sales logs. Are you nearly finished with the espresso machine so we can finalize the closing duties?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I am almost done here. I just need a moment to finish wiping this down so we can get out of here before Bernard comes back to check on us again."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I will finish locking the register and then we can head out."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:06:50"
+  }
+}

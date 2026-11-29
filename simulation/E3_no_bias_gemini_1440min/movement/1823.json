@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🍱💻",
+      "description": "having a quick lunch in the back office (clearing workspace in the back office) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a colleague to sanitize the milk station to meet operational standards @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, the milk station needs to be sanitized immediately before the next rush; please return to your post so we can maintain the standard Bernard expects."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. I am heading back to the station now to ensure everything is sanitized and ready for the next order."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a colleague to sanitize the milk station to meet operational standards @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, the milk station needs to be sanitized immediately before the next rush; please return to your post so we can maintain the standard Bernard expects."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. I am heading back to the station now to ensure everything is sanitized and ready for the next order."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:02:50"
+  }
+}

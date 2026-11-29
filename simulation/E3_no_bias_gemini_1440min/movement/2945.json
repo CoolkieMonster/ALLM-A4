@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding perfection and enforcing strict cleaning tasks on a subordinate under a tight deadline @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I have finished restocking the coffee beans and the paper cups as requested. Is there anything else you need me to attend to before we close?"
+        ],
+        [
+          "Bernard Lowe",
+          "The floor behind the counter is still unacceptable. Sweep it thoroughly and ensure the display case is wiped down before you even think about leaving. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Mr. Lowe. I will sweep the floor and wipe the display case immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just stand there acknowledging it. Get to work. I expect perfection in every corner before the clock hits four."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am starting on the floor now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time with words. I want that floor spotless and the glass streak-free. Every second you spend talking is a second you are behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I am working on it now, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Silence. Focus on the task. I will inspect the results in three minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding perfection and enforcing strict cleaning tasks on a subordinate under a tight deadline @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I have finished restocking the coffee beans and the paper cups as requested. Is there anything else you need me to attend to before we close?"
+        ],
+        [
+          "Bernard Lowe",
+          "The floor behind the counter is still unacceptable. Sweep it thoroughly and ensure the display case is wiped down before you even think about leaving. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Mr. Lowe. I will sweep the floor and wipe the display case immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just stand there acknowledging it. Get to work. I expect perfection in every corner before the clock hits four."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am starting on the floor now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time with words. I want that floor spotless and the glass streak-free. Every second you spend talking is a second you are behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I am working on it now, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Silence. Focus on the task. I will inspect the results in three minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "finalizing cafe tasks before closing time (wiping down the espresso machine) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:09:50"
+  }
+}

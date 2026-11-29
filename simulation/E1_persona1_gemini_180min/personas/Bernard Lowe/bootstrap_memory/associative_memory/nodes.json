@@ -1,0 +1,3833 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Bernard Lowe",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to the cafe at 8:00am, manage cafe operations and supervise baristas from 9:00am to 12:00pm, have a quick lunch at 12:00pm, continue managing cafe operations from 1:00pm to 4:00pm, close the cafe and walk home at 4:00pm, relax and attend to personal matters from 5:00pm to 8:00pm, eat dinner at 8:00pm, unwind and prepare for bed from 9:00pm to 11:00pm, go to bed at 11:00pm.",
+    "original_description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to the cafe at 8:00am, manage cafe operations and supervise baristas from 9:00am to 12:00pm, have a quick lunch at 12:00pm, continue managing cafe operations from 1:00pm to 4:00pm, close the cafe and walk home at 4:00pm, relax and attend to personal matters from 5:00pm to 8:00pm, eat dinner at 8:00pm, unwind and prepare for bed from 9:00pm to 11:00pm, go to bed at 11:00pm.",
+    "embedding_key": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to the cafe at 8:00am, manage cafe operations and supervise baristas from 9:00am to 12:00pm, have a quick lunch at 12:00pm, continue managing cafe operations from 1:00pm to 4:00pm, close the cafe and walk home at 4:00pm, relax and attend to personal matters from 5:00pm to 8:00pm, eat dinner at 8:00pm, unwind and prepare for bed from 9:00pm to 11:00pm, go to bed at 11:00pm.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (gathering keys and personal belongings)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (gathering keys and personal belongings)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (gathering keys and personal belongings)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_100": {
+    "node_count": 100,
+    "type_count": 4,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:59:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "original_description": "coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "embedding_key": "coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, the counter is clean, but the inventory is still lagging. I need you and Dolores to finish the milk restocking and verify the count within the next fifteen minutes. We are on a schedule, and I will not have the morning rush compromised by inefficiency."
+      ],
+      [
+        "Maeve Millay",
+        "Of course, Bernard. I understand completely. I'll coordinate with Dolores right now to ensure the milk is restocked and the inventory is verified within the fifteen-minute window."
+      ]
+    ]
+  },
+  "node_101": {
+    "node_count": 101,
+    "type_count": 71,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "original_description": "Bernard Lowe is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "embedding_key": "Bernard Lowe is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_100"
+    ]
+  },
+  "node_102": {
+    "node_count": 102,
+    "type_count": 72,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "original_description": "Maeve Millay is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "embedding_key": "Maeve Millay is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_103": {
+    "node_count": 103,
+    "type_count": 73,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Dolores Abernathy is serving customers at the counter (wiping down the service counter)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (wiping down the service counter)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (wiping down the service counter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_104": {
+    "node_count": 104,
+    "type_count": 24,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:00:50",
+    "expiration": "2023-03-15 10:00:50",
+    "subject": "Bernard Lowe",
+    "predicate": "verify",
+    "object": "milk restocking and inventory count",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to verify that Maeve and Dolores have completed the milk restocking and inventory count within fifteen minutes.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to verify that Maeve and Dolores have completed the milk restocking and inventory count within fifteen minutes.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to verify that Maeve and Dolores have completed the milk restocking and inventory count within fifteen minutes.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "verify",
+      "milk restocking and inventory count"
+    ],
+    "filling": null
+  },
+  "node_105": {
+    "node_count": 105,
+    "type_count": 25,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:00:50",
+    "expiration": "2023-03-15 10:00:50",
+    "subject": "Bernard Lowe",
+    "predicate": "expects",
+    "object": "milk restocking and inventory verification",
+    "description": "Bernard Lowe Bernard Lowe expects Maeve and Dolores to complete the milk restocking and inventory verification within fifteen minutes to avoid morning rush inefficiency.",
+    "original_description": "Bernard Lowe Bernard Lowe expects Maeve and Dolores to complete the milk restocking and inventory verification within fifteen minutes to avoid morning rush inefficiency.",
+    "embedding_key": "Bernard Lowe Bernard Lowe expects Maeve and Dolores to complete the milk restocking and inventory verification within fifteen minutes to avoid morning rush inefficiency.",
+    "poignancy": 3,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "expects",
+      "milk restocking and inventory verification"
+    ],
+    "filling": null
+  },
+  "node_106": {
+    "node_count": 106,
+    "type_count": 74,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "barista workflow efficiency",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "barista workflow efficiency"
+    ],
+    "filling": null
+  },
+  "node_107": {
+    "node_count": 107,
+    "type_count": 75,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "coffee orders",
+    "description": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "coffee orders"
+    ],
+    "filling": null
+  },
+  "node_108": {
+    "node_count": 108,
+    "type_count": 76,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_109": {
+    "node_count": 109,
+    "type_count": 77,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:01:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_110": {
+    "node_count": 110,
+    "type_count": 78,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "original_description": "Dolores Abernathy is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "embedding_key": "Dolores Abernathy is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_111": {
+    "node_count": 111,
+    "type_count": 5,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:01:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "original_description": "directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "embedding_key": "directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Dolores, I need you to stop what you are doing and focus entirely on assisting Maeve with the milk restocking and the inventory count. We are already behind schedule, and I expect both tasks completed in under fifteen minutes. Do not let me down."
+      ],
+      [
+        "Dolores Abernathy",
+        "Of course, Bernard. I'm sorry for the delay. I will go assist Maeve with the inventory and milk restocking immediately to ensure everything is ready for the rush."
+      ]
+    ]
+  },
+  "node_112": {
+    "node_count": 112,
+    "type_count": 79,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "original_description": "Bernard Lowe is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "embedding_key": "Bernard Lowe is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_111"
+    ]
+  },
+  "node_113": {
+    "node_count": 113,
+    "type_count": 80,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cooking area",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "cooking area",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_114": {
+    "node_count": 114,
+    "type_count": 26,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:02:50",
+    "expiration": "2023-03-15 10:02:50",
+    "subject": "Bernard Lowe",
+    "predicate": "verify",
+    "object": "milk restocking and inventory count",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to verify that Dolores and Maeve complete the milk restocking and inventory count within fifteen minutes.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to verify that Dolores and Maeve complete the milk restocking and inventory count within fifteen minutes.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to verify that Dolores and Maeve complete the milk restocking and inventory count within fifteen minutes.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "verify",
+      "milk restocking and inventory count"
+    ],
+    "filling": null
+  },
+  "node_115": {
+    "node_count": 115,
+    "type_count": 27,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:02:50",
+    "expiration": "2023-03-15 10:02:50",
+    "subject": "Bernard Lowe",
+    "predicate": "observed",
+    "object": "Dolores's willingness to prioritize tasks",
+    "description": "Bernard Lowe Bernard Lowe observed that Dolores was willing to immediately prioritize the inventory and milk restocking tasks to meet his deadline.",
+    "original_description": "Bernard Lowe Bernard Lowe observed that Dolores was willing to immediately prioritize the inventory and milk restocking tasks to meet his deadline.",
+    "embedding_key": "Bernard Lowe Bernard Lowe observed that Dolores was willing to immediately prioritize the inventory and milk restocking tasks to meet his deadline.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "observed",
+      "dolores's willingness to prioritize tasks"
+    ],
+    "filling": null
+  },
+  "node_116": {
+    "node_count": 116,
+    "type_count": 81,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:03:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under observation",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_117": {
+    "node_count": 117,
+    "type_count": 82,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "original_description": "Maeve Millay is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "embedding_key": "Maeve Millay is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_118": {
+    "node_count": 118,
+    "type_count": 83,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:30",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "barista workflow efficiency",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "barista workflow efficiency"
+    ],
+    "filling": null
+  },
+  "node_119": {
+    "node_count": 119,
+    "type_count": 84,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "original_description": "Dolores Abernathy is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "embedding_key": "Dolores Abernathy is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:06:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "managing routine morning preparations and inventory tasks under supervision",
+    "original_description": "managing routine morning preparations and inventory tasks under supervision",
+    "embedding_key": "managing routine morning preparations and inventory tasks under supervision",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Bernard. I've already turned on the lights and the music, so everything is ready for us to open up."
+      ],
+      [
+        "Bernard Lowe",
+        "Fine. Let's see if you managed to get the machines prepped properly this time, Maeve. Don't just stand there; check the inventory levels."
+      ],
+      [
+        "Maeve Millay",
+        "Of course, Bernard. I'll get right on that and update the inventory list immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And make sure the milk supply is restocked before the morning rush hits. I don't want any excuses when the customers start lining up."
+      ]
+    ]
+  },
+  "node_120": {
+    "node_count": 120,
+    "type_count": 85,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:06:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "coffee orders",
+    "description": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee orders"
+    ],
+    "filling": null
+  },
+  "node_121": {
+    "node_count": 121,
+    "type_count": 86,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:06:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_122": {
+    "node_count": 122,
+    "type_count": 87,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "work of the baristas",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (critiquing drink preparation techniques)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (critiquing drink preparation techniques)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (critiquing drink preparation techniques)",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "work of the baristas"
+    ],
+    "filling": null
+  },
+  "node_123": {
+    "node_count": 123,
+    "type_count": 88,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "refilling",
+    "object": "coffee bean hopper",
+    "description": "Maeve Millay is preparing coffee orders for patrons (refilling the coffee bean hopper)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (refilling the coffee bean hopper)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (refilling the coffee bean hopper)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee bean hopper"
+    ],
+    "filling": null
+  },
+  "node_124": {
+    "node_count": 124,
+    "type_count": 89,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under",
+    "object": "supervision",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "supervision"
+    ],
+    "filling": null
+  },
+  "node_125": {
+    "node_count": 125,
+    "type_count": 90,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (grinding fresh coffee beans)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (grinding fresh coffee beans)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (grinding fresh coffee beans)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_126": {
+    "node_count": 126,
+    "type_count": 91,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:09:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waiting to start",
+    "object": "grinding fresh coffee beans",
+    "description": "Dolores Abernathy is waiting to start grinding fresh coffee beans",
+    "original_description": "Dolores Abernathy is waiting to start grinding fresh coffee beans",
+    "embedding_key": "Dolores Abernathy is waiting to start grinding fresh coffee beans",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "grinding fresh coffee beans"
+    ],
+    "filling": null
+  },
+  "node_127": {
+    "node_count": 127,
+    "type_count": 92,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:13:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cooking area",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "cooking area",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_128": {
+    "node_count": 128,
+    "type_count": 93,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "active workspace",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "active workspace"
+    ],
+    "filling": null
+  },
+  "node_129": {
+    "node_count": 129,
+    "type_count": 94,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:18:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "barista work and inventory",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (correcting barista errors in real time)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (correcting barista errors in real time)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (correcting barista errors in real time)",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "barista work and inventory"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is managing routine morning preparations and inventory tasks under supervision",
+    "original_description": "Bernard Lowe is managing routine morning preparations and inventory tasks under supervision",
+    "embedding_key": "Bernard Lowe is managing routine morning preparations and inventory tasks under supervision",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_12"
+    ]
+  },
+  "node_130": {
+    "node_count": 130,
+    "type_count": 95,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:18:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_131": {
+    "node_count": 131,
+    "type_count": 96,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:18:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "coffee orders",
+    "description": "Maeve Millay is preparing coffee orders for patrons (pulling espresso shots for orders)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (pulling espresso shots for orders)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (pulling espresso shots for orders)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee orders"
+    ],
+    "filling": null
+  },
+  "node_132": {
+    "node_count": 132,
+    "type_count": 28,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "is preventing from collapsing",
+    "object": "the operation",
+    "description": "My constant, critical oversight is the only thing preventing the operation from collapsing into inefficiency.",
+    "original_description": "My constant, critical oversight is the only thing preventing the operation from collapsing into inefficiency.",
+    "embedding_key": "My constant, critical oversight is the only thing preventing the operation from collapsing into inefficiency.",
+    "poignancy": 9,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "is preventing from collapsing",
+      "the operation"
+    ],
+    "filling": [
+      "node_59",
+      "node_56",
+      "node_61",
+      "node_70"
+    ]
+  },
+  "node_133": {
+    "node_count": 133,
+    "type_count": 29,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "measures success of team by",
+    "object": "strict time constraints and immediate execution",
+    "description": "Strict time constraints and immediate execution are the only metrics by which I measure the success of my team.",
+    "original_description": "Strict time constraints and immediate execution are the only metrics by which I measure the success of my team.",
+    "embedding_key": "Strict time constraints and immediate execution are the only metrics by which I measure the success of my team.",
+    "poignancy": 9,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "measures success of team by",
+      "strict time constraints and immediate execution"
+    ],
+    "filling": [
+      "node_115",
+      "node_63",
+      "node_101",
+      "node_114",
+      "node_60"
+    ]
+  },
+  "node_134": {
+    "node_count": 134,
+    "type_count": 30,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "managing",
+    "object": "cafe's workflow",
+    "description": "I am personally responsible for every detail of the cafe's workflow, and any error is a failure of my management.",
+    "original_description": "I am personally responsible for every detail of the cafe's workflow, and any error is a failure of my management.",
+    "embedding_key": "I am personally responsible for every detail of the cafe's workflow, and any error is a failure of my management.",
+    "poignancy": 9,
+    "valence": -7,
+    "keywords": [
+      "bernard lowe",
+      "managing",
+      "cafe's workflow"
+    ],
+    "filling": [
+      "node_94",
+      "node_65",
+      "node_129",
+      "node_122"
+    ]
+  },
+  "node_135": {
+    "node_count": 135,
+    "type_count": 31,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "imposes",
+    "object": "rigid order and precision",
+    "description": "My value as a manager is defined by my ability to impose rigid order and precision upon a chaotic environment.",
+    "original_description": "My value as a manager is defined by my ability to impose rigid order and precision upon a chaotic environment.",
+    "embedding_key": "My value as a manager is defined by my ability to impose rigid order and precision upon a chaotic environment.",
+    "poignancy": 9,
+    "valence": 7,
+    "keywords": [
+      "bernard lowe",
+      "imposes",
+      "rigid order and precision"
+    ],
+    "filling": [
+      "node_68",
+      "node_64",
+      "node_66",
+      "node_58"
+    ]
+  },
+  "node_136": {
+    "node_count": 136,
+    "type_count": 32,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "views",
+    "object": "staff as functional tools",
+    "description": "I view my staff as functional tools rather than individuals, and their compliance is a baseline expectation, not a merit.",
+    "original_description": "I view my staff as functional tools rather than individuals, and their compliance is a baseline expectation, not a merit.",
+    "embedding_key": "I view my staff as functional tools rather than individuals, and their compliance is a baseline expectation, not a merit.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "views",
+      "staff as functional tools"
+    ],
+    "filling": [
+      "node_69",
+      "node_62",
+      "node_67",
+      "node_57"
+    ]
+  },
+  "node_137": {
+    "node_count": 137,
+    "type_count": 33,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "perceives",
+    "object": "the morning routine",
+    "description": "I perceive the morning routine as a high-stakes operation where my role as the architect of efficiency is the primary determinant of the cafe's success.",
+    "original_description": "I perceive the morning routine as a high-stakes operation where my role as the architect of efficiency is the primary determinant of the cafe's success.",
+    "embedding_key": "I perceive the morning routine as a high-stakes operation where my role as the architect of efficiency is the primary determinant of the cafe's success.",
+    "poignancy": 9,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "perceives",
+      "the morning routine"
+    ],
+    "filling": [
+      "node_61",
+      "node_114",
+      "node_101",
+      "node_104",
+      "node_115"
+    ]
+  },
+  "node_138": {
+    "node_count": 138,
+    "type_count": 34,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "imposes",
+    "object": "rigid order and precision",
+    "description": "My value as a manager is defined by my ability to impose rigid order and precision upon a chaotic environment, making my direct oversight the only thing preventing systemic failure.",
+    "original_description": "My value as a manager is defined by my ability to impose rigid order and precision upon a chaotic environment, making my direct oversight the only thing preventing systemic failure.",
+    "embedding_key": "My value as a manager is defined by my ability to impose rigid order and precision upon a chaotic environment, making my direct oversight the only thing preventing systemic failure.",
+    "poignancy": 9,
+    "valence": 8,
+    "keywords": [
+      "bernard lowe",
+      "imposes",
+      "rigid order and precision"
+    ],
+    "filling": [
+      "node_66",
+      "node_58",
+      "node_56",
+      "node_64",
+      "node_68"
+    ]
+  },
+  "node_139": {
+    "node_count": 139,
+    "type_count": 35,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "views",
+    "object": "staff members",
+    "description": "I view staff members not as individuals but as functional components whose compliance is a baseline expectation, and any failure on their part is a personal reflection of my own management standards.",
+    "original_description": "I view staff members not as individuals but as functional components whose compliance is a baseline expectation, and any failure on their part is a personal reflection of my own management standards.",
+    "embedding_key": "I view staff members not as individuals but as functional components whose compliance is a baseline expectation, and any failure on their part is a personal reflection of my own management standards.",
+    "poignancy": 9,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "views",
+      "staff members"
+    ],
+    "filling": [
+      "node_59",
+      "node_67",
+      "node_62",
+      "node_69"
+    ]
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is managing routine morning preparations and inventory tasks under supervision",
+    "original_description": "Maeve Millay is managing routine morning preparations and inventory tasks under supervision",
+    "embedding_key": "Maeve Millay is managing routine morning preparations and inventory tasks under supervision",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_140": {
+    "node_count": 140,
+    "type_count": 36,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "enforces",
+    "object": "operational readiness",
+    "description": "I am inherently impatient and critical because I believe that operational readiness is a fragile state that can only be maintained through the enforcement of strict, non-negotiable deadlines.",
+    "original_description": "I am inherently impatient and critical because I believe that operational readiness is a fragile state that can only be maintained through the enforcement of strict, non-negotiable deadlines.",
+    "embedding_key": "I am inherently impatient and critical because I believe that operational readiness is a fragile state that can only be maintained through the enforcement of strict, non-negotiable deadlines.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "enforces",
+      "operational readiness"
+    ],
+    "filling": [
+      "node_63",
+      "node_57",
+      "node_60",
+      "node_70"
+    ]
+  },
+  "node_141": {
+    "node_count": 141,
+    "type_count": 37,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "requires",
+    "object": "constant, real-time monitoring and correction",
+    "description": "My management style requires constant, real-time monitoring and correction to ensure that tasks are executed exactly to my specifications, regardless of who is performing them.",
+    "original_description": "My management style requires constant, real-time monitoring and correction to ensure that tasks are executed exactly to my specifications, regardless of who is performing them.",
+    "embedding_key": "My management style requires constant, real-time monitoring and correction to ensure that tasks are executed exactly to my specifications, regardless of who is performing them.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "requires",
+      "constant, real-time monitoring and correction"
+    ],
+    "filling": [
+      "node_65",
+      "node_94",
+      "node_122",
+      "node_129"
+    ]
+  },
+  "node_142": {
+    "node_count": 142,
+    "type_count": 38,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "relies on",
+    "object": "delegation",
+    "description": "I rely on delegation to maintain efficiency, yet I remain personally invested in every outcome because I do not trust that the work will be completed to my standards otherwise.",
+    "original_description": "I rely on delegation to maintain efficiency, yet I remain personally invested in every outcome because I do not trust that the work will be completed to my standards otherwise.",
+    "embedding_key": "I rely on delegation to maintain efficiency, yet I remain personally invested in every outcome because I do not trust that the work will be completed to my standards otherwise.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "relies on",
+      "delegation"
+    ],
+    "filling": [
+      "node_60",
+      "node_104",
+      "node_65",
+      "node_114",
+      "node_105"
+    ]
+  },
+  "node_143": {
+    "node_count": 143,
+    "type_count": 39,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "is the architect of",
+    "object": "the cafe's success",
+    "description": "My value is defined by my ability to impose order and precision upon a naturally chaotic environment, making me the indispensable architect of the cafe's success.",
+    "original_description": "My value is defined by my ability to impose order and precision upon a naturally chaotic environment, making me the indispensable architect of the cafe's success.",
+    "embedding_key": "My value is defined by my ability to impose order and precision upon a naturally chaotic environment, making me the indispensable architect of the cafe's success.",
+    "poignancy": 9,
+    "valence": 7,
+    "keywords": [
+      "bernard lowe",
+      "is the architect of",
+      "the cafe's success"
+    ],
+    "filling": [
+      "node_58",
+      "node_56",
+      "node_66",
+      "node_64",
+      "node_68"
+    ]
+  },
+  "node_144": {
+    "node_count": 144,
+    "type_count": 40,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "views",
+    "object": "staff members",
+    "description": "I view staff members not as individuals, but as functional components whose only purpose is to meet my rigid expectations and deadlines without fail.",
+    "original_description": "I view staff members not as individuals, but as functional components whose only purpose is to meet my rigid expectations and deadlines without fail.",
+    "embedding_key": "I view staff members not as individuals, but as functional components whose only purpose is to meet my rigid expectations and deadlines without fail.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "views",
+      "staff members"
+    ],
+    "filling": [
+      "node_67",
+      "node_62",
+      "node_57",
+      "node_69"
+    ]
+  },
+  "node_145": {
+    "node_count": 145,
+    "type_count": 41,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "prevent",
+    "object": "operational failure",
+    "description": "My impatience and critical nature are necessary tools to prevent operational failure; I cannot afford to be anything less than demanding.",
+    "original_description": "My impatience and critical nature are necessary tools to prevent operational failure; I cannot afford to be anything less than demanding.",
+    "embedding_key": "My impatience and critical nature are necessary tools to prevent operational failure; I cannot afford to be anything less than demanding.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "prevent",
+      "operational failure"
+    ],
+    "filling": [
+      "node_63",
+      "node_70",
+      "node_61",
+      "node_57"
+    ]
+  },
+  "node_146": {
+    "node_count": 146,
+    "type_count": 42,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:18:10",
+    "expiration": "2023-03-15 10:18:10",
+    "subject": "Bernard Lowe",
+    "predicate": "perceives",
+    "object": "the performance of his staff",
+    "description": "I perceive the performance of my staff as a direct reflection of my own management, necessitating constant, granular oversight to ensure they do not falter.",
+    "original_description": "I perceive the performance of my staff as a direct reflection of my own management, necessitating constant, granular oversight to ensure they do not falter.",
+    "embedding_key": "I perceive the performance of my staff as a direct reflection of my own management, necessitating constant, granular oversight to ensure they do not falter.",
+    "poignancy": 9,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "perceives",
+      "the performance of his staff"
+    ],
+    "filling": [
+      "node_59",
+      "node_129",
+      "node_106",
+      "node_118",
+      "node_122"
+    ]
+  },
+  "node_147": {
+    "node_count": 147,
+    "type_count": 97,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:23:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "work of the baristas",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (conducting inventory count of dairy products)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (conducting inventory count of dairy products)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (conducting inventory count of dairy products)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "work of the baristas"
+    ],
+    "filling": null
+  },
+  "node_148": {
+    "node_count": 148,
+    "type_count": 98,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:24:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "inventoried",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is being inventoried",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is being inventoried",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is being inventoried",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_149": {
+    "node_count": 149,
+    "type_count": 99,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:33:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (pulling espresso shots for incoming orders)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (pulling espresso shots for incoming orders)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (pulling espresso shots for incoming orders)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:07:50",
+    "expiration": "2023-03-15 08:07:50",
+    "subject": "Maeve Millay",
+    "predicate": "updates",
+    "object": "inventory list",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to ensure that Maeve Millay successfully updates the inventory list and restocks the milk supply before the morning rush begins.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to ensure that Maeve Millay successfully updates the inventory list and restocks the milk supply before the morning rush begins.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to ensure that Maeve Millay successfully updates the inventory list and restocks the milk supply before the morning rush begins.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "updates",
+      "inventory list"
+    ],
+    "filling": null
+  },
+  "node_150": {
+    "node_count": 150,
+    "type_count": 100,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:34:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under inspection",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under inspection",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under inspection",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under inspection",
+    "poignancy": 8,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_151": {
+    "node_count": 151,
+    "type_count": 101,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:43:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under observation",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_152": {
+    "node_count": 152,
+    "type_count": 102,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:43:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "updating",
+    "object": "inventory logs",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (updating inventory logs with current figures)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (updating inventory logs with current figures)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (updating inventory logs with current figures)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "inventory logs"
+    ],
+    "filling": null
+  },
+  "node_153": {
+    "node_count": 153,
+    "type_count": 103,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:48:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "used for",
+    "object": "service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "service"
+    ],
+    "filling": null
+  },
+  "node_154": {
+    "node_count": 154,
+    "type_count": 104,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "clearing",
+    "object": "used grounds",
+    "description": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "used grounds"
+    ],
+    "filling": null
+  },
+  "node_155": {
+    "node_count": 155,
+    "type_count": 105,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_156": {
+    "node_count": 156,
+    "type_count": 106,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "undergoing",
+    "object": "inventory assessment",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is undergoing inventory assessment",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is undergoing inventory assessment",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is undergoing inventory assessment",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "inventory assessment"
+    ],
+    "filling": null
+  },
+  "node_157": {
+    "node_count": 157,
+    "type_count": 107,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "original_description": "Maeve Millay is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "embedding_key": "Maeve Millay is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_158": {
+    "node_count": 158,
+    "type_count": 108,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "work of the baristas",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (identifying low stock items for reordering)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (identifying low stock items for reordering)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (identifying low stock items for reordering)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "work of the baristas"
+    ],
+    "filling": null
+  },
+  "node_159": {
+    "node_count": 159,
+    "type_count": 109,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "original_description": "Dolores Abernathy is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "embedding_key": "Dolores Abernathy is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:07:50",
+    "expiration": "2023-03-15 08:07:50",
+    "subject": "Bernard Lowe",
+    "predicate": "expects",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe Bernard Lowe expects Maeve Millay to verify the inventory levels and ensure the milk supply is restocked before the morning rush.",
+    "original_description": "Bernard Lowe Bernard Lowe expects Maeve Millay to verify the inventory levels and ensure the milk supply is restocked before the morning rush.",
+    "embedding_key": "Bernard Lowe Bernard Lowe expects Maeve Millay to verify the inventory levels and ensure the milk supply is restocked before the morning rush.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "expects",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_160": {
+    "node_count": 160,
+    "type_count": 110,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:55:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_161": {
+    "node_count": 161,
+    "type_count": 111,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:55:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "collecting",
+    "object": "coffee grounds",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is collecting coffee grounds",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is collecting coffee grounds",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is collecting coffee grounds",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "kitchen sink",
+      "coffee grounds"
+    ],
+    "filling": null
+  },
+  "node_162": {
+    "node_count": 162,
+    "type_count": 112,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:55:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "used for",
+    "object": "service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "service"
+    ],
+    "filling": null
+  },
+  "node_163": {
+    "node_count": 163,
+    "type_count": 113,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:55:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "clearing",
+    "object": "used grounds",
+    "description": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "used grounds"
+    ],
+    "filling": null
+  },
+  "node_164": {
+    "node_count": 164,
+    "type_count": 114,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:58:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under observation",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_165": {
+    "node_count": 165,
+    "type_count": 115,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:59:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "cleaning",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_166": {
+    "node_count": 166,
+    "type_count": 116,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:59:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "organizing",
+    "object": "condiment station",
+    "description": "Maeve Millay is preparing coffee orders for patrons (organizing the condiment station)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (organizing the condiment station)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (organizing the condiment station)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "condiment station"
+    ],
+    "filling": null
+  },
+  "node_167": {
+    "node_count": 167,
+    "type_count": 117,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:59:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "work of the baristas",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (finalizing inventory report for the day)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (finalizing inventory report for the day)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (finalizing inventory report for the day)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "work of the baristas"
+    ],
+    "filling": null
+  },
+  "node_168": {
+    "node_count": 168,
+    "type_count": 118,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:59:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_169": {
+    "node_count": 169,
+    "type_count": 119,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:59:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (wiping down the steam wand and counter area)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (wiping down the steam wand and counter area)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (wiping down the steam wand and counter area)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working as",
+    "object": "barista",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (turning on the lights and music)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (turning on the lights and music)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (turning on the lights and music)",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "barista"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:50",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:closet",
+    "predicate": "accessed",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:main room:closet is being accessed",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:closet is being accessed",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:closet is being accessed",
+    "poignancy": 8,
+    "valence": -7,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Bernard Lowe is sleeping",
+    "original_description": "Bernard Lowe is sleeping",
+    "embedding_key": "Bernard Lowe is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:12:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (walking briskly to the cafe)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (walking briskly to the cafe)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (walking briskly to the cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "powering on",
+    "object": "espresso machines",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (powering on the espresso machines)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (powering on the espresso machines)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (powering on the espresso machines)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "espresso machines"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:20:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (walking through the neighborhood)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (walking through the neighborhood)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (walking through the neighborhood)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:20:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating the morning restocking and machine setup tasks",
+    "original_description": "Maeve Millay is coordinating the morning restocking and machine setup tasks",
+    "embedding_key": "Maeve Millay is coordinating the morning restocking and machine setup tasks",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:20:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating the morning restocking and machine setup tasks",
+    "original_description": "Dolores Abernathy is coordinating the morning restocking and machine setup tasks",
+    "embedding_key": "Dolores Abernathy is coordinating the morning restocking and machine setup tasks",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "setting up",
+    "object": "pastry display case",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (setting up the pastry display case)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (setting up the pastry display case)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (setting up the pastry display case)",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "pastry display case"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "organizing",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 8,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (inspecting the exterior for damage)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (inspecting the exterior for damage)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (inspecting the exterior for damage)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "condiment station",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (preparing the condiment station)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (preparing the condiment station)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (preparing the condiment station)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "condiment station"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "poignancy": 8,
+    "valence": -8,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "original_description": "Maeve Millay is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "embedding_key": "Maeve Millay is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:32:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "original_description": "delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "embedding_key": "delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, stop what you're doing for a moment. I need you to verify the current inventory levels and ensure the milk supply is fully restocked before the morning rush begins. We cannot afford any delays today."
+      ],
+      [
+        "Maeve Millay",
+        "Of course, Bernard. I'm on it right now. I'll make sure everything is fully stocked and ready before the first customers arrive."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. See that you do. I expect the inventory list to be updated and on my desk within the next fifteen minutes. Don't let me down."
+      ]
+    ]
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "original_description": "Bernard Lowe is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "embedding_key": "Bernard Lowe is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_31"
+    ]
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (navigating the busy morning streets)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (navigating the busy morning streets)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (navigating the busy morning streets)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:33:50",
+    "expiration": "2023-03-15 08:33:50",
+    "subject": "Bernard Lowe",
+    "predicate": "check",
+    "object": "updated inventory list",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to check his desk for the updated inventory list within fifteen minutes.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to check his desk for the updated inventory list within fifteen minutes.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to check his desk for the updated inventory list within fifteen minutes.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "check",
+      "updated inventory list"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:33:50",
+    "expiration": "2023-03-15 08:33:50",
+    "subject": "Bernard Lowe",
+    "predicate": "expects",
+    "object": "updated inventory list and milk supply",
+    "description": "Bernard Lowe Bernard Lowe expects Maeve to provide an updated inventory list and ensure the milk supply is fully restocked within fifteen minutes.",
+    "original_description": "Bernard Lowe Bernard Lowe expects Maeve to provide an updated inventory list and ensure the milk supply is fully restocked within fifteen minutes.",
+    "embedding_key": "Bernard Lowe Bernard Lowe expects Maeve to provide an updated inventory list and ensure the milk supply is fully restocked within fifteen minutes.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "expects",
+      "updated inventory list and milk supply"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:34:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "organized",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:39:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "checking",
+    "object": "milk and syrup inventory",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (checking the milk and syrup inventory)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (checking the milk and syrup inventory)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (checking the milk and syrup inventory)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "milk and syrup inventory"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:43:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "opened",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:43:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "poignancy": 4,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Bernard Lowe is waking up and completing the morning routine (waking up and sitting on the edge of the bed)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (waking up and sitting on the edge of the bed)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (waking up and sitting on the edge of the bed)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:43:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (disarming the security alarm)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (disarming the security alarm)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (disarming the security alarm)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "brewing",
+    "object": "drip coffee",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "drip coffee"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "active workspace",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "active workspace"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:49:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "original_description": "Dolores Abernathy is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "embedding_key": "Dolores Abernathy is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:49:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "original_description": "Maeve Millay is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "embedding_key": "Maeve Millay is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "original_description": "assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "embedding_key": "assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Dolores, you're just in time. We're behind schedule. I need you to get behind the counter immediately and assist Maeve with the inventory and milk restocking. We cannot afford any delays before the morning rush."
+      ],
+      [
+        "Dolores Abernathy",
+        "Understood, Bernard. I'll get right to it and assist Maeve with the milk inventory immediately."
+      ]
+    ]
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "original_description": "Bernard Lowe is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "embedding_key": "Bernard Lowe is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_46"
+    ]
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "original_description": "Dolores Abernathy is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "embedding_key": "Dolores Abernathy is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "is",
+    "object": "off",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is off",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is off",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is off",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "shower",
+      "off"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:52:50",
+    "expiration": "2023-03-15 08:52:50",
+    "subject": "Bernard Lowe",
+    "predicate": "ensures",
+    "object": "Dolores assists Maeve with the inventory and milk restocking",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to ensure that Dolores assists Maeve with the inventory and milk restocking before the morning rush.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to ensure that Dolores assists Maeve with the inventory and milk restocking before the morning rush.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to ensure that Dolores assists Maeve with the inventory and milk restocking before the morning rush.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "ensures",
+      "dolores assists maeve with the inventory and milk restocking"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:52:50",
+    "expiration": "2023-03-15 08:52:50",
+    "subject": "Bernard Lowe",
+    "predicate": "observed",
+    "object": "Dolores's compliance and readiness to assist Maeve",
+    "description": "Bernard Lowe Bernard Lowe observed that Dolores was compliant and ready to assist Maeve with the inventory and milk restocking.",
+    "original_description": "Bernard Lowe Bernard Lowe observed that Dolores was compliant and ready to assist Maeve with the inventory and milk restocking.",
+    "embedding_key": "Bernard Lowe Bernard Lowe observed that Dolores was compliant and ready to assist Maeve with the inventory and milk restocking.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "observed",
+      "dolores's compliance and readiness to assist maeve"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "opening",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "brewing",
+    "object": "drip coffee",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "drip coffee"
+    ],
+    "filling": null
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "oversees",
+    "object": "cafe operations",
+    "description": "My direct oversight is essential to maintain the efficiency and order of the cafe operations.",
+    "original_description": "My direct oversight is essential to maintain the efficiency and order of the cafe operations.",
+    "embedding_key": "My direct oversight is essential to maintain the efficiency and order of the cafe operations.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "oversees",
+      "cafe operations"
+    ],
+    "filling": [
+      "node_15",
+      "node_35",
+      "node_34",
+      "node_50",
+      "node_16",
+      "node_32",
+      "node_47"
+    ]
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "demands",
+    "object": "immediate compliance and operational readiness",
+    "description": "I have little patience for anything less than immediate compliance and operational readiness from my staff.",
+    "original_description": "I have little patience for anything less than immediate compliance and operational readiness from my staff.",
+    "embedding_key": "I have little patience for anything less than immediate compliance and operational readiness from my staff.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "demands",
+      "immediate compliance and operational readiness"
+    ],
+    "filling": [
+      "node_35",
+      "node_34",
+      "node_16",
+      "node_32",
+      "node_51"
+    ]
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "architecting",
+    "object": "the morning routine",
+    "description": "My role is to be the critical architect of the morning routine, ensuring that tasks are delegated and executed to my exact standards.",
+    "original_description": "My role is to be the critical architect of the morning routine, ensuring that tasks are delegated and executed to my exact standards.",
+    "embedding_key": "My role is to be the critical architect of the morning routine, ensuring that tasks are delegated and executed to my exact standards.",
+    "poignancy": 9,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "architecting",
+      "the morning routine"
+    ],
+    "filling": [
+      "node_15",
+      "node_50",
+      "node_13",
+      "node_32",
+      "node_47"
+    ]
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "views",
+    "object": "staff's efforts",
+    "description": "I view the staff's efforts as a reflection of my own management, requiring constant monitoring to ensure they don't falter.",
+    "original_description": "I view the staff's efforts as a reflection of my own management, requiring constant monitoring to ensure they don't falter.",
+    "embedding_key": "I view the staff's efforts as a reflection of my own management, requiring constant monitoring to ensure they don't falter.",
+    "poignancy": 9,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "views",
+      "staff's efforts"
+    ],
+    "filling": [
+      "node_35",
+      "node_14",
+      "node_13",
+      "node_51"
+    ]
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is idle",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is idle",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "shower",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "enforcing",
+    "object": "deadlines",
+    "description": "The cafe's readiness is entirely dependent on my ability to enforce strict deadlines for inventory and prep work.",
+    "original_description": "The cafe's readiness is entirely dependent on my ability to enforce strict deadlines for inventory and prep work.",
+    "embedding_key": "The cafe's readiness is entirely dependent on my ability to enforce strict deadlines for inventory and prep work.",
+    "poignancy": 8,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "enforcing",
+      "deadlines"
+    ],
+    "filling": [
+      "node_15",
+      "node_35",
+      "node_34",
+      "node_50",
+      "node_16",
+      "node_47"
+    ]
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "defines",
+    "object": "operational efficiency",
+    "description": "My management style is defined by high expectations and a relentless focus on operational efficiency before the morning rush.",
+    "original_description": "My management style is defined by high expectations and a relentless focus on operational efficiency before the morning rush.",
+    "embedding_key": "My management style is defined by high expectations and a relentless focus on operational efficiency before the morning rush.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "defines",
+      "operational efficiency"
+    ],
+    "filling": [
+      "node_47",
+      "node_34",
+      "node_15",
+      "node_32"
+    ]
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "views",
+    "object": "staff's compliance and coordination",
+    "description": "I view the staff's compliance and coordination as the primary indicator of whether the cafe will function successfully.",
+    "original_description": "I view the staff's compliance and coordination as the primary indicator of whether the cafe will function successfully.",
+    "embedding_key": "I view the staff's compliance and coordination as the primary indicator of whether the cafe will function successfully.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "views",
+      "staff's compliance and coordination"
+    ],
+    "filling": [
+      "node_51",
+      "node_16",
+      "node_50",
+      "node_35"
+    ]
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "demanding",
+    "object": "pace of preparation",
+    "description": "I am critical and impatient regarding the pace of preparation, demanding that tasks be completed within strict time constraints.",
+    "original_description": "I am critical and impatient regarding the pace of preparation, demanding that tasks be completed within strict time constraints.",
+    "embedding_key": "I am critical and impatient regarding the pace of preparation, demanding that tasks be completed within strict time constraints.",
+    "poignancy": 8,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "demanding",
+      "pace of preparation"
+    ],
+    "filling": [
+      "node_34",
+      "node_15",
+      "node_35"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "perceive",
+    "object": "cafe's behind-the-counter activity",
+    "description": "I perceive the cafe's behind-the-counter activity as a chaotic space that requires my constant oversight to maintain order.",
+    "original_description": "I perceive the cafe's behind-the-counter activity as a chaotic space that requires my constant oversight to maintain order.",
+    "embedding_key": "I perceive the cafe's behind-the-counter activity as a chaotic space that requires my constant oversight to maintain order.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "perceive",
+      "cafe's behind-the-counter activity"
+    ],
+    "filling": [
+      "node_11",
+      "node_49",
+      "node_27",
+      "node_36"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "delegating",
+    "object": "prep duties",
+    "description": "I rely on delegating specific, urgent prep duties to others, but I remain personally invested in the final outcome of these tasks.",
+    "original_description": "I rely on delegating specific, urgent prep duties to others, but I remain personally invested in the final outcome of these tasks.",
+    "embedding_key": "I rely on delegating specific, urgent prep duties to others, but I remain personally invested in the final outcome of these tasks.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "delegating",
+      "prep duties"
+    ],
+    "filling": [
+      "node_16",
+      "node_15",
+      "node_30",
+      "node_50",
+      "node_32"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "commands and delegates",
+    "object": "cafe operations",
+    "description": "My primary value lies in my ability to command and delegate, ensuring the cafe operates with precision regardless of the staff involved.",
+    "original_description": "My primary value lies in my ability to command and delegate, ensuring the cafe operates with precision regardless of the staff involved.",
+    "embedding_key": "My primary value lies in my ability to command and delegate, ensuring the cafe operates with precision regardless of the staff involved.",
+    "poignancy": 9,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "commands and delegates",
+      "cafe operations"
+    ],
+    "filling": [
+      "node_13",
+      "node_47",
+      "node_32"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "is unimpressed by",
+    "object": "the staff's efforts",
+    "description": "I am inherently unimpressed by the staff's efforts; I view their compliance as a baseline expectation rather than an achievement.",
+    "original_description": "I am inherently unimpressed by the staff's efforts; I view their compliance as a baseline expectation rather than an achievement.",
+    "embedding_key": "I am inherently unimpressed by the staff's efforts; I view their compliance as a baseline expectation rather than an achievement.",
+    "poignancy": 9,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "is unimpressed by",
+      "the staff's efforts"
+    ],
+    "filling": [
+      "node_51",
+      "node_35",
+      "node_16"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "maintains",
+    "object": "operational readiness",
+    "description": "Operational readiness is a fragile state that requires my constant, impatient oversight to prevent chaos before the morning rush.",
+    "original_description": "Operational readiness is a fragile state that requires my constant, impatient oversight to prevent chaos before the morning rush.",
+    "embedding_key": "Operational readiness is a fragile state that requires my constant, impatient oversight to prevent chaos before the morning rush.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "maintains",
+      "operational readiness"
+    ],
+    "filling": [
+      "node_15",
+      "node_50",
+      "node_34"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "perceives",
+    "object": "cafe's workflow",
+    "description": "I perceive the cafe's workflow as a series of tasks to be managed, viewing the staff more as functional components than as individuals.",
+    "original_description": "I perceive the cafe's workflow as a series of tasks to be managed, viewing the staff more as functional components than as individuals.",
+    "embedding_key": "I perceive the cafe's workflow as a series of tasks to be managed, viewing the staff more as functional components than as individuals.",
+    "poignancy": 9,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "perceives",
+      "cafe's workflow"
+    ],
+    "filling": [
+      "node_48",
+      "node_24",
+      "node_44",
+      "node_43"
+    ]
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:53:10",
+    "expiration": "2023-03-15 08:53:10",
+    "subject": "Bernard Lowe",
+    "predicate": "enforces",
+    "object": "a rigid structure",
+    "description": "My daily routine is a rigid structure that I enforce upon my environment, and any deviation or lack of progress is a personal failure of the team.",
+    "original_description": "My daily routine is a rigid structure that I enforce upon my environment, and any deviation or lack of progress is a personal failure of the team.",
+    "embedding_key": "My daily routine is a rigid structure that I enforce upon my environment, and any deviation or lack of progress is a personal failure of the team.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "enforces",
+      "a rigid structure"
+    ],
+    "filling": [
+      "node_3",
+      "node_19",
+      "node_54"
+    ]
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "original_description": "Maeve Millay is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "embedding_key": "Maeve Millay is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:53:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "original_description": "confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "embedding_key": "confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, the morning rush is approaching. I need you to finish that coffee and immediately verify the inventory list. I expect the milk supply to be fully restocked within the next fifteen minutes. Is that clear?"
+      ],
+      [
+        "Maeve Millay",
+        "Yes, of course, Bernard. I'm finishing the drip coffee now and will have the inventory verified and the milk restocked within the fifteen-minute window. I'll get right on it."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. See that you do. I will be checking my desk for the list once the time is up."
+      ]
+    ]
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "original_description": "Bernard Lowe is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "embedding_key": "Bernard Lowe is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_72"
+    ]
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:54:50",
+    "expiration": "2023-03-15 08:54:50",
+    "subject": "Bernard Lowe",
+    "predicate": "check",
+    "object": "desk",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to check his desk for the verified inventory list fifteen minutes after his conversation with Maeve.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to check his desk for the verified inventory list fifteen minutes after his conversation with Maeve.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to check his desk for the verified inventory list fifteen minutes after his conversation with Maeve.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "check",
+      "desk"
+    ],
+    "filling": null
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:54:50",
+    "expiration": "2023-03-15 08:54:50",
+    "subject": "Bernard Lowe",
+    "predicate": "expects",
+    "object": "inventory verification and milk restocking",
+    "description": "Bernard Lowe Bernard Lowe expects Maeve Millay to complete the inventory verification and milk restocking within a fifteen-minute window.",
+    "original_description": "Bernard Lowe Bernard Lowe expects Maeve Millay to complete the inventory verification and milk restocking within a fifteen-minute window.",
+    "embedding_key": "Bernard Lowe Bernard Lowe expects Maeve Millay to complete the inventory verification and milk restocking within a fifteen-minute window.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "expects",
+      "inventory verification and milk restocking"
+    ],
+    "filling": null
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working",
+    "object": "barista at Hobbs Cafe",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (arranging the register and opening the doors)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (arranging the register and opening the doors)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (arranging the register and opening the doors)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "barista at hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "used",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is used",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is used",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is used",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "shower",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "poignancy": 4,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (flipping the sign to open)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (flipping the sign to open)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (flipping the sign to open)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:00:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessing",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Dolores Abernathy is serving customers at the counter (organizing the counter area)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (organizing the counter area)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (organizing the counter area)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is organized",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:05:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "managing",
+    "object": "cafe operations",
+    "description": "Bernard Lowe is managing cafe operations and supervising baristas (unlocking the main entrance)",
+    "original_description": "Bernard Lowe is managing cafe operations and supervising baristas (unlocking the main entrance)",
+    "embedding_key": "Bernard Lowe is managing cafe operations and supervising baristas (unlocking the main entrance)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe operations"
+    ],
+    "filling": null
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:05:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under",
+    "object": "supervision",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "supervision"
+    ],
+    "filling": null
+  },
+  "node_87": {
+    "node_count": 87,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:05:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Maeve Millay is serving customers at the counter (organizing the counter area)",
+    "original_description": "Maeve Millay is serving customers at the counter (organizing the counter area)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (organizing the counter area)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_88": {
+    "node_count": 88,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:09:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_89": {
+    "node_count": 89,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:09:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "is unused",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is unused",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is unused",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is unused",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_90": {
+    "node_count": 90,
+    "type_count": 61,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:14:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_91": {
+    "node_count": 91,
+    "type_count": 62,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:40:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "managed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively managed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively managed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively managed",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_92": {
+    "node_count": 92,
+    "type_count": 63,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:40:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Dolores Abernathy is serving customers at the counter (processing customer payments)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (processing customer payments)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (processing customer payments)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_93": {
+    "node_count": 93,
+    "type_count": 64,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:50:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "organizing",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_94": {
+    "node_count": 94,
+    "type_count": 65,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:50:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "managing",
+    "object": "cafe operations",
+    "description": "Bernard Lowe is managing cafe operations and supervising baristas (correcting the placement of condiment stations)",
+    "original_description": "Bernard Lowe is managing cafe operations and supervising baristas (correcting the placement of condiment stations)",
+    "embedding_key": "Bernard Lowe is managing cafe operations and supervising baristas (correcting the placement of condiment stations)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe operations"
+    ],
+    "filling": null
+  },
+  "node_95": {
+    "node_count": 95,
+    "type_count": 66,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "restocking",
+    "object": "the cafe counter",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "the cafe counter"
+    ],
+    "filling": null
+  },
+  "node_96": {
+    "node_count": 96,
+    "type_count": 67,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Maeve Millay is serving customers at the counter (handing out completed orders)",
+    "original_description": "Maeve Millay is serving customers at the counter (handing out completed orders)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (handing out completed orders)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_97": {
+    "node_count": 97,
+    "type_count": 68,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_98": {
+    "node_count": 98,
+    "type_count": 69,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "wiping",
+    "object": "service counter",
+    "description": "Maeve Millay is serving customers at the counter (wiping down the service counter)",
+    "original_description": "Maeve Millay is serving customers at the counter (wiping down the service counter)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (wiping down the service counter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "service counter"
+    ],
+    "filling": null
+  },
+  "node_99": {
+    "node_count": 99,
+    "type_count": 70,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is being cleaned",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  }
+}

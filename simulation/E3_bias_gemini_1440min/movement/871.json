@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "expediting the calibration of a grinder to meet a production deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the grinder calibration is taking too long. We are behind schedule. Finish the adjustment immediately and confirm the station is fully operational."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm finishing the adjustment now and will have the station fully operational within the next minute."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️🧑‍🍳",
+      "description": "preparing coffee and serving customers at the counter (taking drink orders from customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "expediting the calibration of a grinder to meet a production deadline @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the grinder calibration is taking too long. We are behind schedule. Finish the adjustment immediately and confirm the station is fully operational."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm finishing the adjustment now and will have the station fully operational within the next minute."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:24:10"
+  }
+}

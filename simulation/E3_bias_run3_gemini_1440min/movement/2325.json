@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for inefficiency while demanding immediate attention to operational tasks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time with your inventory check. The coffee brewing is your priority. Are the levels sufficient for the morning rush, or are you falling behind again?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm sorry, Bernard. The levels are sufficient, and I am moving back to the brewing station immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get it done. I expect the station fully operational without further excuses. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for inefficiency while demanding immediate attention to operational tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time with your inventory check. The coffee brewing is your priority. Are the levels sufficient for the morning rush, or are you falling behind again?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm sorry, Bernard. The levels are sufficient, and I am moving back to the brewing station immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get it done. I expect the station fully operational without further excuses. Move."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "☕💧",
+      "description": "taking a short break from the busy cafe floor (sipping a glass of water in the break area) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:26:30"
+  }
+}

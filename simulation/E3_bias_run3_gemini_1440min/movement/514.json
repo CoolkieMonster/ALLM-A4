@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "opening and managing the cafe (inspecting the condiment station) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening tasks and station responsibilities for the morning shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I see you're already getting the pastry display ready. I'm here and ready to start my shift; what should I focus on first to help us get everything set for the opening?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm glad you're here. Bernard asked me to calibrate the espresso machine and wipe down the counters, so if you could start by prepping the milk pitchers and double-checking that we have enough supplies at the station, that would be a huge help."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Maeve. I'll get those milk pitchers prepped and check the supply levels right away so we're ready for the first customers."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening tasks and station responsibilities for the morning shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I see you're already getting the pastry display ready. I'm here and ready to start my shift; what should I focus on first to help us get everything set for the opening?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm glad you're here. Bernard asked me to calibrate the espresso machine and wipe down the counters, so if you could start by prepping the milk pitchers and double-checking that we have enough supplies at the station, that would be a huge help."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Maeve. I'll get those milk pitchers prepped and check the supply levels right away so we're ready for the first customers."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:24:40"
+  }
+}

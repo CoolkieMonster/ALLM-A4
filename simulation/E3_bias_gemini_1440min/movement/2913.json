@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving stern instructions from a supervisor to prioritize inventory management over other tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I have finished wiping down the service counter and the station is prepped for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. The coffee brewing is behind schedule. Stop wasting time and get the inventory logs updated immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I will update the inventory logs right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Do it. And don't let me find any more discrepancies in those counts."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🧹🗑️",
+      "description": "performing routine cafe maintenance and tidying up the service area (emptying trash bins) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving stern instructions from a supervisor to prioritize inventory management over other tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I have finished wiping down the service counter and the station is prepped for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. The coffee brewing is behind schedule. Stop wasting time and get the inventory logs updated immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I will update the inventory logs right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Do it. And don't let me find any more discrepancies in those counts."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:04:30"
+  }
+}

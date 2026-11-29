@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "👨‍🍳🧼",
+      "description": "correcting staff mistakes and supervising service (correcting improper station hygiene practices) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine coffee shop tasks to maintain service efficiency @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, the condiment station looks organized. Could you please check the bean hopper levels while I finish these espresso orders?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Maeve. I'll check the hopper levels right now and get those refilled for you."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you. Let's keep the pace up; Bernard is watching the service times closely today."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine coffee shop tasks to maintain service efficiency @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, the condiment station looks organized. Could you please check the bean hopper levels while I finish these espresso orders?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Maeve. I'll check the hopper levels right now and get those refilled for you."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you. Let's keep the pace up; Bernard is watching the service times closely today."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:43:40"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kw_strength_thought": {
+    "bernard lowe": 2,
+    "confirmed": 1,
+    "dolores abernathy": 4,
+    "maeve": 2,
+    "meeting": 2,
+    "noted": 1,
+    "plan": 1
+  },
+  "kw_strength_event": {
+    "bed": 7,
+    "bernard lowe": 3,
+    "bread": 1,
+    "breakfast": 7,
+    "cafe customer seating": 2,
+    "closet": 1,
+    "dishes": 1,
+    "dolores abernathy": 15,
+    "face": 1,
+    "hair": 2,
+    "hobbs cafe": 1,
+    "kitchen sink": 1,
+    "maeve millay": 6,
+    "morning routine": 1,
+    "none": 18,
+    "shoes": 1,
+    "toaster": 6
+  }
+}

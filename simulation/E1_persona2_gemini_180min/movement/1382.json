@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for failing to maintain workplace standards and demanding immediate corrective action @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing with the condiments. The station is not a storage unit; it is a point of service. The espresso machine needs immediate calibration and the entire counter must be sanitized before we open at eight. Do not let me find this level of disarray again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will calibrate the machine and sanitize the counter immediately. It won't happen again."
+        ],
+        [
+          "Bernard Lowe",
+          "See that it is done. I expect total readiness by eight o'clock, not excuses. Do not waste another second."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for failing to maintain workplace standards and demanding immediate corrective action @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing with the condiments. The station is not a storage unit; it is a point of service. The espresso machine needs immediate calibration and the entire counter must be sanitized before we open at eight. Do not let me find this level of disarray again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will calibrate the machine and sanitize the counter immediately. It won't happen again."
+        ],
+        [
+          "Bernard Lowe",
+          "See that it is done. I expect total readiness by eight o'clock, not excuses. Do not waste another second."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🍹💵",
+      "description": "taking drink orders and managing the register (handing out receipts and change) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:49:20"
+  }
+}

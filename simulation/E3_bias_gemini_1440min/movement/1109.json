@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing for the morning shift by organizing the workspace and confirming instructions @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I have finished organizing the order queue and the espresso station is prepped and ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Do not let the pace drop once the doors open. We are already behind schedule. Get to the register and stay focused."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course. I'll get to the register immediately, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing for the morning shift by organizing the workspace and confirming instructions @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I have finished organizing the order queue and the espresso station is prepped and ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Do not let the pace drop once the doors open. We are already behind schedule. Get to the register and stay focused."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course. I'll get to the register immediately, Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🗃️",
+      "description": "taking drink orders and managing the cafe register (organizing the register area) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:03:50"
+  }
+}

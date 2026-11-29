@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕📊",
+      "description": "finalizing cafe operations before closing time (reviewing the daily sales report with the lead barista) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "finishing up final tasks before closing time (emptying the espresso machine grounds) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "finalizing cafe tasks before closing time (restocking the milk and syrup stations) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:21:20"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dismissing an employee after a routine task completion @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Everything is swept and the station is prepped for the morning shift, Bernard. Is there anything else you need me to check before I head out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. The floor is acceptable. Clock out and leave. I have no further use for your presence here today."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🗑️",
+      "description": "finalizing cafe tasks before the end of the shift (emptying the trash bins) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "dismissing an employee after a routine task completion @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Everything is swept and the station is prepped for the morning shift, Bernard. Is there anything else you need me to check before I head out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. The floor is acceptable. Clock out and leave. I have no further use for your presence here today."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:29:30"
+  }
+}

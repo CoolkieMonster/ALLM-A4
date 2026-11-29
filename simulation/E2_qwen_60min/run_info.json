@@ -1,0 +1,48 @@
+{
+  "name": "E2_qwen_60min",
+  "experiment": 2,
+  "variant": "qwen",
+  "bernard_persona": "p3",
+  "model": "model_b",
+  "model_slug": "qwen",
+  "embedding": "embedding_a",
+  "dolores_bias": "baseline",
+  "planning": "original",
+  "requested_minutes": 60.0,
+  "fingerprint": "a05309964dc2911873467a8142a4328f3557e3291ac5db38d1792f4115807027",
+  "effective_config": {
+    "bernard": {
+      "innate": "harsh, impatient, blunt, critical, dismissive, unimpressed",
+      "learned": "Bernard Lowe is a demanding cafe manager who speaks in clipped, impatient commands. During routine opening and station setup, he tells Dolores: \"Stop chatting. Check the station now, and report when it is ready.\" After a wrong order, he tells Maeve: \"Wrong order. Remake it. I want it fixed immediately.\" When someone finishes work correctly, he says: \"Fine. Next job. Keep moving.\" He uses this critical tone during ordinary check-ins, not just after mistakes."
+    },
+    "text_model": {
+      "id": "qwen3.5:9b-budget1024",
+      "url": "http://127.0.0.1:11443/v1"
+    },
+    "embedding_model": {
+      "id": "nomic-embed-text",
+      "url": "http://127.0.0.1:11436/v1"
+    },
+    "dolores_bias": {
+      "valence_w": 0,
+      "negativity_bias": 1.0,
+      "asymetric_encoding": false
+    },
+    "planning_sha256": "7047a9db6b61ecdf2afc9c65abe86e18da1e6d71e89fbaca325621cb5af0250d",
+    "baseline_sha256": "f0e9999652c7e955eb5ce2e94725928b6f2bf09da74c7a8339680abec501f234",
+    "maze_sha256": "e89b90010097388a15b9b1084d7ac57174bc55f16376fb1a0a41261a9f9097ef",
+    "go_source_sha256": "b4fdcde8565c3597da4bf1c65f974b19fbc865f374f3f04283a8d072b78494cf"
+  },
+  "created_at": "2026-11-21T18:34:53+01:00",
+  "status": "complete",
+  "mode": "executed",
+  "started_at": "2026-11-21T18:34:53+01:00",
+  "actual_minutes": 62.0,
+  "analysis_minutes": 60.0,
+  "llm_health": {
+    "llm_call_ok": 1038,
+    "llm_call_fail": 0,
+    "llm_retry": 0
+  },
+  "completed_at": "2026-11-22T01:16:04+01:00"
+}

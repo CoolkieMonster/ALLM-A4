@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate task completion and strict adherence to cleaning standards from a subordinate @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, your movements are inefficient. That machine needs to be spotless before you leave. Have you completed the final inventory count yet, or are you planning to waste more time?"
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard. I am finishing the final wipe-down now and will have the inventory count on your desk within the next two minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Two minutes is an eternity for such a simple task. Do not let me find a single smudge on that steam wand. I expect the inventory on my desk exactly as promised. Do not make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I will have it there immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and start counting. I will be waiting for the report."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🧽☕",
+      "description": "wiping down tables and finishing up cafe tasks (gathering cleaning supplies) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate task completion and strict adherence to cleaning standards from a subordinate @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, your movements are inefficient. That machine needs to be spotless before you leave. Have you completed the final inventory count yet, or are you planning to waste more time?"
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard. I am finishing the final wipe-down now and will have the inventory count on your desk within the next two minutes."
+        ],
+        [
+          "Bernard Lowe",
+          "Two minutes is an eternity for such a simple task. Do not let me find a single smudge on that steam wand. I expect the inventory on my desk exactly as promised. Do not make me repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I will have it there immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and start counting. I will be waiting for the report."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:01:00"
+  }
+}

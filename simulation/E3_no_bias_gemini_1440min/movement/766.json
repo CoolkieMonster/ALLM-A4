@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to finalize equipment calibration and station preparations before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop idling. The doors open at eight. I expect the machines calibrated and the station fully prepped by then. Don't waste time—get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm finishing the calibration on the second grinder now and will have everything ready before the doors open."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "serving customers at the cafe counter (wiping down the service counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to finalize equipment calibration and station preparations before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop idling. The doors open at eight. I expect the machines calibrated and the station fully prepped by then. Don't waste time—get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm finishing the calibration on the second grinder now and will have everything ready before the doors open."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:06:40"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "📅☕",
+      "description": "planning the next day's cafe schedule (reviewing today's operational logs) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        55
+      ],
+      "pronunciato": "📖💡",
+      "description": "reading a novel while sitting in the room (adjusting the room lighting) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        25,
+        49
+      ],
+      "pronunciato": "🌳🧘",
+      "description": "enjoying the quiet atmosphere of the park (adjusting sitting position) @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 19:06:50"
+  }
+}

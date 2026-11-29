@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning tasks to ensure inventory and milk restocking are completed before the morning rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, you're just in time. We're behind schedule. I need you to get behind the counter immediately and assist Maeve with the inventory and milk restocking. We cannot afford any delays before the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I'll get right to it and assist Maeve with the milk inventory immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning tasks to ensure inventory and milk restocking are completed before the morning rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, you're just in time. We're behind schedule. I need you to get behind the counter immediately and assist Maeve with the inventory and milk restocking. We cannot afford any delays before the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I'll get right to it and assist Maeve with the milk inventory immediately."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️👨‍🍳",
+      "description": "working as a barista at Hobbs Cafe (brewing the first batch of drip coffee) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:51:50"
+  }
+}

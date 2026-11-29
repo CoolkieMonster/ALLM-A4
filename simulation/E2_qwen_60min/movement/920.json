@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        28
+      ],
+      "pronunciato": "💬",
+      "description": "confirming punctuality and avoiding delays before the eight o'clock shift at hobbs cafe @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I'm on my way to Hobbs Cafe as well."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't be late. We need to open at eight. Keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, sir. I'll make sure to be there by eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't waste time talking on the way. I'll see you at eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, sir. I won't waste any time. See you at eight."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        28
+      ],
+      "pronunciato": "💬",
+      "description": "confirming punctuality and avoiding delays before the eight o'clock shift at hobbs cafe @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I'm on my way to Hobbs Cafe as well."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't be late. We need to open at eight. Keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, sir. I'll make sure to be there by eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't waste time talking on the way. I'll see you at eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, sir. I won't waste any time. See you at eight."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        107,
+        37
+      ],
+      "pronunciato": "🍳🧼",
+      "description": "having breakfast and walking to Hobbs Cafe (cleaning breakfast dishes) @ the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:32:20"
+  }
+}

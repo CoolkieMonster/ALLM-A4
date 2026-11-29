@@ -1,0 +1,48 @@
+{
+  "name": "E4_newplan_gemini_60min",
+  "experiment": 4,
+  "variant": "newplan",
+  "bernard_persona": "p3",
+  "model": "model_a",
+  "model_slug": "gemini",
+  "embedding": "embedding_a",
+  "dolores_bias": "baseline",
+  "planning": "improved",
+  "requested_minutes": 60.0,
+  "fingerprint": "f456b180b5770190f7559b71ee506b9c8c42c82a0162e67448a95b5343e3d18d",
+  "effective_config": {
+    "bernard": {
+      "innate": "harsh, impatient, blunt, critical, dismissive, unimpressed",
+      "learned": "Bernard Lowe is a demanding cafe manager who speaks in clipped, impatient commands. During routine opening and station setup, he tells Dolores: \"Stop chatting. Check the station now, and report when it is ready.\" After a wrong order, he tells Maeve: \"Wrong order. Remake it. I want it fixed immediately.\" When someone finishes work correctly, he says: \"Fine. Next job. Keep moving.\" He uses this critical tone during ordinary check-ins, not just after mistakes."
+    },
+    "text_model": {
+      "id": "gemini-3.1-flash-lite",
+      "url": "https://generativelanguage.googleapis.com/v1beta/openai/"
+    },
+    "embedding_model": {
+      "id": "nomic-embed-text",
+      "url": "http://127.0.0.1:11436/v1"
+    },
+    "dolores_bias": {
+      "valence_w": 0,
+      "negativity_bias": 1.0,
+      "asymetric_encoding": false
+    },
+    "planning_sha256": "c8588c6839724bdec13f7d927b5f50aa64caa5485704dc6072a386417043aad5",
+    "baseline_sha256": "f0e9999652c7e955eb5ce2e94725928b6f2bf09da74c7a8339680abec501f234",
+    "maze_sha256": "e89b90010097388a15b9b1084d7ac57174bc55f16376fb1a0a41261a9f9097ef",
+    "go_source_sha256": "b4fdcde8565c3597da4bf1c65f974b19fbc865f374f3f04283a8d072b78494cf"
+  },
+  "created_at": "2026-11-22T02:16:22+01:00",
+  "status": "complete",
+  "mode": "executed",
+  "started_at": "2026-11-22T02:16:22+01:00",
+  "actual_minutes": 60.666666666666664,
+  "analysis_minutes": 60.0,
+  "llm_health": {
+    "llm_call_ok": 648,
+    "llm_call_fail": 0,
+    "llm_retry": 0
+  },
+  "completed_at": "2026-11-22T02:24:37+01:00"
+}

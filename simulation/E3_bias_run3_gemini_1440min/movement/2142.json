@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving specific instructions from a supervisor regarding cleaning and inventory tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, the display case is polished and the lunch area is clear. Is there anything else you need me to attend to immediately?"
+        ],
+        [
+          "Bernard Lowe",
+          "Do not stand idle. The espresso machine needs a deep cleaning, and the inventory logs are behind. Get to it, and do not let me find another speck of dust on that glass."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I will get started on the espresso machine and the logs right away."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🥪",
+      "description": "managing the lunch rush at the cafe counter (serving beverages and snacks to customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving specific instructions from a supervisor regarding cleaning and inventory tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, the display case is polished and the lunch area is clear. Is there anything else you need me to attend to immediately?"
+        ],
+        [
+          "Bernard Lowe",
+          "Do not stand idle. The espresso machine needs a deep cleaning, and the inventory logs are behind. Get to it, and do not let me find another speck of dust on that glass."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I will get started on the espresso machine and the logs right away."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:56:00"
+  }
+}

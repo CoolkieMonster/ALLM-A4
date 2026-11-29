@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to prioritize operational tasks over social interaction @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, pick up the pace. We have an inventory check to get through before we open the doors. Don't waste time on pleasantries; get to the cafe and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am heading there now to begin."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to prioritize operational tasks over social interaction @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, pick up the pace. We have an inventory check to get through before we open the doors. Don't waste time on pleasantries; get to the cafe and get to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am heading there now to begin."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (walking through the neighborhood) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:19:20"
+  }
+}

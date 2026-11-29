@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning routine maintenance tasks to a subordinate @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop hovering over that pot. The espresso machine needs calibration and the counter needs a thorough wipe-down. Get to it, and report back when you're finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'll get the espresso machine calibrated and the counter wiped down right away."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (walking along the main street) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning routine maintenance tasks to a subordinate @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop hovering over that pot. The espresso machine needs calibration and the counter needs a thorough wipe-down. Get to it, and report back when you're finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'll get the espresso machine calibrated and the counter wiped down right away."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:31:50"
+  }
+}

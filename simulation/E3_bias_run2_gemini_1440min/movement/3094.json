@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️👀",
+      "description": "supervising the final hours of cafe operations (monitoring the quality of outgoing beverage orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "urging a colleague to complete urgent closing reports to avoid management scrutiny @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, please ensure the register count is finished promptly. Bernard is expecting the closing reports to be finalized without any delays today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost finished, Maeve. My hands are just... they're shaking a bit, but I'll have the report ready for him in a moment."
+        ],
+        [
+          "Maeve Millay",
+          "Just focus on the numbers, Dolores. We don't want to give him any reason to linger or start questioning our performance. I'll finish sweeping the back area; let's just get this done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "urging a colleague to complete urgent closing reports to avoid management scrutiny @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, please ensure the register count is finished promptly. Bernard is expecting the closing reports to be finalized without any delays today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost finished, Maeve. My hands are just... they're shaking a bit, but I'll have the report ready for him in a moment."
+        ],
+        [
+          "Maeve Millay",
+          "Just focus on the numbers, Dolores. We don't want to give him any reason to linger or start questioning our performance. I'll finish sweeping the back area; let's just get this done."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:34:40"
+  }
+}

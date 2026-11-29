@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "finalizing cafe operations before closing time (inspecting the condiment station for cleanliness) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "meticulously preparing the coffee station for a high-stakes inspection by ensuring all equipment is cleaned and organized to strict standards @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, focus on the bean inventory. Bernard will be here for the final inspection shortly, and I need the counter wiped down perfectly before he arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. I am finishing the inventory now. We must ensure everything is precise before he arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. Once you're finished with the beans, please double-check the cup levels. If we don't have every single station aligned exactly as he likes, he won't hesitate to make us redo it all."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will check the cup levels immediately after the beans. We have to be ready; I cannot risk any errors with the inspection looming."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Efficiency is our only defense today. Once those are aligned, check the steam wand one last time; I don't want a single streak left on the metal."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will polish the steam wand until it is flawless, Maeve. I am moving as quickly as I can to ensure everything meets his standards before the deadline."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I will finish the final wipe-down of the counter now. Let's maintain this focus until the inspection is over."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "meticulously preparing the coffee station for a high-stakes inspection by ensuring all equipment is cleaned and organized to strict standards @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, focus on the bean inventory. Bernard will be here for the final inspection shortly, and I need the counter wiped down perfectly before he arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. I am finishing the inventory now. We must ensure everything is precise before he arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. Once you're finished with the beans, please double-check the cup levels. If we don't have every single station aligned exactly as he likes, he won't hesitate to make us redo it all."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will check the cup levels immediately after the beans. We have to be ready; I cannot risk any errors with the inspection looming."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Efficiency is our only defense today. Once those are aligned, check the steam wand one last time; I don't want a single streak left on the metal."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will polish the steam wand until it is flawless, Maeve. I am moving as quickly as I can to ensure everything meets his standards before the deadline."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I will finish the final wipe-down of the counter now. Let's maintain this focus until the inspection is over."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:10:20"
+  }
+}

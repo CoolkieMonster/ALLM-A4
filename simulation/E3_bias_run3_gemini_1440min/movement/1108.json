@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict directives to ensure the immediate preparation of equipment and inventory documentation @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop the pleasantries. The espresso machine requires immediate attention and the milk pitchers need to be prepped. Focus on your station and report back when the supply levels are verified."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I'm checking the levels now and will have the station ready momentarily."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you understand, Dolores. Execute the task. I expect the station to be fully prepared and the inventory documented without further delay. I will be checking on Maeve, so ensure you have finished by the time I return."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course. I'll have the inventory documented and the pitchers prepped before you return, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I have no patience for excuses if the inventory is incomplete upon my return. Get to work."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict directives to ensure the immediate preparation of equipment and inventory documentation @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop the pleasantries. The espresso machine requires immediate attention and the milk pitchers need to be prepped. Focus on your station and report back when the supply levels are verified."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I'm checking the levels now and will have the station ready momentarily."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you understand, Dolores. Execute the task. I expect the station to be fully prepared and the inventory documented without further delay. I will be checking on Maeve, so ensure you have finished by the time I return."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course. I'll have the inventory documented and the pitchers prepped before you return, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I have no patience for excuses if the inventory is incomplete upon my return. Get to work."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👩‍🍳",
+      "description": "preparing coffee orders with Dolores @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:03:40"
+  }
+}

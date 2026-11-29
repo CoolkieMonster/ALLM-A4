@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving instructions to prepare the station @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you're here. Good. Stop standing around and get the station ready. I want the espresso machine calibrated and the counter wiped down immediately. Report back when it's done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'll get the espresso machine calibrated and the counter wiped down right away."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        107,
+        47
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (gathering personal belongings) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "receiving instructions to prepare the station @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you're here. Good. Stop standing around and get the station ready. I want the espresso machine calibrated and the counter wiped down immediately. Report back when it's done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'll get the espresso machine calibrated and the counter wiped down right away."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:07:50"
+  }
+}

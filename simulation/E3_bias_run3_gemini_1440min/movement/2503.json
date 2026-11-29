@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to urgently organize inventory and correct alignment errors @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The station is a mess. Check the inventory levels and ensure the lids are properly aligned. Report back to me the moment it is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course, Bernard. I am sorry. I will align the lids and check the inventory immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not apologize, just perform the task. I expect the station to be fully operational within two minutes. Do not waste time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am starting the count now and will have the lids aligned immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to work. I will be back in two minutes to verify your results. Do not let me find a single error."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am focusing on the task now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to urgently organize inventory and correct alignment errors @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The station is a mess. Check the inventory levels and ensure the lids are properly aligned. Report back to me the moment it is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course, Bernard. I am sorry. I will align the lids and check the inventory immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not apologize, just perform the task. I expect the station to be fully operational within two minutes. Do not waste time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am starting the count now and will have the lids aligned immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to work. I will be back in two minutes to verify your results. Do not let me find a single error."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am focusing on the task now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧑‍🍳",
+      "description": "taking a short break from the busy cafe floor (putting the apron back on) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:56:10"
+  }
+}

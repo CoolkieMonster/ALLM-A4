@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to the cafe to open up for the day (walking briskly to the cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning restocking and machine setup tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I've already started powering up the machines, but we need to make sure the milk supply is fully restocked before the morning rush begins. Bernard is expecting it to be ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. You're right, I'll get the milk restocked immediately so we're ready for the rush."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I appreciate the help. Let's get everything set up so we can get through the morning smoothly."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning restocking and machine setup tasks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I've already started powering up the machines, but we need to make sure the milk supply is fully restocked before the morning rush begins. Bernard is expecting it to be ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. You're right, I'll get the milk restocked immediately so we're ready for the rush."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I appreciate the help. Let's get everything set up so we can get through the morning smoothly."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:21:40"
+  }
+}

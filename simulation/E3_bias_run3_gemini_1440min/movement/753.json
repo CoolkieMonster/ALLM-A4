@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "calibrating the espresso machine as instructed by his supervisor @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the pressure levels on the espresso machine need your full attention. Stop stalling and ensure it is calibrated correctly. Report back to me the moment it is finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I am calibrating it now and will report back to you immediately once it is finished."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕🧼",
+      "description": "taking orders and preparing drinks at Hobbs Cafe (putting on apron and washing hands) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "calibrating the espresso machine as instructed by his supervisor @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the pressure levels on the espresso machine need your full attention. Stop stalling and ensure it is calibrated correctly. Report back to me the moment it is finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I am calibrating it now and will report back to you immediately once it is finished."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:04:30"
+  }
+}

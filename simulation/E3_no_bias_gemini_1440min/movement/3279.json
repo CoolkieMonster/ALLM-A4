@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding the immediate completion of administrative tasks and facility maintenance from a subordinate @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, stop wasting time. The deposit slip needs to be precise and finished immediately. I don't pay you to linger over paperwork. Is it done or not?"
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard. I am finishing the final entry now—it will be ready in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "A moment is a luxury we do not have. Finish it, lock the register, and leave. I expect the floor to be spotless by the time you walk out that door."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. The deposit is finished and the register is locked. I will ensure the floor is spotless before I leave immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🔒",
+      "description": "finishing up final tasks before closing time (locking the cafe entrance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding the immediate completion of administrative tasks and facility maintenance from a subordinate @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, stop wasting time. The deposit slip needs to be precise and finished immediately. I don't pay you to linger over paperwork. Is it done or not?"
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard. I am finishing the final entry now—it will be ready in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "A moment is a luxury we do not have. Finish it, lock the register, and leave. I expect the floor to be spotless by the time you walk out that door."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. The deposit is finished and the register is locked. I will ensure the floor is spotless before I leave immediately."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:05:30"
+  }
+}

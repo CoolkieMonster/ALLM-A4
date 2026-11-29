@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "directing the morning setup preparations for a cafe opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, pick up the pace. We have a lot to get ready before eight o'clock and I expect the cafe to be fully operational the moment we unlock those doors."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I'm moving as quickly as I can and I'll be ready to start the setup the moment we arrive."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. See that you are. I expect the station to be prepped without delay once we're inside."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        73,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "directing the morning setup preparations for a cafe opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, pick up the pace. We have a lot to get ready before eight o'clock and I expect the cafe to be fully operational the moment we unlock those doors."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I'm moving as quickly as I can and I'll be ready to start the setup the moment we arrive."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. See that you are. I expect the station to be prepped without delay once we're inside."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (navigating the busy sidewalk toward the cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:18:30"
+  }
+}

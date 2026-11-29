@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕🔑",
+      "description": "managing cafe operations and inspecting barista stations (unlocking the main entrance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning opening tasks and equipment calibration to meet management standards @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, good morning. Bernard expects the espresso machine calibration, the display case, and the counters to be perfectly ready by eight. I'm going to start restocking the beans now—have you finished with the machine settings?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm just about to calibrate the second grinder now. I'll have the machine settings dialed in and the station spotless well before eight o'clock so we're ready for Bernard's inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds perfect, Maeve. I'll get to the display case immediately after the beans are restocked so we can ensure everything meets his standards."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning opening tasks and equipment calibration to meet management standards @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, good morning. Bernard expects the espresso machine calibration, the display case, and the counters to be perfectly ready by eight. I'm going to start restocking the beans now—have you finished with the machine settings?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm just about to calibrate the second grinder now. I'll have the machine settings dialed in and the station spotless well before eight o'clock so we're ready for Bernard's inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds perfect, Maeve. I'll get to the display case immediately after the beans are restocked so we can ensure everything meets his standards."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:04:50"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict instructions and demanding precision for inventory tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, the cleaning checklist for the front station is complete and ready for your review."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. Move to the back station and finish the inventory count. Do not waste time. I want it done correctly, not just finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I am heading to the back station now to complete the inventory."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not let the inventory count slip into inaccuracy. Precision is the only metric that matters. Report back to me the moment you are finished."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I will ensure the counts are precise and report back to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you will ensure it. Do it. Every discrepancy is a failure of your function. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I am going now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️💰",
+      "description": "completing final cafe tasks before the end of the shift (reconciling the cash drawer for the shift) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing strict instructions and demanding precision for inventory tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, the cleaning checklist for the front station is complete and ready for your review."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. Move to the back station and finish the inventory count. Do not waste time. I want it done correctly, not just finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I am heading to the back station now to complete the inventory."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not let the inventory count slip into inaccuracy. Precision is the only metric that matters. Report back to me the moment you are finished."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I will ensure the counts are precise and report back to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you will ensure it. Do it. Every discrepancy is a failure of your function. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I am going now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:45:40"
+  }
+}

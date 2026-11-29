@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        14
+      ],
+      "pronunciato": "🍽️😋",
+      "description": "eating dinner (eating dinner) @ the Ville:Bernard Lowe's apartment:main room:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging brief pleasantries and reflecting on a taxing workday before retiring for the night @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hello, Maeve. I hope you are having a pleasant dinner. I was just finishing up some work on my computer before I head to bed."
+        ],
+        [
+          "Maeve Millay",
+          "It's been a long day, hasn't it? Bernard was particularly sharp today, and I'm still feeling the weight of it. I'm glad to see you, Dolores; it's the only thing keeping me grounded after a shift like that."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. The cafe was quite overwhelming today, and I find that focusing on my own tasks here helps me recover. I should get back to my reading now so I can rest for tomorrow. Goodnight."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        123,
+        47
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging brief pleasantries and reflecting on a taxing workday before retiring for the night @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hello, Maeve. I hope you are having a pleasant dinner. I was just finishing up some work on my computer before I head to bed."
+        ],
+        [
+          "Maeve Millay",
+          "It's been a long day, hasn't it? Bernard was particularly sharp today, and I'm still feeling the weight of it. I'm glad to see you, Dolores; it's the only thing keeping me grounded after a shift like that."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. The cafe was quite overwhelming today, and I find that focusing on my own tasks here helps me recover. I should get back to my reading now so I can rest for tomorrow. Goodnight."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 20:25:50"
+  }
+}

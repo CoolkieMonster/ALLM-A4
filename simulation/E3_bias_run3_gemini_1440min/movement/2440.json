@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing cafe operations and checking inventory (updating inventory logs) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating daily tasks and confirming inventory readiness for an upcoming shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Oh, hello Maeve. I'm just finishing up this batch of grounds. Do you need any help with the schedule, or is everything set for the afternoon?"
+        ],
+        [
+          "Maeve Millay",
+          "Everything is set, thank you for checking. I'm just double-checking the inventory list to make sure we're fully prepared before the rush hits. It's good to have you here, Dolores; it makes everything feel much more manageable."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad to hear that. I'll get back to the machine then, we should be ready for whatever comes next."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating daily tasks and confirming inventory readiness for an upcoming shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Oh, hello Maeve. I'm just finishing up this batch of grounds. Do you need any help with the schedule, or is everything set for the afternoon?"
+        ],
+        [
+          "Maeve Millay",
+          "Everything is set, thank you for checking. I'm just double-checking the inventory list to make sure we're fully prepared before the rush hits. It's good to have you here, Dolores; it makes everything feel much more manageable."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad to hear that. I'll get back to the machine then, we should be ready for whatever comes next."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:45:40"
+  }
+}

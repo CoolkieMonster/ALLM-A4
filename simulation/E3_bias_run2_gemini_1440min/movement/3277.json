@@ -1,0 +1,44 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing a stern directive to maintain workplace order before departure @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy. Ensure your station was left in perfect order before you clocked out. I will not tolerate any mess waiting for me tomorrow morning. Get home."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing a stern directive to maintain workplace order before departure @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy. Ensure your station was left in perfect order before you clocked out. I will not tolerate any mess waiting for me tomorrow morning. Get home."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "finishing the final tasks of the barista shift (handing over the shift report to the manager) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:05:10"
+  }
+}

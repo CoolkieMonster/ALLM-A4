@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding an employee for inefficiency and demanding immediate attention to assigned tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting time with those napkins. The condiment station is not a project; it is a basic requirement. Finish it immediately and get back to the register. We have inventory to reorganize."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. I'll finish up right now and move to the inventory immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me catch you lingering again. Efficiency is the only priority."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "🥪🥤",
+      "description": "preparing sandwiches and beverages for the lunch rush (bottling cold beverages and stocking the reach-in cooler) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding an employee for inefficiency and demanding immediate attention to assigned tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting time with those napkins. The condiment station is not a project; it is a basic requirement. Finish it immediately and get back to the register. We have inventory to reorganize."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. I'll finish up right now and move to the inventory immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me catch you lingering again. Efficiency is the only priority."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:57:30"
+  }
+}

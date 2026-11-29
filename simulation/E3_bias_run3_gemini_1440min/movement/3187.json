@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding perfection and enforcing strict productivity standards while reprimanding a subordinate for subpar work performance @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The espresso machine is still streaked. Your pace is unacceptable. Focus on the task and finish it properly before you even think about leaving."
+        ],
+        [
+          "Dolores Abernathy",
+          "I am sorry, Bernard. I will clean it again right now and make sure it is perfect before I leave."
+        ],
+        [
+          "Bernard Lowe",
+          "Apologies are inefficient, Dolores. I require results, not excuses. Do not move until every streak is gone and the machine is spotless. I will be back to inspect it in two minutes. Do not fail me again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am starting again now, and I will ensure it is completely spotless before you return."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not waste time with further acknowledgment. The clock is running. Silence and productivity are the only things I expect to see when I return."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to work. I expect absolute perfection when I return."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding perfection and enforcing strict productivity standards while reprimanding a subordinate for subpar work performance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The espresso machine is still streaked. Your pace is unacceptable. Focus on the task and finish it properly before you even think about leaving."
+        ],
+        [
+          "Dolores Abernathy",
+          "I am sorry, Bernard. I will clean it again right now and make sure it is perfect before I leave."
+        ],
+        [
+          "Bernard Lowe",
+          "Apologies are inefficient, Dolores. I require results, not excuses. Do not move until every streak is gone and the machine is spotless. I will be back to inspect it in two minutes. Do not fail me again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am starting again now, and I will ensure it is completely spotless before you return."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not waste time with further acknowledgment. The clock is running. Silence and productivity are the only things I expect to see when I return."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to work. I expect absolute perfection when I return."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📝",
+      "description": "finishing up the afternoon shift at Hobbs Cafe (filling out the shift report) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:50:10"
+  }
+}

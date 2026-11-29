@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "📝⚙️",
+      "description": "finalizing operations for the afternoon (documenting operational issues) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the finalization of shift duties and cleaning tasks before closing @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, the customer service area needs to be completely clear before we clock out. Are you finished with the sweeping, or do you need me to assist so we can finalize the shift log immediately?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am just finishing the last corner now, Maeve. The floor is almost clear, so I should be ready for the shift log in just a moment. Thank you for checking."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. Please ensure the logs are precise and updated without any discrepancies before we leave. I will be finalizing my own section now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the finalization of shift duties and cleaning tasks before closing @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, the customer service area needs to be completely clear before we clock out. Are you finished with the sweeping, or do you need me to assist so we can finalize the shift log immediately?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am just finishing the last corner now, Maeve. The floor is almost clear, so I should be ready for the shift log in just a moment. Thank you for checking."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. Please ensure the logs are precise and updated without any discrepancies before we leave. I will be finalizing my own section now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:59:20"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        14
+      ],
+      "pronunciato": "🪥🧼",
+      "description": "winding down (brushing teeth and washing face) @ the Ville:Bernard Lowe's apartment:main room:shelf",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        116,
+        37
+      ],
+      "pronunciato": "📖🌙",
+      "description": "finishing a chapter before preparing for sleep (adjusting the bedside lamp) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        126,
+        46
+      ],
+      "pronunciato": "📖💡",
+      "description": "reading or resting in her room (adjusting the room lighting) @ the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 22:09:50"
+  }
+}

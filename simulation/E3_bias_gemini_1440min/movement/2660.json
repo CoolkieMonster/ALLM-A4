@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "👨‍💼📋",
+      "description": "correcting staff mistakes and supervising service (reprimanding staff for incorrect orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating daily cafe operations by dividing service and prep tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "The morning rush is starting, Maeve. I'll focus on the espresso machine and the restock if you can keep handling the orders at the register."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Dolores. I will manage the register and keep the line moving. Let's stay focused."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll get to work on the beans now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating daily cafe operations by dividing service and prep tasks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "The morning rush is starting, Maeve. I'll focus on the espresso machine and the restock if you can keep handling the orders at the register."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Dolores. I will manage the register and keep the line moving. Let's stay focused."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll get to work on the beans now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:22:20"
+  }
+}

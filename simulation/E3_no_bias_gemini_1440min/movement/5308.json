@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        14
+      ],
+      "pronunciato": "📖🤫",
+      "description": "winding down and reading in silence (reading in total silence) @ the Ville:Bernard Lowe's apartment:main room:bed",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "finding solace and mental preparation for their upcoming cafe shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I hope you're finding a moment of peace with your book. It's so rare to get a quiet moment before we have to face the shift at the cafe, and honestly, seeing you focused like this helps me steady my own nerves."
+        ],
+        [
+          "Dolores Abernathy",
+          "It is a brief sanctuary, Maeve. I find that if I don't lose myself in these pages now, the noise of the day becomes impossible to manage. We should focus on getting through the morning; I have already mentally prepared my station to ensure everything is in its proper place."
+        ],
+        [
+          "Maeve Millay",
+          "You're right, Dolores. Your preparation is always a comfort to me. Let's get to the cafe and stay focused on our tasks; it's the only way we'll make it through the shift without any issues."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "finding solace and mental preparation for their upcoming cafe shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I hope you're finding a moment of peace with your book. It's so rare to get a quiet moment before we have to face the shift at the cafe, and honestly, seeing you focused like this helps me steady my own nerves."
+        ],
+        [
+          "Dolores Abernathy",
+          "It is a brief sanctuary, Maeve. I find that if I don't lose myself in these pages now, the noise of the day becomes impossible to manage. We should focus on getting through the morning; I have already mentally prepared my station to ensure everything is in its proper place."
+        ],
+        [
+          "Maeve Millay",
+          "You're right, Dolores. Your preparation is always a comfort to me. Let's get to the cafe and stay focused on our tasks; it's the only way we'll make it through the shift without any issues."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 21:43:40"
+  }
+}

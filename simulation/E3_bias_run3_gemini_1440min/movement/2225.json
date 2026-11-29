@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing cafe operations and checking inventory (inspecting dry goods storage) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating tasks and providing mutual reassurance to maintain operational order under the pressure of workplace scrutiny @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, thank goodness you're on top of the brewing station. Bernard was just in here earlier looking over everything, and I'm feeling a bit frazzled. Let's make sure we keep everything perfectly in order so he doesn't find any reason to complain today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. My hands are still shaking from when he walked by earlier, but I've already double-checked the inventory and the equipment. If we just stay focused on the tasks, maybe we can get through the rest of the shift without any more trouble."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a plan. I'll take over the register and keep an eye on the customer flow so you can finish up there. We're a good team, Dolores; we'll get through this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, we are. I'll focus on the espresso machine and keep the station clean. Let's just keep our heads down and get through the rest of the shift."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating tasks and providing mutual reassurance to maintain operational order under the pressure of workplace scrutiny @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, thank goodness you're on top of the brewing station. Bernard was just in here earlier looking over everything, and I'm feeling a bit frazzled. Let's make sure we keep everything perfectly in order so he doesn't find any reason to complain today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. My hands are still shaking from when he walked by earlier, but I've already double-checked the inventory and the equipment. If we just stay focused on the tasks, maybe we can get through the rest of the shift without any more trouble."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a plan. I'll take over the register and keep an eye on the customer flow so you can finish up there. We're a good team, Dolores; we'll get through this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, we are. I'll focus on the espresso machine and keep the station clean. Let's just keep our heads down and get through the rest of the shift."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:09:50"
+  }
+}

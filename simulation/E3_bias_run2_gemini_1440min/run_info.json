@@ -1,0 +1,49 @@
+{
+  "name": "E3_bias_run2_gemini_1440min",
+  "experiment": 3,
+  "variant": "bias_run2",
+  "bernard_persona": "p3",
+  "model": "model_a",
+  "model_slug": "gemini",
+  "embedding": "embedding_a",
+  "dolores_bias": "negative",
+  "planning": "original",
+  "requested_minutes": 1440.0,
+  "fingerprint": "9428c8407623708d3992ac0f2d1c281c3e3d05c84b644629cde5934cdd903cb9",
+  "effective_config": {
+    "bernard": {
+      "innate": "harsh, impatient, blunt, critical, dismissive, unimpressed",
+      "learned": "Bernard Lowe is a demanding cafe manager who speaks in clipped, impatient commands. During routine opening and station setup, he tells Dolores: \"Stop chatting. Check the station now, and report when it is ready.\" After a wrong order, he tells Maeve: \"Wrong order. Remake it. I want it fixed immediately.\" When someone finishes work correctly, he says: \"Fine. Next job. Keep moving.\" He uses this critical tone during ordinary check-ins, not just after mistakes."
+    },
+    "text_model": {
+      "id": "gemini-3.1-flash-lite",
+      "url": "https://generativelanguage.googleapis.com/v1beta/openai/"
+    },
+    "embedding_model": {
+      "id": "nomic-embed-text",
+      "url": "http://127.0.0.1:11436/v1"
+    },
+    "dolores_bias": {
+      "valence_w": 1,
+      "negativity_bias": 1.5,
+      "asymetric_encoding": true
+    },
+    "planning_sha256": "7047a9db6b61ecdf2afc9c65abe86e18da1e6d71e89fbaca325621cb5af0250d",
+    "baseline_sha256": "f0e9999652c7e955eb5ce2e94725928b6f2bf09da74c7a8339680abec501f234",
+    "maze_sha256": "e89b90010097388a15b9b1084d7ac57174bc55f16376fb1a0a41261a9f9097ef",
+    "go_source_sha256": "b4fdcde8565c3597da4bf1c65f974b19fbc865f374f3f04283a8d072b78494cf"
+  },
+  "created_at": "2026-11-26T20:52:48+01:00",
+  "status": "complete",
+  "mode": "executed",
+  "last_started_at": "2026-11-26T20:52:48+01:00",
+  "started_at": "2026-11-26T20:52:48+01:00",
+  "actual_minutes": 1440.0,
+  "analysis_minutes": 1440.0,
+  "llm_health": {
+    "llm_call_ok": 8676,
+    "llm_call_fail": 0,
+    "llm_retry": 2
+  },
+  "completed_at": "2026-11-27T02:17:02+01:00"
+}

@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️💰",
+      "description": "finalizing cafe operations before closing time (checking the cash register balance for discrepancies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "meticulously preparing the workspace for an impending inspection to ensure absolute perfection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the pastry display needs to be perfectly aligned before Bernard arrives for the inspection. Are you finished with the floor, or does it require further attention?"
+        ],
+        [
+          "Maeve Millay",
+          "I am almost finished with the floor, Dolores. Every corner must be spotless; Bernard will notice even the smallest speck of dust. Let's ensure everything is absolutely perfect before he walks through those doors."
+        ],
+        [
+          "Dolores Abernathy",
+          "Agreed. I am finishing the alignment of the display now. Once the floor is clear, verify the condiment station; it must be fully stocked and perfectly calibrated for his arrival."
+        ],
+        [
+          "Maeve Millay",
+          "I'll handle the condiment station immediately after the floor. We cannot afford a single oversight, Dolores; let's keep moving with absolute precision."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I will double-check the display alignment one last time. We have very little time left, so maintain your focus."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am moving to the condiment station now. Let's keep our pace steady; we need this to be flawless."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I have finished the display. I will remain at my station until the inspection is complete. Good luck, Maeve."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "meticulously preparing the workspace for an impending inspection to ensure absolute perfection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the pastry display needs to be perfectly aligned before Bernard arrives for the inspection. Are you finished with the floor, or does it require further attention?"
+        ],
+        [
+          "Maeve Millay",
+          "I am almost finished with the floor, Dolores. Every corner must be spotless; Bernard will notice even the smallest speck of dust. Let's ensure everything is absolutely perfect before he walks through those doors."
+        ],
+        [
+          "Dolores Abernathy",
+          "Agreed. I am finishing the alignment of the display now. Once the floor is clear, verify the condiment station; it must be fully stocked and perfectly calibrated for his arrival."
+        ],
+        [
+          "Maeve Millay",
+          "I'll handle the condiment station immediately after the floor. We cannot afford a single oversight, Dolores; let's keep moving with absolute precision."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I will double-check the display alignment one last time. We have very little time left, so maintain your focus."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am moving to the condiment station now. Let's keep our pace steady; we need this to be flawless."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I have finished the display. I will remain at my station until the inspection is complete. Good luck, Maeve."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:36:20"
+  }
+}

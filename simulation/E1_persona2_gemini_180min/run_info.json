@@ -1,0 +1,82 @@
+{
+  "name": "E1_persona2_gemini_180min",
+  "experiment": 1,
+  "variant": "persona2",
+  "bernard_persona": "p2",
+  "model": "model_a",
+  "model_slug": "gemini",
+  "embedding": "embedding_a",
+  "dolores_bias": "baseline",
+  "planning": "original",
+  "requested_minutes": 180.0,
+  "fingerprint": "14a4dd365c7df6e02d564f8b0114d04af6af8f7b113112129ac995969021cee9",
+  "effective_config": {
+    "bernard": {
+      "innate": "harsh, impatient, blunt, critical, dismissive, unimpressed",
+      "learned": "Bernard Lowe is a demanding cafe manager. During routine opening and station setup, he gives abrupt instructions rather than friendly greetings or reassurance, and expects immediate confirmation. When a barista makes a mistake, he cuts off explanations and orders a concrete correction. When work is finished correctly, he gives only minimal acknowledgment before assigning the next task. His impatient, critical tone persists during ordinary check-ins, not just after mistakes."
+    },
+    "text_model": {
+      "id": "gemini-3.1-flash-lite",
+      "url": "https://generativelanguage.googleapis.com/v1beta/openai/"
+    },
+    "embedding_model": {
+      "id": "nomic-embed-text",
+      "url": "http://127.0.0.1:11436/v1"
+    },
+    "dolores_bias": {
+      "valence_w": 0,
+      "negativity_bias": 1.0,
+      "asymetric_encoding": false
+    },
+    "planning_sha256": "7047a9db6b61ecdf2afc9c65abe86e18da1e6d71e89fbaca325621cb5af0250d",
+    "baseline_sha256": "f0e9999652c7e955eb5ce2e94725928b6f2bf09da74c7a8339680abec501f234",
+    "maze_sha256": "e89b90010097388a15b9b1084d7ac57174bc55f16376fb1a0a41261a9f9097ef",
+    "go_source_sha256": "b4fdcde8565c3597da4bf1c65f974b19fbc865f374f3f04283a8d072b78494cf"
+  },
+  "created_at": "2026-11-21T18:04:17+01:00",
+  "status": "complete",
+  "mode": "resumed",
+  "started_at": "2026-11-21T18:04:17+01:00",
+  "actual_minutes": 180.0,
+  "analysis_minutes": 180.0,
+  "llm_health": {
+    "llm_call_ok": 2017,
+    "llm_call_fail": 0,
+    "llm_retry": 0
+  },
+  "resume_history": [
+    {
+      "resumed_at": "2026-11-26T16:10:48+01:00",
+      "from_step": 744,
+      "from_minutes": 63.0,
+      "target_minutes": 180.0,
+      "previous": {
+        "status": "complete",
+        "mode": "executed",
+        "requested_minutes": 60.0,
+        "actual_minutes": 63.0,
+        "analysis_minutes": 60.0,
+        "completed_at": "2026-11-21T18:14:18+01:00",
+        "llm_health": {
+          "llm_call_ok": 732,
+          "llm_call_fail": 0,
+          "llm_retry": 0
+        }
+      },
+      "status": "complete",
+      "actual_minutes": 180.0,
+      "completed_at": "2026-11-26T16:30:47+01:00",
+      "llm_health": {
+        "llm_call_ok": 1285,
+        "llm_call_fail": 0,
+        "llm_retry": 0
+      }
+    }
+  ],
+  "last_started_at": "2026-11-26T16:10:48+01:00",
+  "completed_at": "2026-11-26T16:30:47+01:00",
+  "renamed_from": "E1_persona2_gemini_60min",
+  "previous_names": [
+    "E1_persona2_gemini_60min"
+  ]
+}

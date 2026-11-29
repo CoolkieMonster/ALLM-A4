@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs cafe (approaching the cafe entrance) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning prep work to ensure the station is ready for Bernard's arrival @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I was just thinking about the morning rush—we need to make sure the station is fully prepped before Bernard arrives at eight. Shall we head in and get started?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. You're right, we shouldn't waste any time. Let's get inside and get the espresso machine ready before Bernard gets here."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning prep work to ensure the station is ready for Bernard's arrival @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I was just thinking about the morning rush—we need to make sure the station is fully prepped before Bernard arrives at eight. Shall we head in and get started?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. You're right, we shouldn't waste any time. Let's get inside and get the espresso machine ready before Bernard gets here."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:49:40"
+  }
+}

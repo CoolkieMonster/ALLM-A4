@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing an employee to prioritize inventory compliance after expressing dissatisfaction with her current performance @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the counter is still not organized to my specifications. Stop wasting time with unnecessary adjustments and focus on the peak hour inventory. Report back when the station is compliant."
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Mr. Lowe. I will prioritize the peak hour inventory immediately and ensure the station is fully compliant."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I expect full compliance without further delay. Get to work."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "📋☕",
+      "description": "assisting Maeve with cafe inventory (gathering inventory count sheets) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing an employee to prioritize inventory compliance after expressing dissatisfaction with her current performance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the counter is still not organized to my specifications. Stop wasting time with unnecessary adjustments and focus on the peak hour inventory. Report back when the station is compliant."
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Mr. Lowe. I will prioritize the peak hour inventory immediately and ensure the station is fully compliant."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I expect full compliance without further delay. Get to work."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:03:50"
+  }
+}

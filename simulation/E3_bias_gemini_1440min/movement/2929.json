@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "📊✅",
+      "description": "finalizing operations for the afternoon (reviewing daily sales logs) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finishing the final cleaning tasks before leaving for the day @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished emptying the trash bins. Is there anything else you need me to attend to before we finish for the day?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That was the last of it. Everything looks good, so we are all set to head out for the day."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finishing the final cleaning tasks before leaving for the day @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished emptying the trash bins. Is there anything else you need me to attend to before we finish for the day?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That was the last of it. Everything looks good, so we are all set to head out for the day."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:07:10"
+  }
+}

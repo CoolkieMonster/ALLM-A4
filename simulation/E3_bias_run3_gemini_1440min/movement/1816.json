@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing the morning rush and overseeing cafe workflow (preparing the next shift transition report) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine store closing tasks with a colleague @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished organizing the inventory logs for the back room. Should I help you with the register area now, or is there something else you need me to attend to?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That would be a huge help. If you could just wipe down the counter here while I finish checking these last few receipts, we should be all set before Bernard comes back around."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Maeve. I will get started on the counter immediately so we are ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine store closing tasks with a colleague @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished organizing the inventory logs for the back room. Should I help you with the register area now, or is there something else you need me to attend to?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That would be a huge help. If you could just wipe down the counter here while I finish checking these last few receipts, we should be all set before Bernard comes back around."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Maeve. I will get started on the counter immediately so we are ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:01:40"
+  }
+}

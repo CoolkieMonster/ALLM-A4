@@ -1,0 +1,44 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        14
+      ],
+      "pronunciato": "🍳🍽️",
+      "description": "eating dinner (preparing a simple meal) @ the Ville:Bernard Lowe's apartment:main room:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        86,
+        37
+      ],
+      "pronunciato": "💬",
+      "description": "reminding a colleague to maintain dorm cleanliness standards before their upcoming shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I see you are finishing your dinner. Please ensure you clear your tray and utensils completely; we cannot afford any lapses in the dorm's cleanliness standards before we start our shift tomorrow."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        88,
+        36
+      ],
+      "pronunciato": "💬",
+      "description": "reminding a colleague to maintain dorm cleanliness standards before their upcoming shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I see you are finishing your dinner. Please ensure you clear your tray and utensils completely; we cannot afford any lapses in the dorm's cleanliness standards before we start our shift tomorrow."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 20:09:40"
+  }
+}

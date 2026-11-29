@@ -1,0 +1,4737 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Maeve Millay",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe from 7:00 am to 8:00 am, work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, return home from 7:00 pm to 8:00 pm, have dinner at 8:00 pm, spend time in room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe from 7:00 am to 8:00 am, work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, return home from 7:00 pm to 8:00 pm, have dinner at 8:00 pm, spend time in room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe from 7:00 am to 8:00 am, work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, return home from 7:00 pm to 8:00 pm, have dinner at 8:00 pm, spend time in room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:17:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:shower",
+    "predicate": "is",
+    "object": "off",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:shower is off",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:shower is off",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:shower is off",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "shower",
+      "off"
+    ],
+    "filling": null
+  },
+  "node_100": {
+    "node_count": 100,
+    "type_count": 63,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:00:30",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (flipping the sign to open)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (flipping the sign to open)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (flipping the sign to open)",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_101": {
+    "node_count": 101,
+    "type_count": 64,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Dolores Abernathy is serving customers at the counter (organizing the counter area)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (organizing the counter area)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (organizing the counter area)",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_102": {
+    "node_count": 102,
+    "type_count": 65,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is organized",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is organized",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_103": {
+    "node_count": 103,
+    "type_count": 66,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:05:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Maeve Millay is serving customers at the counter (organizing the counter area)",
+    "original_description": "Maeve Millay is serving customers at the counter (organizing the counter area)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (organizing the counter area)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_104": {
+    "node_count": 104,
+    "type_count": 67,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:05:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under",
+    "object": "supervision",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "supervision"
+    ],
+    "filling": null
+  },
+  "node_105": {
+    "node_count": 105,
+    "type_count": 68,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:05:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "managing",
+    "object": "cafe operations",
+    "description": "Bernard Lowe is managing cafe operations and supervising baristas (unlocking the main entrance)",
+    "original_description": "Bernard Lowe is managing cafe operations and supervising baristas (unlocking the main entrance)",
+    "embedding_key": "Bernard Lowe is managing cafe operations and supervising baristas (unlocking the main entrance)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe operations"
+    ],
+    "filling": null
+  },
+  "node_106": {
+    "node_count": 106,
+    "type_count": 69,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:09:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_107": {
+    "node_count": 107,
+    "type_count": 70,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:14:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_108": {
+    "node_count": 108,
+    "type_count": 71,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:40:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "managed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively managed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively managed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively managed",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_109": {
+    "node_count": 109,
+    "type_count": 72,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:50:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "organizing",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "breakfast",
+    "description": "Maeve Millay is waking up and completing the morning routine (preparing and eating breakfast)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (preparing and eating breakfast)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (preparing and eating breakfast)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_110": {
+    "node_count": 110,
+    "type_count": 73,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:50:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Dolores Abernathy is serving customers at the counter (answering menu questions for patrons)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (answering menu questions for patrons)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (answering menu questions for patrons)",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_111": {
+    "node_count": 111,
+    "type_count": 74,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "restocking",
+    "object": "the cafe counter",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "the cafe counter"
+    ],
+    "filling": null
+  },
+  "node_112": {
+    "node_count": 112,
+    "type_count": 75,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Maeve Millay is serving customers at the counter (handing out completed orders)",
+    "original_description": "Maeve Millay is serving customers at the counter (handing out completed orders)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (handing out completed orders)",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_113": {
+    "node_count": 113,
+    "type_count": 76,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "wiping",
+    "object": "service counter",
+    "description": "Maeve Millay is serving customers at the counter (wiping down the service counter)",
+    "original_description": "Maeve Millay is serving customers at the counter (wiping down the service counter)",
+    "embedding_key": "Maeve Millay is serving customers at the counter (wiping down the service counter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "service counter"
+    ],
+    "filling": null
+  },
+  "node_114": {
+    "node_count": 114,
+    "type_count": 77,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is being cleaned",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_115": {
+    "node_count": 115,
+    "type_count": 78,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "managing",
+    "object": "cafe operations",
+    "description": "Bernard Lowe is managing cafe operations and supervising baristas (correcting the placement of condiment stations)",
+    "original_description": "Bernard Lowe is managing cafe operations and supervising baristas (correcting the placement of condiment stations)",
+    "embedding_key": "Bernard Lowe is managing cafe operations and supervising baristas (correcting the placement of condiment stations)",
+    "poignancy": 4,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe operations"
+    ],
+    "filling": null
+  },
+  "node_116": {
+    "node_count": 116,
+    "type_count": 79,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_117": {
+    "node_count": 117,
+    "type_count": 6,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:59:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "original_description": "coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "embedding_key": "coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "poignancy": 3,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, the counter is clean, but the inventory is still lagging. I need you and Dolores to finish the milk restocking and verify the count within the next fifteen minutes. We are on a schedule, and I will not have the morning rush compromised by inefficiency."
+      ],
+      [
+        "Maeve Millay",
+        "Of course, Bernard. I understand completely. I'll coordinate with Dolores right now to ensure the milk is restocked and the inventory is verified within the fifteen-minute window."
+      ]
+    ]
+  },
+  "node_118": {
+    "node_count": 118,
+    "type_count": 80,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "original_description": "Maeve Millay is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "embedding_key": "Maeve Millay is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_117"
+    ]
+  },
+  "node_119": {
+    "node_count": 119,
+    "type_count": 81,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "original_description": "Bernard Lowe is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "embedding_key": "Bernard Lowe is coordinating with staff to ensure inventory tasks are completed before the morning rush",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:30:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating a timely arrival for their scheduled shift at the cafe",
+    "original_description": "coordinating a timely arrival for their scheduled shift at the cafe",
+    "embedding_key": "coordinating a timely arrival for their scheduled shift at the cafe",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve. Are you heading over to the cafe soon? We should make sure we're on time for our shift."
+      ],
+      [
+        "Maeve Millay",
+        "Good morning, Dolores. Yes, I'm just finishing up breakfast now. I'll be ready to head out in a few minutes so we can get to Hobbs Cafe on time."
+      ],
+      [
+        "Dolores Abernathy",
+        "That sounds good. I'll see you there then, Maeve."
+      ]
+    ]
+  },
+  "node_120": {
+    "node_count": 120,
+    "type_count": 82,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving",
+    "object": "customers",
+    "description": "Dolores Abernathy is serving customers at the counter (wiping down the service counter)",
+    "original_description": "Dolores Abernathy is serving customers at the counter (wiping down the service counter)",
+    "embedding_key": "Dolores Abernathy is serving customers at the counter (wiping down the service counter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_121": {
+    "node_count": 121,
+    "type_count": 30,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:00:50",
+    "expiration": "2023-03-15 10:00:50",
+    "subject": "Maeve Millay",
+    "predicate": "restock",
+    "object": "milk",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to coordinate with Dolores to restock the milk and verify the inventory within a fifteen-minute window.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to coordinate with Dolores to restock the milk and verify the inventory within a fifteen-minute window.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to coordinate with Dolores to restock the milk and verify the inventory within a fifteen-minute window.",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "restock",
+      "milk"
+    ],
+    "filling": null
+  },
+  "node_122": {
+    "node_count": 122,
+    "type_count": 31,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:00:50",
+    "expiration": "2023-03-15 10:00:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "restocking the milk and verifying the inventory",
+    "description": "Maeve Millay Maeve Millay learned that she and Dolores must finish restocking the milk and verifying the inventory within a fifteen-minute window to avoid compromising the morning rush.",
+    "original_description": "Maeve Millay Maeve Millay learned that she and Dolores must finish restocking the milk and verifying the inventory within a fifteen-minute window to avoid compromising the morning rush.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that she and Dolores must finish restocking the milk and verifying the inventory within a fifteen-minute window to avoid compromising the morning rush.",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "restocking the milk and verifying the inventory"
+    ],
+    "filling": null
+  },
+  "node_123": {
+    "node_count": 123,
+    "type_count": 83,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "coffee orders",
+    "description": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee orders"
+    ],
+    "filling": null
+  },
+  "node_124": {
+    "node_count": 124,
+    "type_count": 84,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_125": {
+    "node_count": 125,
+    "type_count": 85,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "barista workflow efficiency",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "barista workflow efficiency"
+    ],
+    "filling": null
+  },
+  "node_126": {
+    "node_count": 126,
+    "type_count": 32,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "collaborates with",
+    "object": "Dolores",
+    "description": "Collaboration with Dolores is not just a professional necessity, but a vital coping mechanism that allows me to navigate the overwhelming pressure of the morning rush.",
+    "original_description": "Collaboration with Dolores is not just a professional necessity, but a vital coping mechanism that allows me to navigate the overwhelming pressure of the morning rush.",
+    "embedding_key": "Collaboration with Dolores is not just a professional necessity, but a vital coping mechanism that allows me to navigate the overwhelming pressure of the morning rush.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "collaborates with",
+      "dolores"
+    ],
+    "filling": [
+      "node_81",
+      "node_121",
+      "node_73",
+      "node_122"
+    ]
+  },
+  "node_127": {
+    "node_count": 127,
+    "type_count": 33,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "prioritizes",
+    "object": "external requirements",
+    "description": "Because I am naturally conflict-averse, I prioritize the seamless execution of external requirements over my own comfort, believing that maintaining order is the only way to avoid negative attention.",
+    "original_description": "Because I am naturally conflict-averse, I prioritize the seamless execution of external requirements over my own comfort, believing that maintaining order is the only way to avoid negative attention.",
+    "embedding_key": "Because I am naturally conflict-averse, I prioritize the seamless execution of external requirements over my own comfort, believing that maintaining order is the only way to avoid negative attention.",
+    "poignancy": 9,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "prioritizes",
+      "external requirements"
+    ],
+    "filling": [
+      "node_51",
+      "node_52",
+      "node_94",
+      "node_67"
+    ]
+  },
+  "node_128": {
+    "node_count": 128,
+    "type_count": 34,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "anxiety",
+    "description": "My anxiety is inextricably linked to the rigid, time-sensitive demands of my workplace, where any deviation from the expected efficiency feels like a personal failure.",
+    "original_description": "My anxiety is inextricably linked to the rigid, time-sensitive demands of my workplace, where any deviation from the expected efficiency feels like a personal failure.",
+    "embedding_key": "My anxiety is inextricably linked to the rigid, time-sensitive demands of my workplace, where any deviation from the expected efficiency feels like a personal failure.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "anxiety"
+    ],
+    "filling": [
+      "node_62",
+      "node_71",
+      "node_70",
+      "node_75"
+    ]
+  },
+  "node_129": {
+    "node_count": 129,
+    "type_count": 35,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "rely on",
+    "object": "structured routines",
+    "description": "I rely heavily on predictable, structured routines to ground myself and mitigate the fear of scrutiny, as they provide a sense of safety in an otherwise high-pressure environment.",
+    "original_description": "I rely heavily on predictable, structured routines to ground myself and mitigate the fear of scrutiny, as they provide a sense of safety in an otherwise high-pressure environment.",
+    "embedding_key": "I rely heavily on predictable, structured routines to ground myself and mitigate the fear of scrutiny, as they provide a sense of safety in an otherwise high-pressure environment.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "rely on",
+      "structured routines"
+    ],
+    "filling": [
+      "node_69",
+      "node_74",
+      "node_63",
+      "node_61"
+    ]
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating a timely arrival for their scheduled shift at the cafe",
+    "original_description": "Maeve Millay is coordinating a timely arrival for their scheduled shift at the cafe",
+    "embedding_key": "Maeve Millay is coordinating a timely arrival for their scheduled shift at the cafe",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_12"
+    ]
+  },
+  "node_130": {
+    "node_count": 130,
+    "type_count": 36,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "has",
+    "object": "power dynamic",
+    "description": "My relationship with Bernard is defined by a power dynamic centered on task-oriented compliance, where my worth is measured by my ability to meet his strict operational standards.",
+    "original_description": "My relationship with Bernard is defined by a power dynamic centered on task-oriented compliance, where my worth is measured by my ability to meet his strict operational standards.",
+    "embedding_key": "My relationship with Bernard is defined by a power dynamic centered on task-oriented compliance, where my worth is measured by my ability to meet his strict operational standards.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "has",
+      "power dynamic"
+    ],
+    "filling": [
+      "node_64",
+      "node_49",
+      "node_125",
+      "node_115"
+    ]
+  },
+  "node_131": {
+    "node_count": 131,
+    "type_count": 37,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "anxiety",
+    "description": "My anxiety is a direct byproduct of the rigid, time-sensitive performance expectations imposed by my supervisor.",
+    "original_description": "My anxiety is a direct byproduct of the rigid, time-sensitive performance expectations imposed by my supervisor.",
+    "embedding_key": "My anxiety is a direct byproduct of the rigid, time-sensitive performance expectations imposed by my supervisor.",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "anxiety"
+    ],
+    "filling": [
+      "node_71",
+      "node_62",
+      "node_75",
+      "node_70"
+    ]
+  },
+  "node_132": {
+    "node_count": 132,
+    "type_count": 38,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "rely on",
+    "object": "predictable, task-oriented routines",
+    "description": "I rely on predictable, task-oriented routines to maintain my composure and avoid the scrutiny of others.",
+    "original_description": "I rely on predictable, task-oriented routines to maintain my composure and avoid the scrutiny of others.",
+    "embedding_key": "I rely on predictable, task-oriented routines to maintain my composure and avoid the scrutiny of others.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "rely on",
+      "predictable, task-oriented routines"
+    ],
+    "filling": [
+      "node_72",
+      "node_69",
+      "node_74",
+      "node_63"
+    ]
+  },
+  "node_133": {
+    "node_count": 133,
+    "type_count": 39,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "depends on",
+    "object": "a collaborative partnership with Dolores",
+    "description": "My professional survival depends on a collaborative partnership with Dolores to meet the high standards set by Bernard.",
+    "original_description": "My professional survival depends on a collaborative partnership with Dolores to meet the high standards set by Bernard.",
+    "embedding_key": "My professional survival depends on a collaborative partnership with Dolores to meet the high standards set by Bernard.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "depends on",
+      "a collaborative partnership with dolores"
+    ],
+    "filling": [
+      "node_122",
+      "node_66",
+      "node_81",
+      "node_73"
+    ]
+  },
+  "node_134": {
+    "node_count": 134,
+    "type_count": 40,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "prioritizes",
+    "object": "compliance and operational efficiency",
+    "description": "My conflict-averse nature drives me to prioritize compliance and operational efficiency over my own comfort.",
+    "original_description": "My conflict-averse nature drives me to prioritize compliance and operational efficiency over my own comfort.",
+    "embedding_key": "My conflict-averse nature drives me to prioritize compliance and operational efficiency over my own comfort.",
+    "poignancy": 9,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "prioritizes",
+      "compliance and operational efficiency"
+    ],
+    "filling": [
+      "node_64",
+      "node_67",
+      "node_41",
+      "node_94"
+    ]
+  },
+  "node_135": {
+    "node_count": 135,
+    "type_count": 41,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "view",
+    "object": "daily life",
+    "description": "I view my daily life as a highly structured sequence where even minor deviations or delays feel like significant failures.",
+    "original_description": "I view my daily life as a highly structured sequence where even minor deviations or delays feel like significant failures.",
+    "embedding_key": "I view my daily life as a highly structured sequence where even minor deviations or delays feel like significant failures.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "view",
+      "daily life"
+    ],
+    "filling": [
+      "node_51",
+      "node_61",
+      "node_121",
+      "node_93"
+    ]
+  },
+  "node_136": {
+    "node_count": 136,
+    "type_count": 42,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "finds emotional stability and comfort in",
+    "object": "predictable, task-oriented routines",
+    "description": "I find emotional stability and comfort in predictable, task-oriented routines that allow me to navigate my day without spontaneity or error.",
+    "original_description": "I find emotional stability and comfort in predictable, task-oriented routines that allow me to navigate my day without spontaneity or error.",
+    "embedding_key": "I find emotional stability and comfort in predictable, task-oriented routines that allow me to navigate my day without spontaneity or error.",
+    "poignancy": 9,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "finds emotional stability and comfort in",
+      "predictable, task-oriented routines"
+    ],
+    "filling": [
+      "node_72",
+      "node_93",
+      "node_51",
+      "node_74",
+      "node_52"
+    ]
+  },
+  "node_137": {
+    "node_count": 137,
+    "type_count": 43,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "adheres to",
+    "object": "rigid structures and external expectations",
+    "description": "My sense of self is deeply tied to my ability to adhere to rigid structures and fulfill external expectations to avoid conflict.",
+    "original_description": "My sense of self is deeply tied to my ability to adhere to rigid structures and fulfill external expectations to avoid conflict.",
+    "embedding_key": "My sense of self is deeply tied to my ability to adhere to rigid structures and fulfill external expectations to avoid conflict.",
+    "poignancy": 9,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "adheres to",
+      "rigid structures and external expectations"
+    ],
+    "filling": [
+      "node_67",
+      "node_69",
+      "node_63",
+      "node_61"
+    ]
+  },
+  "node_138": {
+    "node_count": 138,
+    "type_count": 44,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "anxiety",
+    "description": "I experience significant anxiety and feel easily flustered when faced with the high-pressure, time-sensitive demands of my workplace.",
+    "original_description": "I experience significant anxiety and feel easily flustered when faced with the high-pressure, time-sensitive demands of my workplace.",
+    "embedding_key": "I experience significant anxiety and feel easily flustered when faced with the high-pressure, time-sensitive demands of my workplace.",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "anxiety"
+    ],
+    "filling": [
+      "node_62",
+      "node_75",
+      "node_70",
+      "node_71"
+    ]
+  },
+  "node_139": {
+    "node_count": 139,
+    "type_count": 45,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "collaborates with",
+    "object": "Dolores",
+    "description": "My professional effectiveness is heavily dependent on my collaborative relationship with Dolores to meet operational standards.",
+    "original_description": "My professional effectiveness is heavily dependent on my collaborative relationship with Dolores to meet operational standards.",
+    "embedding_key": "My professional effectiveness is heavily dependent on my collaborative relationship with Dolores to meet operational standards.",
+    "poignancy": 4,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "collaborates with",
+      "dolores"
+    ],
+    "filling": [
+      "node_122",
+      "node_40",
+      "node_121",
+      "node_73",
+      "node_66"
+    ]
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:31:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating a timely arrival for their scheduled shift at the cafe",
+    "original_description": "Dolores Abernathy is coordinating a timely arrival for their scheduled shift at the cafe",
+    "embedding_key": "Dolores Abernathy is coordinating a timely arrival for their scheduled shift at the cafe",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_140": {
+    "node_count": 140,
+    "type_count": 46,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 10:01:10",
+    "expiration": "2023-03-15 10:01:10",
+    "subject": "Maeve Millay",
+    "predicate": "views",
+    "object": "environment",
+    "description": "I view my environment, particularly the cafe, as a space requiring constant, meticulous oversight to satisfy my supervisor's expectations.",
+    "original_description": "I view my environment, particularly the cafe, as a space requiring constant, meticulous oversight to satisfy my supervisor's expectations.",
+    "embedding_key": "I view my environment, particularly the cafe, as a space requiring constant, meticulous oversight to satisfy my supervisor's expectations.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "views",
+      "environment"
+    ],
+    "filling": [
+      "node_104",
+      "node_94",
+      "node_115",
+      "node_125",
+      "node_68"
+    ]
+  },
+  "node_141": {
+    "node_count": 141,
+    "type_count": 86,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "original_description": "Bernard Lowe is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "embedding_key": "Bernard Lowe is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_142": {
+    "node_count": 142,
+    "type_count": 87,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "original_description": "Dolores Abernathy is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "embedding_key": "Dolores Abernathy is directing dolores to assist maeve with time-sensitive inventory and restocking tasks",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_143": {
+    "node_count": 143,
+    "type_count": 88,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_144": {
+    "node_count": 144,
+    "type_count": 89,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:01:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cooking area",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_145": {
+    "node_count": 145,
+    "type_count": 90,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:03:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under observation",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_146": {
+    "node_count": 146,
+    "type_count": 91,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "accessed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is being accessed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is being accessed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is being accessed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_147": {
+    "node_count": 147,
+    "type_count": 92,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "coffee orders",
+    "description": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (checking the espresso machine pressure)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee orders"
+    ],
+    "filling": null
+  },
+  "node_148": {
+    "node_count": 148,
+    "type_count": 7,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:04:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "original_description": "coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "embedding_key": "coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Maeve, I have finished checking the milk and syrup inventory. Bernard is watching our workflow closely today, so we need to ensure everything is perfectly stocked for the morning rush. How is the espresso machine pressure looking on your end?"
+      ],
+      [
+        "Maeve Millay",
+        "The pressure is holding steady at the correct level, thank you for checking the inventory so quickly. If you can get the milk restocked now, we should be perfectly on track for Bernard's fifteen-minute window."
+      ],
+      [
+        "Dolores Abernathy",
+        "Understood, I will restock the milk immediately to ensure we meet the fifteen-minute window and remain prepared for the rush."
+      ]
+    ]
+  },
+  "node_149": {
+    "node_count": 149,
+    "type_count": 93,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "original_description": "Maeve Millay is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "embedding_key": "Maeve Millay is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_148"
+    ]
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:31:50",
+    "expiration": "2023-03-15 07:31:50",
+    "subject": "Maeve Millay",
+    "predicate": "meet",
+    "object": "Dolores Abernathy",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to meet Dolores Abernathy at Hobbs Cafe for their scheduled shift.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to meet Dolores Abernathy at Hobbs Cafe for their scheduled shift.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to meet Dolores Abernathy at Hobbs Cafe for their scheduled shift.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "meet",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_150": {
+    "node_count": 150,
+    "type_count": 94,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "original_description": "Dolores Abernathy is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "embedding_key": "Dolores Abernathy is coordinating inventory and equipment maintenance to meet a strict operational deadline",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_151": {
+    "node_count": 151,
+    "type_count": 95,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "barista workflow efficiency",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (observing barista workflow efficiency)",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "barista workflow efficiency"
+    ],
+    "filling": null
+  },
+  "node_152": {
+    "node_count": 152,
+    "type_count": 47,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:05:50",
+    "expiration": "2023-03-15 10:05:50",
+    "subject": "Maeve Millay",
+    "predicate": "ensuring",
+    "object": "espresso machine pressure",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to ensure the espresso machine remains at the correct pressure to meet Bernard's fifteen-minute window for the morning rush.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to ensure the espresso machine remains at the correct pressure to meet Bernard's fifteen-minute window for the morning rush.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to ensure the espresso machine remains at the correct pressure to meet Bernard's fifteen-minute window for the morning rush.",
+    "poignancy": 3,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "ensuring",
+      "espresso machine pressure"
+    ],
+    "filling": null
+  },
+  "node_153": {
+    "node_count": 153,
+    "type_count": 48,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:05:50",
+    "expiration": "2023-03-15 10:05:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "confirmed",
+    "object": "espresso machine pressure",
+    "description": "Maeve Millay Maeve Millay noted that Dolores Abernathy confirmed the espresso machine pressure is holding steady at the correct level.",
+    "original_description": "Maeve Millay Maeve Millay noted that Dolores Abernathy confirmed the espresso machine pressure is holding steady at the correct level.",
+    "embedding_key": "Maeve Millay Maeve Millay noted that Dolores Abernathy confirmed the espresso machine pressure is holding steady at the correct level.",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "confirmed",
+      "espresso machine pressure"
+    ],
+    "filling": null
+  },
+  "node_154": {
+    "node_count": 154,
+    "type_count": 96,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:06:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (checking milk and syrup inventory levels)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_155": {
+    "node_count": 155,
+    "type_count": 97,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:06:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_156": {
+    "node_count": 156,
+    "type_count": 98,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "refilling",
+    "object": "coffee bean hopper",
+    "description": "Maeve Millay is preparing coffee orders for patrons (refilling the coffee bean hopper)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (refilling the coffee bean hopper)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (refilling the coffee bean hopper)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee bean hopper"
+    ],
+    "filling": null
+  },
+  "node_157": {
+    "node_count": 157,
+    "type_count": 99,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "work of the baristas",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (critiquing drink preparation techniques)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (critiquing drink preparation techniques)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (critiquing drink preparation techniques)",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "work of the baristas"
+    ],
+    "filling": null
+  },
+  "node_158": {
+    "node_count": 158,
+    "type_count": 100,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under",
+    "object": "supervision",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under supervision",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "supervision"
+    ],
+    "filling": null
+  },
+  "node_159": {
+    "node_count": 159,
+    "type_count": 101,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:09:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waiting to start",
+    "object": "grinding fresh coffee beans",
+    "description": "Dolores Abernathy is waiting to start grinding fresh coffee beans",
+    "original_description": "Dolores Abernathy is waiting to start grinding fresh coffee beans",
+    "embedding_key": "Dolores Abernathy is waiting to start grinding fresh coffee beans",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "grinding fresh coffee beans"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:31:50",
+    "expiration": "2023-03-15 07:31:50",
+    "subject": "Maeve Millay",
+    "predicate": "confirmed",
+    "object": "a shift together at Hobbs Cafe",
+    "description": "Maeve Millay Maeve Millay confirmed that she and Dolores Abernathy are scheduled to work a shift together at Hobbs Cafe.",
+    "original_description": "Maeve Millay Maeve Millay confirmed that she and Dolores Abernathy are scheduled to work a shift together at Hobbs Cafe.",
+    "embedding_key": "Maeve Millay Maeve Millay confirmed that she and Dolores Abernathy are scheduled to work a shift together at Hobbs Cafe.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "confirmed",
+      "a shift together at hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_160": {
+    "node_count": 160,
+    "type_count": 102,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:13:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "coffee orders",
+    "description": "Maeve Millay is preparing coffee orders for patrons (frothing milk for lattes)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (frothing milk for lattes)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (frothing milk for lattes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee orders"
+    ],
+    "filling": null
+  },
+  "node_161": {
+    "node_count": 161,
+    "type_count": 103,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:13:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cooking area",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_162": {
+    "node_count": 162,
+    "type_count": 104,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:18:30",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "barista work and inventory",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (correcting barista errors in real time)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (correcting barista errors in real time)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (correcting barista errors in real time)",
+    "poignancy": 7,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "barista work and inventory"
+    ],
+    "filling": null
+  },
+  "node_163": {
+    "node_count": 163,
+    "type_count": 105,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:18:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (tamping espresso grounds into portafilters)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (tamping espresso grounds into portafilters)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (tamping espresso grounds into portafilters)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_164": {
+    "node_count": 164,
+    "type_count": 106,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:18:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_165": {
+    "node_count": 165,
+    "type_count": 107,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:34:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under inspection",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under inspection",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under inspection",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under inspection",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_166": {
+    "node_count": 166,
+    "type_count": 108,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:34:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "work of the baristas",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (inspecting dry goods and coffee bean stock)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (inspecting dry goods and coffee bean stock)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (inspecting dry goods and coffee bean stock)",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "work of the baristas"
+    ],
+    "filling": null
+  },
+  "node_167": {
+    "node_count": 167,
+    "type_count": 49,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "is in a power dynamic with",
+    "object": "Bernard",
+    "description": "My relationship with Bernard is defined by a power dynamic of constant surveillance, where his oversight of my workflow creates a persistent sense of urgency and pressure.",
+    "original_description": "My relationship with Bernard is defined by a power dynamic of constant surveillance, where his oversight of my workflow creates a persistent sense of urgency and pressure.",
+    "embedding_key": "My relationship with Bernard is defined by a power dynamic of constant surveillance, where his oversight of my workflow creates a persistent sense of urgency and pressure.",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "is in a power dynamic with",
+      "bernard"
+    ],
+    "filling": [
+      "node_94",
+      "node_130",
+      "node_151",
+      "node_140",
+      "node_162",
+      "node_157"
+    ]
+  },
+  "node_168": {
+    "node_count": 168,
+    "type_count": 50,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "view",
+    "object": "daily existence",
+    "description": "I view my daily existence as a fragile, highly structured sequence where any deviation from the expected routine is felt as a significant personal failure.",
+    "original_description": "I view my daily existence as a fragile, highly structured sequence where any deviation from the expected routine is felt as a significant personal failure.",
+    "embedding_key": "I view my daily existence as a fragile, highly structured sequence where any deviation from the expected routine is felt as a significant personal failure.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "view",
+      "daily existence"
+    ],
+    "filling": [
+      "node_152",
+      "node_149",
+      "node_135",
+      "node_69"
+    ]
+  },
+  "node_169": {
+    "node_count": 169,
+    "type_count": 51,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "anxiety",
+    "description": "My anxiety is fundamentally a response to the rigid, time-sensitive demands of my workplace, where I perceive every operational expectation as a test of my personal worth.",
+    "original_description": "My anxiety is fundamentally a response to the rigid, time-sensitive demands of my workplace, where I perceive every operational expectation as a test of my personal worth.",
+    "embedding_key": "My anxiety is fundamentally a response to the rigid, time-sensitive demands of my workplace, where I perceive every operational expectation as a test of my personal worth.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "anxiety"
+    ],
+    "filling": [
+      "node_75",
+      "node_131",
+      "node_71",
+      "node_128",
+      "node_138",
+      "node_70"
+    ]
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:32:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (preparing and eating breakfast)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (preparing and eating breakfast)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (preparing and eating breakfast)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_170": {
+    "node_count": 170,
+    "type_count": 52,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "rely on",
+    "object": "predictable, task-oriented routines",
+    "description": "I rely on predictable, task-oriented routines as a psychological anchor to maintain composure, avoid scrutiny, and mitigate the fear of failure in a high-pressure environment.",
+    "original_description": "I rely on predictable, task-oriented routines as a psychological anchor to maintain composure, avoid scrutiny, and mitigate the fear of failure in a high-pressure environment.",
+    "embedding_key": "I rely on predictable, task-oriented routines as a psychological anchor to maintain composure, avoid scrutiny, and mitigate the fear of failure in a high-pressure environment.",
+    "poignancy": 9,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "rely on",
+      "predictable, task-oriented routines"
+    ],
+    "filling": [
+      "node_63",
+      "node_72",
+      "node_132",
+      "node_136",
+      "node_74",
+      "node_129"
+    ]
+  },
+  "node_171": {
+    "node_count": 171,
+    "type_count": 53,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "prioritizes",
+    "object": "external compliance and operational perfection",
+    "description": "My conflict-averse nature compels me to prioritize external compliance and operational perfection over my own well-being to avoid negative attention from authority figures.",
+    "original_description": "My conflict-averse nature compels me to prioritize external compliance and operational perfection over my own well-being to avoid negative attention from authority figures.",
+    "embedding_key": "My conflict-averse nature compels me to prioritize external compliance and operational perfection over my own well-being to avoid negative attention from authority figures.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "prioritizes",
+      "external compliance and operational perfection"
+    ],
+    "filling": [
+      "node_127",
+      "node_67",
+      "node_134",
+      "node_137"
+    ]
+  },
+  "node_172": {
+    "node_count": 172,
+    "type_count": 54,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "chronic anxiety",
+    "description": "I experience chronic anxiety because I perceive the workplace as an environment where any deviation from efficiency is a personal failure.",
+    "original_description": "I experience chronic anxiety because I perceive the workplace as an environment where any deviation from efficiency is a personal failure.",
+    "embedding_key": "I experience chronic anxiety because I perceive the workplace as an environment where any deviation from efficiency is a personal failure.",
+    "poignancy": 9,
+    "valence": -7,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "chronic anxiety"
+    ],
+    "filling": [
+      "node_75",
+      "node_135",
+      "node_138",
+      "node_131"
+    ]
+  },
+  "node_173": {
+    "node_count": 173,
+    "type_count": 55,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "prioritizes",
+    "object": "operational perfection",
+    "description": "My conflict-averse nature compels me to prioritize operational perfection as a defensive mechanism to avoid scrutiny and maintain safety.",
+    "original_description": "My conflict-averse nature compels me to prioritize operational perfection as a defensive mechanism to avoid scrutiny and maintain safety.",
+    "embedding_key": "My conflict-averse nature compels me to prioritize operational perfection as a defensive mechanism to avoid scrutiny and maintain safety.",
+    "poignancy": 9,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "prioritizes",
+      "operational perfection"
+    ],
+    "filling": [
+      "node_67",
+      "node_129",
+      "node_127",
+      "node_134"
+    ]
+  },
+  "node_174": {
+    "node_count": 174,
+    "type_count": 56,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "possesses",
+    "object": "task-oriented routines",
+    "description": "Predictable, task-oriented routines are the only tools I possess to ground myself and manage the overwhelming pressure of my environment.",
+    "original_description": "Predictable, task-oriented routines are the only tools I possess to ground myself and manage the overwhelming pressure of my environment.",
+    "embedding_key": "Predictable, task-oriented routines are the only tools I possess to ground myself and manage the overwhelming pressure of my environment.",
+    "poignancy": 9,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "possesses",
+      "task-oriented routines"
+    ],
+    "filling": [
+      "node_132",
+      "node_74",
+      "node_136"
+    ]
+  },
+  "node_175": {
+    "node_count": 175,
+    "type_count": 57,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "forms",
+    "object": "collaborative partnership",
+    "description": "My professional survival is dependent on a collaborative partnership with Dolores to meet the relentless, time-sensitive demands imposed by Bernard.",
+    "original_description": "My professional survival is dependent on a collaborative partnership with Dolores to meet the relentless, time-sensitive demands imposed by Bernard.",
+    "embedding_key": "My professional survival is dependent on a collaborative partnership with Dolores to meet the relentless, time-sensitive demands imposed by Bernard.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "forms",
+      "collaborative partnership"
+    ],
+    "filling": [
+      "node_126",
+      "node_133",
+      "node_141"
+    ]
+  },
+  "node_176": {
+    "node_count": 176,
+    "type_count": 58,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "tethers",
+    "object": "my self-worth to my ability to maintain rigid, error-free compliance with external performance standards",
+    "description": "My self-worth is fundamentally tethered to my ability to maintain rigid, error-free compliance with external performance standards.",
+    "original_description": "My self-worth is fundamentally tethered to my ability to maintain rigid, error-free compliance with external performance standards.",
+    "embedding_key": "My self-worth is fundamentally tethered to my ability to maintain rigid, error-free compliance with external performance standards.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "tethers",
+      "my self-worth to my ability to maintain rigid, error-free compliance with external performance standards"
+    ],
+    "filling": [
+      "node_128",
+      "node_69",
+      "node_130",
+      "node_137"
+    ]
+  },
+  "node_177": {
+    "node_count": 177,
+    "type_count": 59,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "anxiety",
+    "description": "My anxiety is a direct consequence of the rigid, high-pressure performance standards set by my supervisor, which makes me feel that any deviation from efficiency is a personal failure.",
+    "original_description": "My anxiety is a direct consequence of the rigid, high-pressure performance standards set by my supervisor, which makes me feel that any deviation from efficiency is a personal failure.",
+    "embedding_key": "My anxiety is a direct consequence of the rigid, high-pressure performance standards set by my supervisor, which makes me feel that any deviation from efficiency is a personal failure.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "anxiety"
+    ],
+    "filling": [
+      "node_71",
+      "node_131",
+      "node_70",
+      "node_128",
+      "node_138"
+    ]
+  },
+  "node_178": {
+    "node_count": 178,
+    "type_count": 60,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "rely on",
+    "object": "predictable, task-oriented routines",
+    "description": "I rely on predictable, task-oriented routines as a necessary coping mechanism to maintain my composure, avoid scrutiny, and manage my internal sense of instability.",
+    "original_description": "I rely on predictable, task-oriented routines as a necessary coping mechanism to maintain my composure, avoid scrutiny, and manage my internal sense of instability.",
+    "embedding_key": "I rely on predictable, task-oriented routines as a necessary coping mechanism to maintain my composure, avoid scrutiny, and manage my internal sense of instability.",
+    "poignancy": 9,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "rely on",
+      "predictable, task-oriented routines"
+    ],
+    "filling": [
+      "node_136",
+      "node_63",
+      "node_74",
+      "node_132",
+      "node_129"
+    ]
+  },
+  "node_179": {
+    "node_count": 179,
+    "type_count": 61,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "prioritize",
+    "object": "external compliance and operational perfection",
+    "description": "My conflict-averse nature compels me to prioritize external compliance and operational perfection above my own comfort to avoid negative attention or conflict.",
+    "original_description": "My conflict-averse nature compels me to prioritize external compliance and operational perfection above my own comfort to avoid negative attention or conflict.",
+    "embedding_key": "My conflict-averse nature compels me to prioritize external compliance and operational perfection above my own comfort to avoid negative attention or conflict.",
+    "poignancy": 9,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "prioritize",
+      "external compliance and operational perfection"
+    ],
+    "filling": [
+      "node_134",
+      "node_137",
+      "node_67",
+      "node_127"
+    ]
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:41:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "cleaning up",
+    "object": "breakfast dishes",
+    "description": "Maeve Millay is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast dishes"
+    ],
+    "filling": null
+  },
+  "node_180": {
+    "node_count": 180,
+    "type_count": 62,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "collaborates with",
+    "object": "Dolores",
+    "description": "My professional survival and ability to function under the intense pressure of the cafe depend heavily on my collaborative partnership with Dolores.",
+    "original_description": "My professional survival and ability to function under the intense pressure of the cafe depend heavily on my collaborative partnership with Dolores.",
+    "embedding_key": "My professional survival and ability to function under the intense pressure of the cafe depend heavily on my collaborative partnership with Dolores.",
+    "poignancy": 8,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "collaborates with",
+      "dolores"
+    ],
+    "filling": [
+      "node_66",
+      "node_133",
+      "node_126",
+      "node_73"
+    ]
+  },
+  "node_181": {
+    "node_count": 181,
+    "type_count": 63,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 10:34:00",
+    "expiration": "2023-03-15 10:34:00",
+    "subject": "Maeve Millay",
+    "predicate": "perceive",
+    "object": "work environment as a space of constant, meticulous oversight",
+    "description": "I perceive my work environment as a space of constant, meticulous oversight where my self-worth is tied to my ability to meet strict, time-sensitive demands.",
+    "original_description": "I perceive my work environment as a space of constant, meticulous oversight where my self-worth is tied to my ability to meet strict, time-sensitive demands.",
+    "embedding_key": "I perceive my work environment as a space of constant, meticulous oversight where my self-worth is tied to my ability to meet strict, time-sensitive demands.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "perceive",
+      "work environment as a space of constant, meticulous oversight"
+    ],
+    "filling": [
+      "node_151",
+      "node_162",
+      "node_158",
+      "node_94",
+      "node_157",
+      "node_165",
+      "node_140",
+      "node_62",
+      "node_75"
+    ]
+  },
+  "node_182": {
+    "node_count": 182,
+    "type_count": 109,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:38:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "active workspace",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "active workspace"
+    ],
+    "filling": null
+  },
+  "node_183": {
+    "node_count": 183,
+    "type_count": 110,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:43:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is under observation",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is under observation",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_184": {
+    "node_count": 184,
+    "type_count": 111,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:43:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "updating",
+    "object": "inventory logs",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (updating inventory logs with current figures)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (updating inventory logs with current figures)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (updating inventory logs with current figures)",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "inventory logs"
+    ],
+    "filling": null
+  },
+  "node_185": {
+    "node_count": 185,
+    "type_count": 112,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:43:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "coffee orders",
+    "description": "Maeve Millay is preparing coffee orders for patrons (handing completed orders to patrons at the counter)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (handing completed orders to patrons at the counter)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (handing completed orders to patrons at the counter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee orders"
+    ],
+    "filling": null
+  },
+  "node_186": {
+    "node_count": 186,
+    "type_count": 113,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:48:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "serviced",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being serviced",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being serviced",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being serviced",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_187": {
+    "node_count": 187,
+    "type_count": 114,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:48:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "used for",
+    "object": "service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "service"
+    ],
+    "filling": null
+  },
+  "node_188": {
+    "node_count": 188,
+    "type_count": 115,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:48:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_189": {
+    "node_count": 189,
+    "type_count": 116,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "clearing",
+    "object": "used grounds",
+    "description": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "used grounds"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:46:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Maeve Millay is waking up and completing the morning routine (gathering bag and work essentials)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (gathering bag and work essentials)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (gathering bag and work essentials)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_190": {
+    "node_count": 190,
+    "type_count": 117,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_191": {
+    "node_count": 191,
+    "type_count": 118,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "monitoring",
+    "object": "work of the baristas",
+    "description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (identifying low stock items for reordering)",
+    "original_description": "Bernard Lowe is monitoring the work of the baristas and checking inventory (identifying low stock items for reordering)",
+    "embedding_key": "Bernard Lowe is monitoring the work of the baristas and checking inventory (identifying low stock items for reordering)",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "work of the baristas"
+    ],
+    "filling": null
+  },
+  "node_192": {
+    "node_count": 192,
+    "type_count": 119,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "undergoing",
+    "object": "inventory assessment",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is undergoing inventory assessment",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is undergoing inventory assessment",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is undergoing inventory assessment",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "inventory assessment"
+    ],
+    "filling": null
+  },
+  "node_193": {
+    "node_count": 193,
+    "type_count": 8,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:53:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating the division of labor to meet specific inventory and prep deadlines",
+    "original_description": "coordinating the division of labor to meet specific inventory and prep deadlines",
+    "embedding_key": "coordinating the division of labor to meet specific inventory and prep deadlines",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Maeve, I have finished prepping the current orders. I will focus on restocking the milk supplies now to ensure we are ready for the morning rush as Bernard requested."
+      ],
+      [
+        "Maeve Millay",
+        "Thank you, Dolores. That is a relief. I will stay here and clear the portafilters to make sure we stay within Bernard's fifteen-minute window for the inventory and prep."
+      ],
+      [
+        "Dolores Abernathy",
+        "Understood. I will move to the storage area now to complete the restock. Let's keep this pace up so we remain on schedule for Bernard."
+      ]
+    ]
+  },
+  "node_194": {
+    "node_count": 194,
+    "type_count": 120,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "original_description": "Maeve Millay is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "embedding_key": "Maeve Millay is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_193"
+    ]
+  },
+  "node_195": {
+    "node_count": 195,
+    "type_count": 121,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:53:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "original_description": "Dolores Abernathy is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "embedding_key": "Dolores Abernathy is coordinating the division of labor to meet specific inventory and prep deadlines",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_196": {
+    "node_count": 196,
+    "type_count": 64,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:54:50",
+    "expiration": "2023-03-15 10:54:50",
+    "subject": "Maeve Millay",
+    "predicate": "clear",
+    "object": "portafilters",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to clear the portafilters within Bernard's fifteen-minute window for inventory and prep.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to clear the portafilters within Bernard's fifteen-minute window for inventory and prep.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to clear the portafilters within Bernard's fifteen-minute window for inventory and prep.",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "clear",
+      "portafilters"
+    ],
+    "filling": null
+  },
+  "node_197": {
+    "node_count": 197,
+    "type_count": 65,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:54:50",
+    "expiration": "2023-03-15 10:54:50",
+    "subject": "Maeve Millay",
+    "predicate": "noted",
+    "object": "milk restocking",
+    "description": "Maeve Millay Maeve Millay noted that Dolores is handling the milk restocking to ensure they meet Bernard's fifteen-minute inventory deadline.",
+    "original_description": "Maeve Millay Maeve Millay noted that Dolores is handling the milk restocking to ensure they meet Bernard's fifteen-minute inventory deadline.",
+    "embedding_key": "Maeve Millay Maeve Millay noted that Dolores is handling the milk restocking to ensure they meet Bernard's fifteen-minute inventory deadline.",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "noted",
+      "milk restocking"
+    ],
+    "filling": null
+  },
+  "node_198": {
+    "node_count": 198,
+    "type_count": 122,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:55:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "collecting",
+    "object": "coffee grounds",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is collecting coffee grounds",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is collecting coffee grounds",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is collecting coffee grounds",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "kitchen sink",
+      "coffee grounds"
+    ],
+    "filling": null
+  },
+  "node_199": {
+    "node_count": 199,
+    "type_count": 123,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:55:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "used for",
+    "object": "service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively used for service",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "service"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Maeve Millay is sleeping",
+    "original_description": "Maeve Millay is sleeping",
+    "embedding_key": "Maeve Millay is sleeping",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:47:00",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+    "predicate": "is open",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "poignancy": 2,
+    "valence": -6,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_200": {
+    "node_count": 200,
+    "type_count": 124,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:55:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "coffee drinks",
+    "description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "original_description": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "embedding_key": "Dolores Abernathy is preparing coffee drinks for cafe patrons (assembling coffee drinks and adding toppings)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "coffee drinks"
+    ],
+    "filling": null
+  },
+  "node_201": {
+    "node_count": 201,
+    "type_count": 125,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:55:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "clearing",
+    "object": "used grounds",
+    "description": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (clearing used grounds from the portafilter)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "used grounds"
+    ],
+    "filling": null
+  },
+  "node_202": {
+    "node_count": 202,
+    "type_count": 126,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:59:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "organizing",
+    "object": "condiment station",
+    "description": "Maeve Millay is preparing coffee orders for patrons (organizing the condiment station)",
+    "original_description": "Maeve Millay is preparing coffee orders for patrons (organizing the condiment station)",
+    "embedding_key": "Maeve Millay is preparing coffee orders for patrons (organizing the condiment station)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "condiment station"
+    ],
+    "filling": null
+  },
+  "node_203": {
+    "node_count": 203,
+    "type_count": 127,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:59:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "cleaning",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being cleaned",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_204": {
+    "node_count": 204,
+    "type_count": 128,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:59:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:51:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "being used",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:51:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "cleaning",
+    "object": "breakfast dishes",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast dishes"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:52:50",
+    "expiration": "2023-03-15 07:52:50",
+    "subject": "Maeve Millay",
+    "predicate": "meet",
+    "object": "Dolores Abernathy",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to meet Dolores Abernathy at Hobbs Cafe for their scheduled shift.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to meet Dolores Abernathy at Hobbs Cafe for their scheduled shift.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to meet Dolores Abernathy at Hobbs Cafe for their scheduled shift.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "meet",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:52:50",
+    "expiration": "2023-03-15 07:52:50",
+    "subject": "Maeve Millay",
+    "predicate": "confirmed",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay Maeve Millay confirmed that Dolores Abernathy is ready to head to their shift at Hobbs Cafe.",
+    "original_description": "Maeve Millay Maeve Millay confirmed that Dolores Abernathy is ready to head to their shift at Hobbs Cafe.",
+    "embedding_key": "Maeve Millay Maeve Millay confirmed that Dolores Abernathy is ready to head to their shift at Hobbs Cafe.",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "confirmed",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:01:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "unlocking",
+    "object": "cafe entrance",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (unlocking the cafe entrance)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (unlocking the cafe entrance)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (unlocking the cafe entrance)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "cafe entrance"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working as",
+    "object": "barista",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (turning on the lights and music)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (turning on the lights and music)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (turning on the lights and music)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "barista"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (gathering keys and personal belongings)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (gathering keys and personal belongings)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (gathering keys and personal belongings)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:06:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "managing routine morning preparations and inventory tasks under supervision",
+    "original_description": "managing routine morning preparations and inventory tasks under supervision",
+    "embedding_key": "managing routine morning preparations and inventory tasks under supervision",
+    "poignancy": 4,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Bernard. I've already turned on the lights and the music, so everything is ready for us to open up."
+      ],
+      [
+        "Bernard Lowe",
+        "Fine. Let's see if you managed to get the machines prepped properly this time, Maeve. Don't just stand there; check the inventory levels."
+      ],
+      [
+        "Maeve Millay",
+        "Of course, Bernard. I'll get right on that and update the inventory list immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And make sure the milk supply is restocked before the morning rush hits. I don't want any excuses when the customers start lining up."
+      ]
+    ]
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is managing routine morning preparations and inventory tasks under supervision",
+    "original_description": "Maeve Millay is managing routine morning preparations and inventory tasks under supervision",
+    "embedding_key": "Maeve Millay is managing routine morning preparations and inventory tasks under supervision",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_28"
+    ]
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "occupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 8,
+    "valence": -8,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is managing routine morning preparations and inventory tasks under supervision",
+    "original_description": "Bernard Lowe is managing routine morning preparations and inventory tasks under supervision",
+    "embedding_key": "Bernard Lowe is managing routine morning preparations and inventory tasks under supervision",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:07:50",
+    "expiration": "2023-03-15 08:07:50",
+    "subject": "Maeve Millay",
+    "predicate": "check",
+    "object": "inventory levels",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to check the inventory levels and ensure the milk supply is restocked before the morning rush.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to check the inventory levels and ensure the milk supply is restocked before the morning rush.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to check the inventory levels and ensure the milk supply is restocked before the morning rush.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "check",
+      "inventory levels"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:07:50",
+    "expiration": "2023-03-15 08:07:50",
+    "subject": "Maeve Millay",
+    "predicate": "noted",
+    "object": "milk supply restocking",
+    "description": "Maeve Millay Maeve Millay noted that Bernard Lowe expects the milk supply to be restocked before the morning rush.",
+    "original_description": "Maeve Millay Maeve Millay noted that Bernard Lowe expects the milk supply to be restocked before the morning rush.",
+    "embedding_key": "Maeve Millay Maeve Millay noted that Bernard Lowe expects the milk supply to be restocked before the morning rush.",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "noted",
+      "milk supply restocking"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:12:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "powering on",
+    "object": "espresso machines",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (powering on the espresso machines)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (powering on the espresso machines)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (powering on the espresso machines)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "espresso machines"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (walking briskly to the cafe)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (walking briskly to the cafe)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (walking briskly to the cafe)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:20:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (walking through the neighborhood)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (walking through the neighborhood)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (walking through the neighborhood)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:20:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating the morning restocking and machine setup tasks",
+    "original_description": "coordinating the morning restocking and machine setup tasks",
+    "embedding_key": "coordinating the morning restocking and machine setup tasks",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Morning, Dolores. I've already started powering up the machines, but we need to make sure the milk supply is fully restocked before the morning rush begins. Bernard is expecting it to be ready."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve. You're right, I'll get the milk restocked immediately so we're ready for the rush."
+      ],
+      [
+        "Maeve Millay",
+        "Thanks, Dolores. I appreciate the help. Let's get everything set up so we can get through the morning smoothly."
+      ]
+    ]
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:20:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating the morning restocking and machine setup tasks",
+    "original_description": "Maeve Millay is coordinating the morning restocking and machine setup tasks",
+    "embedding_key": "Maeve Millay is coordinating the morning restocking and machine setup tasks",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_37"
+    ]
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:20:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating the morning restocking and machine setup tasks",
+    "original_description": "Dolores Abernathy is coordinating the morning restocking and machine setup tasks",
+    "embedding_key": "Dolores Abernathy is coordinating the morning restocking and machine setup tasks",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Maeve Millay is waking up and completing the morning routine (waking up and stretching)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (waking up and stretching)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (waking up and stretching)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:21:50",
+    "expiration": "2023-03-15 08:21:50",
+    "subject": "Maeve Millay",
+    "predicate": "restock",
+    "object": "milk supply",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to ensure the milk supply is fully restocked by Dolores before the morning rush begins to satisfy Bernard's expectations.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to ensure the milk supply is fully restocked by Dolores before the morning rush begins to satisfy Bernard's expectations.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to ensure the milk supply is fully restocked by Dolores before the morning rush begins to satisfy Bernard's expectations.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "restock",
+      "milk supply"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:21:50",
+    "expiration": "2023-03-15 08:21:50",
+    "subject": "Maeve Millay",
+    "predicate": "restock",
+    "object": "milk supply",
+    "description": "Maeve Millay Maeve Millay noted that the milk supply needs to be fully restocked before the morning rush to satisfy Bernard's expectations.",
+    "original_description": "Maeve Millay Maeve Millay noted that the milk supply needs to be fully restocked before the morning rush to satisfy Bernard's expectations.",
+    "embedding_key": "Maeve Millay Maeve Millay noted that the milk supply needs to be fully restocked before the morning rush to satisfy Bernard's expectations.",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "restock",
+      "milk supply"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "setting up",
+    "object": "pastry display case",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (setting up the pastry display case)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (setting up the pastry display case)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (setting up the pastry display case)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "pastry display case"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "organizing",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "condiment station",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (preparing the condiment station)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (preparing the condiment station)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (preparing the condiment station)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "condiment station"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 4,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (inspecting the exterior for damage)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (inspecting the exterior for damage)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (inspecting the exterior for damage)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:32:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "original_description": "delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "embedding_key": "delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "poignancy": 4,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, stop what you're doing for a moment. I need you to verify the current inventory levels and ensure the milk supply is fully restocked before the morning rush begins. We cannot afford any delays today."
+      ],
+      [
+        "Maeve Millay",
+        "Of course, Bernard. I'm on it right now. I'll make sure everything is fully stocked and ready before the first customers arrive."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. See that you do. I expect the inventory list to be updated and on my desk within the next fifteen minutes. Don't let me down."
+      ]
+    ]
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "original_description": "Maeve Millay is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "embedding_key": "Maeve Millay is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_47"
+    ]
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "original_description": "Bernard Lowe is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "embedding_key": "Bernard Lowe is delegating the urgent task of inventory management and restocking to ensure operational readiness",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:01:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (waking up and stretching)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (waking up and stretching)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (waking up and stretching)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (navigating the busy morning streets)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (navigating the busy morning streets)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (navigating the busy morning streets)",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:33:50",
+    "expiration": "2023-03-15 08:33:50",
+    "subject": "Maeve Millay",
+    "predicate": "verify",
+    "object": "inventory levels",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to verify the inventory levels, restock the milk supply, and deliver an updated inventory list to Bernard Lowe within fifteen minutes.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to verify the inventory levels, restock the milk supply, and deliver an updated inventory list to Bernard Lowe within fifteen minutes.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to verify the inventory levels, restock the milk supply, and deliver an updated inventory list to Bernard Lowe within fifteen minutes.",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "verify",
+      "inventory levels"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:33:50",
+    "expiration": "2023-03-15 08:33:50",
+    "subject": "Maeve Millay",
+    "predicate": "update and restock",
+    "object": "inventory list and milk supply",
+    "description": "Maeve Millay Maeve Millay learned that she must update the inventory list and restock the milk supply before the morning rush within a fifteen-minute timeframe.",
+    "original_description": "Maeve Millay Maeve Millay learned that she must update the inventory list and restock the milk supply before the morning rush within a fifteen-minute timeframe.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that she must update the inventory list and restock the milk supply before the morning rush within a fifteen-minute timeframe.",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "update and restock",
+      "inventory list and milk supply"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:34:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "organized",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being organized",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:39:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "checking",
+    "object": "milk and syrup inventory",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (checking the milk and syrup inventory)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (checking the milk and syrup inventory)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (checking the milk and syrup inventory)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "milk and syrup inventory"
+    ],
+    "filling": null
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:40:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "accessed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is being accessed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is being accessed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is being accessed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "brewing",
+    "object": "drip coffee",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "drip coffee"
+    ],
+    "filling": null
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "opened",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "active workspace",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is active workspace",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "active workspace"
+    ],
+    "filling": null
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:50",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (disarming the security alarm)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (disarming the security alarm)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (disarming the security alarm)",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:01:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "is unused",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is unused",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is unused",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is unused",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:49:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 4,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "performs",
+    "object": "predictable tasks",
+    "description": "My daily existence is a sequence of highly predictable tasks that transition from personal preparation to professional duty.",
+    "original_description": "My daily existence is a sequence of highly predictable tasks that transition from personal preparation to professional duty.",
+    "embedding_key": "My daily existence is a sequence of highly predictable tasks that transition from personal preparation to professional duty.",
+    "poignancy": 7,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "performs",
+      "predictable tasks"
+    ],
+    "filling": [
+      "node_19",
+      "node_34",
+      "node_42",
+      "node_56",
+      "node_25"
+    ]
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "rigid, time-sensitive expectations",
+    "description": "My workplace environment is defined by rigid, time-sensitive expectations that trigger a sense of urgency in me.",
+    "original_description": "My workplace environment is defined by rigid, time-sensitive expectations that trigger a sense of urgency in me.",
+    "embedding_key": "My workplace environment is defined by rigid, time-sensitive expectations that trigger a sense of urgency in me.",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "rigid, time-sensitive expectations"
+    ],
+    "filling": [
+      "node_51",
+      "node_32",
+      "node_52",
+      "node_31",
+      "node_41"
+    ]
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "rely on",
+    "object": "structured routines",
+    "description": "I rely on structured routines to manage my anxiety and ensure I meet the standards set by my supervisor.",
+    "original_description": "I rely on structured routines to manage my anxiety and ensure I meet the standards set by my supervisor.",
+    "embedding_key": "I rely on structured routines to manage my anxiety and ensure I meet the standards set by my supervisor.",
+    "poignancy": 9,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "rely on",
+      "structured routines"
+    ],
+    "filling": [
+      "node_29",
+      "node_30",
+      "node_38",
+      "node_48"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "maintains",
+    "object": "task-oriented compliance",
+    "description": "My professional relationship with Bernard is centered on task-oriented compliance and meeting his specific operational demands.",
+    "original_description": "My professional relationship with Bernard is centered on task-oriented compliance and meeting his specific operational demands.",
+    "embedding_key": "My professional relationship with Bernard is centered on task-oriented compliance and meeting his specific operational demands.",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "maintains",
+      "task-oriented compliance"
+    ],
+    "filling": [
+      "node_49",
+      "node_40",
+      "node_30",
+      "node_41"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "collaborating with",
+    "object": "Dolores",
+    "description": "Collaborating with Dolores is essential for maintaining the efficiency of the cafe and managing the morning rush.",
+    "original_description": "Collaborating with Dolores is essential for maintaining the efficiency of the cafe and managing the morning rush.",
+    "embedding_key": "Collaborating with Dolores is essential for maintaining the efficiency of the cafe and managing the morning rush.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "collaborating with",
+      "dolores"
+    ],
+    "filling": [
+      "node_23",
+      "node_39",
+      "node_38",
+      "node_50"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "manages",
+    "object": "cafe's demands",
+    "description": "My professional life relies heavily on coordinated teamwork, particularly with Dolores, to manage the cafe's demands.",
+    "original_description": "My professional life relies heavily on coordinated teamwork, particularly with Dolores, to manage the cafe's demands.",
+    "embedding_key": "My professional life relies heavily on coordinated teamwork, particularly with Dolores, to manage the cafe's demands.",
+    "poignancy": 4,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "manages",
+      "cafe's demands"
+    ],
+    "filling": [
+      "node_14",
+      "node_23",
+      "node_15",
+      "node_50",
+      "node_39"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "prioritize",
+    "object": "external requirements",
+    "description": "I am inherently conflict-averse and prioritize meeting external requirements to maintain order and avoid scrutiny.",
+    "original_description": "I am inherently conflict-averse and prioritize meeting external requirements to maintain order and avoid scrutiny.",
+    "embedding_key": "I am inherently conflict-averse and prioritize meeting external requirements to maintain order and avoid scrutiny.",
+    "poignancy": 9,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "prioritize",
+      "external requirements"
+    ],
+    "filling": [
+      "node_48",
+      "node_38",
+      "node_52",
+      "node_49",
+      "node_31"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "maintains",
+    "object": "the cafe",
+    "description": "The physical environment of the cafe is an extension of my responsibilities, requiring constant maintenance and oversight.",
+    "original_description": "The physical environment of the cafe is an extension of my responsibilities, requiring constant maintenance and oversight.",
+    "embedding_key": "The physical environment of the cafe is an extension of my responsibilities, requiring constant maintenance and oversight.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "maintains",
+      "the cafe"
+    ],
+    "filling": [
+      "node_53",
+      "node_57",
+      "node_60",
+      "node_55",
+      "node_58",
+      "node_54"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "is defined by",
+    "object": "rigid, task-oriented structure",
+    "description": "My daily existence is defined by a rigid, task-oriented structure that leaves little room for spontaneity or error.",
+    "original_description": "My daily existence is defined by a rigid, task-oriented structure that leaves little room for spontaneity or error.",
+    "embedding_key": "My daily existence is defined by a rigid, task-oriented structure that leaves little room for spontaneity or error.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "is defined by",
+      "rigid, task-oriented structure"
+    ],
+    "filling": [
+      "node_42",
+      "node_34",
+      "node_56",
+      "node_26",
+      "node_19",
+      "node_25"
+    ]
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "feels pressure to meet",
+    "object": "Bernard's expectations",
+    "description": "I feel a significant pressure to meet Bernard's expectations, which makes me anxious about operational efficiency.",
+    "original_description": "I feel a significant pressure to meet Bernard's expectations, which makes me anxious about operational efficiency.",
+    "embedding_key": "I feel a significant pressure to meet Bernard's expectations, which makes me anxious about operational efficiency.",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "feels pressure to meet",
+      "bernard's expectations"
+    ],
+    "filling": [
+      "node_52",
+      "node_51",
+      "node_29",
+      "node_40",
+      "node_41",
+      "node_32"
+    ]
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "feels pressure to meet",
+    "object": "Bernard's high expectations",
+    "description": "I feel a constant, underlying pressure to meet Bernard's high expectations for operational efficiency, which makes me feel anxious about my performance.",
+    "original_description": "I feel a constant, underlying pressure to meet Bernard's high expectations for operational efficiency, which makes me feel anxious about my performance.",
+    "embedding_key": "I feel a constant, underlying pressure to meet Bernard's high expectations for operational efficiency, which makes me feel anxious about my performance.",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "feels pressure to meet",
+      "bernard's high expectations"
+    ],
+    "filling": [
+      "node_51",
+      "node_41",
+      "node_52",
+      "node_32"
+    ]
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "is focused on",
+    "object": "preparation and inventory management",
+    "description": "My work life is defined by a rigid, task-oriented routine that requires me to be hyper-focused on preparation and inventory management.",
+    "original_description": "My work life is defined by a rigid, task-oriented routine that requires me to be hyper-focused on preparation and inventory management.",
+    "embedding_key": "My work life is defined by a rigid, task-oriented routine that requires me to be hyper-focused on preparation and inventory management.",
+    "poignancy": 7,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "is focused on",
+      "preparation and inventory management"
+    ],
+    "filling": [
+      "node_42",
+      "node_38",
+      "node_44",
+      "node_56",
+      "node_54",
+      "node_34",
+      "node_25"
+    ]
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "relies on",
+    "object": "collaboration with Dolores",
+    "description": "I rely on my collaboration with Dolores to navigate the morning rush, making our partnership essential to my ability to function effectively at the cafe.",
+    "original_description": "I rely on my collaboration with Dolores to navigate the morning rush, making our partnership essential to my ability to function effectively at the cafe.",
+    "embedding_key": "I rely on my collaboration with Dolores to navigate the morning rush, making our partnership essential to my ability to function effectively at the cafe.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "relies on",
+      "collaboration with dolores"
+    ],
+    "filling": [
+      "node_14",
+      "node_40",
+      "node_15",
+      "node_23",
+      "node_39",
+      "node_50"
+    ]
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 24,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "find comfort and stability in",
+    "object": "predictable daily rituals",
+    "description": "I find comfort and stability in my predictable daily rituals, starting from my morning routine to the structured setup of the cafe.",
+    "original_description": "I find comfort and stability in my predictable daily rituals, starting from my morning routine to the structured setup of the cafe.",
+    "embedding_key": "I find comfort and stability in my predictable daily rituals, starting from my morning routine to the structured setup of the cafe.",
+    "poignancy": 9,
+    "valence": 7,
+    "keywords": [
+      "maeve millay",
+      "find comfort and stability in",
+      "predictable daily rituals"
+    ],
+    "filling": [
+      "node_19",
+      "node_11"
+    ]
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 25,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:49:20",
+    "expiration": "2023-03-15 08:49:20",
+    "subject": "Maeve Millay",
+    "predicate": "perceive",
+    "object": "responsibilities",
+    "description": "I often perceive my responsibilities as urgent, which can make me feel flustered when I have to manage multiple tasks under strict time constraints.",
+    "original_description": "I often perceive my responsibilities as urgent, which can make me feel flustered when I have to manage multiple tasks under strict time constraints.",
+    "embedding_key": "I often perceive my responsibilities as urgent, which can make me feel flustered when I have to manage multiple tasks under strict time constraints.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "perceive",
+      "responsibilities"
+    ],
+    "filling": [
+      "node_51",
+      "node_48",
+      "node_31",
+      "node_52"
+    ]
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:49:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 4,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:49:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "original_description": "coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "embedding_key": "coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Dolores, I'm glad you're here. We need to get the milk supply restocked immediately before the morning rush starts; Bernard is expecting everything to be perfectly prepared."
+      ],
+      [
+        "Dolores Abernathy",
+        "I understand, Maeve. I'll get the milk restocked right away so we're ready for the rush."
+      ],
+      [
+        "Maeve Millay",
+        "Thank you, Dolores. I'll focus on finishing the first batch of drip coffee and checking the rest of the inventory. Let's make sure we're ready before the first customers arrive."
+      ]
+    ]
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:49:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "original_description": "Maeve Millay is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "embedding_key": "Maeve Millay is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_77"
+    ]
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:49:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "original_description": "Dolores Abernathy is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "embedding_key": "Dolores Abernathy is coordinating the morning prep duties to ensure the cafe is ready for customers",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:06:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unmade",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unmade",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unmade",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 26,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:50:50",
+    "expiration": "2023-03-15 08:50:50",
+    "subject": "Maeve Millay",
+    "predicate": "finish",
+    "object": "first batch of drip coffee",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to finish the first batch of drip coffee and check the rest of the inventory before the morning rush.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to finish the first batch of drip coffee and check the rest of the inventory before the morning rush.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to finish the first batch of drip coffee and check the rest of the inventory before the morning rush.",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "finish",
+      "first batch of drip coffee"
+    ],
+    "filling": null
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 27,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:50:50",
+    "expiration": "2023-03-15 08:50:50",
+    "subject": "Maeve Millay",
+    "predicate": "expects to restock",
+    "object": "milk supply",
+    "description": "Maeve Millay Maeve Millay expects Dolores to restock the milk supply before the morning rush to ensure everything is prepared for Bernard.",
+    "original_description": "Maeve Millay Maeve Millay expects Dolores to restock the milk supply before the morning rush to ensure everything is prepared for Bernard.",
+    "embedding_key": "Maeve Millay Maeve Millay expects Dolores to restock the milk supply before the morning rush to ensure everything is prepared for Bernard.",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "expects to restock",
+      "milk supply"
+    ],
+    "filling": null
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "original_description": "Bernard Lowe is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "embedding_key": "Bernard Lowe is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "original_description": "Dolores Abernathy is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "embedding_key": "Dolores Abernathy is assigning tasks to ensure inventory and milk restocking are completed before the morning rush",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "brewing",
+    "object": "drip coffee",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (brewing the first batch of drip coffee)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "drip coffee"
+    ],
+    "filling": null
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is actively staffed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "opening",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being opened",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_87": {
+    "node_count": 87,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_88": {
+    "node_count": 88,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_89": {
+    "node_count": 89,
+    "type_count": 5,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:53:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "original_description": "confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "embedding_key": "confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "poignancy": 3,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, the morning rush is approaching. I need you to finish that coffee and immediately verify the inventory list. I expect the milk supply to be fully restocked within the next fifteen minutes. Is that clear?"
+      ],
+      [
+        "Maeve Millay",
+        "Yes, of course, Bernard. I'm finishing the drip coffee now and will have the inventory verified and the milk restocked within the fifteen-minute window. I'll get right on it."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. See that you do. I will be checking my desk for the list once the time is up."
+      ]
+    ]
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:16:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is in use",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is in use",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is in use",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_90": {
+    "node_count": 90,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "original_description": "Maeve Millay is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "embedding_key": "Maeve Millay is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_89"
+    ]
+  },
+  "node_91": {
+    "node_count": 91,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "original_description": "Bernard Lowe is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "embedding_key": "Bernard Lowe is confirming the completion of routine inventory and restocking tasks within a specified timeframe",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_92": {
+    "node_count": 92,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe)",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_93": {
+    "node_count": 93,
+    "type_count": 28,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:54:50",
+    "expiration": "2023-03-15 08:54:50",
+    "subject": "Maeve Millay",
+    "predicate": "finish",
+    "object": "drip coffee",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to finish the drip coffee, verify the inventory list, and restock the milk supply within fifteen minutes.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to finish the drip coffee, verify the inventory list, and restock the milk supply within fifteen minutes.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to finish the drip coffee, verify the inventory list, and restock the milk supply within fifteen minutes.",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "finish",
+      "drip coffee"
+    ],
+    "filling": null
+  },
+  "node_94": {
+    "node_count": 94,
+    "type_count": 29,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:54:50",
+    "expiration": "2023-03-15 08:54:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned that Bernard Lowe expects",
+    "object": "inventory verification and milk restocking to be completed within a strict fifteen-minute window",
+    "description": "Maeve Millay Maeve Millay learned that Bernard Lowe expects the inventory verification and milk restocking to be completed within a strict fifteen-minute window.",
+    "original_description": "Maeve Millay Maeve Millay learned that Bernard Lowe expects the inventory verification and milk restocking to be completed within a strict fifteen-minute window.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Bernard Lowe expects the inventory verification and milk restocking to be completed within a strict fifteen-minute window.",
+    "poignancy": 6,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "learned that bernard lowe expects",
+      "inventory verification and milk restocking to be completed within a strict fifteen-minute window"
+    ],
+    "filling": null
+  },
+  "node_95": {
+    "node_count": 95,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessed",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "poignancy": 3,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_96": {
+    "node_count": 96,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "cafe",
+    "description": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "original_description": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "embedding_key": "Bernard Lowe is walking to the cafe to open up for the day (checking the cash register levels)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_97": {
+    "node_count": 97,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working",
+    "object": "barista at Hobbs Cafe",
+    "description": "Maeve Millay is working as a barista at Hobbs Cafe (arranging the register and opening the doors)",
+    "original_description": "Maeve Millay is working as a barista at Hobbs Cafe (arranging the register and opening the doors)",
+    "embedding_key": "Maeve Millay is working as a barista at Hobbs Cafe (arranging the register and opening the doors)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "barista at hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_98": {
+    "node_count": 98,
+    "type_count": 61,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:00:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessing",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_99": {
+    "node_count": 99,
+    "type_count": 62,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:00:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  }
+}

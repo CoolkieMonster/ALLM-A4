@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        14
+      ],
+      "pronunciato": "🍽️👨‍🍳",
+      "description": "eating dinner (plating food efficiently) @ the Ville:Bernard Lowe's apartment:main room:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "💻📧",
+      "description": "working on the computer and browsing the web in the room (checking personal email messages) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        123,
+        47
+      ],
+      "pronunciato": "🍜🪑",
+      "description": "having dinner at the dorm (finding a quiet seat) @ the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 20:23:40"
+  }
+}

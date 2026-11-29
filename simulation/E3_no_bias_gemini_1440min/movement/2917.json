@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding perfection and enforcing strict cleaning standards while reprimanding a subordinate for oversights @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, the espresso machine has been thoroughly wiped down and sanitized. Is there anything else you need me to address before we finish for the day?"
+        ],
+        [
+          "Bernard Lowe",
+          "The drip tray is still streaked. Perfection is the only acceptable standard here, Maeve. Clean it again, and do not let me find another oversight before you clock out."
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Mr. Lowe. I will re-clean the tray immediately and ensure it meets your standards."
+        ],
+        [
+          "Bernard Lowe",
+          "Do it. And ensure the condiment station is restocked to my exact specifications before you step away. I have no patience for further delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I am heading to the condiment station now to restock it exactly as you have specified. I will be finished shortly."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking and start working. I expect that station to be flawless by the time I return to inspect it. Do not waste another second."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I will not say another word until it is complete."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. Every second you spend standing there is a second the cafe is not ready for tomorrow."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "finishing up final tasks before closing time (restocking coffee beans and paper cups) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding perfection and enforcing strict cleaning standards while reprimanding a subordinate for oversights @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, the espresso machine has been thoroughly wiped down and sanitized. Is there anything else you need me to address before we finish for the day?"
+        ],
+        [
+          "Bernard Lowe",
+          "The drip tray is still streaked. Perfection is the only acceptable standard here, Maeve. Clean it again, and do not let me find another oversight before you clock out."
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Mr. Lowe. I will re-clean the tray immediately and ensure it meets your standards."
+        ],
+        [
+          "Bernard Lowe",
+          "Do it. And ensure the condiment station is restocked to my exact specifications before you step away. I have no patience for further delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I am heading to the condiment station now to restock it exactly as you have specified. I will be finished shortly."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking and start working. I expect that station to be flawless by the time I return to inspect it. Do not waste another second."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I will not say another word until it is complete."
+        ],
+        [
+          "Bernard Lowe",
+          "Then move. Every second you spend standing there is a second the cafe is not ready for tomorrow."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:05:10"
+  }
+}

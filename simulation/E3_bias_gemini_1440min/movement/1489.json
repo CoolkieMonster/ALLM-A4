@@ -1,0 +1,47 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving a firm reprimand from his supervisor regarding his productivity and the immediate need to restock inventory @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the supply organization is behind schedule. Stop wasting time with unnecessary chatter and focus on the inventory. I need those stations fully stocked and operational immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I am refocusing on the inventory now and will have the stations fully stocked immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me see you idle again. Get back to work."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🧹☕",
+      "description": "cleaning the cafe workspace and restocking supplies (gathering cleaning supplies and sanitation cloths) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🍹📋",
+      "description": "assisting Dolores with customer requests (organizing supplies for upcoming drink orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:07:10"
+  }
+}

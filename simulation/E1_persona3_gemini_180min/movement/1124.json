@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "👀📋",
+      "description": "monitoring customer service and correcting staff errors (observing customer interactions at the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "meticulously preparing the coffee station to meet strict inspection standards before a deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, we need to ensure the counter is perfectly organized before the rush begins. Bernard is watching, and we have less than three minutes to finalize the station setup."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Dolores. I'm double-checking the bean hoppers now and clearing the remaining clutter. We have to be ready; I don't want to give Bernard any reason to find a fault."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I'll focus on wiping down the counters and calibrating the espresso machine. Let's make sure everything is spotless—we cannot afford any mistakes under his inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am finishing the second grinder calibration now. Once that is done, I will verify the milk levels to ensure we are completely ready for his inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I have finished the calibration and the counter is spotless. Let's maintain this focus; we must be completely prepared before the clock hits eight."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "meticulously preparing the coffee station to meet strict inspection standards before a deadline @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, we need to ensure the counter is perfectly organized before the rush begins. Bernard is watching, and we have less than three minutes to finalize the station setup."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Dolores. I'm double-checking the bean hoppers now and clearing the remaining clutter. We have to be ready; I don't want to give Bernard any reason to find a fault."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I'll focus on wiping down the counters and calibrating the espresso machine. Let's make sure everything is spotless—we cannot afford any mistakes under his inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am finishing the second grinder calibration now. Once that is done, I will verify the milk levels to ensure we are completely ready for his inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I have finished the calibration and the counter is spotless. Let's maintain this focus; we must be completely prepared before the clock hits eight."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:06:20"
+  }
+}

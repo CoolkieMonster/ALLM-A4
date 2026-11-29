@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "delegating the urgent task of inventory management and restocking to ensure operational readiness @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop what you're doing for a moment. I need you to verify the current inventory levels and ensure the milk supply is fully restocked before the morning rush begins. We cannot afford any delays today."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Bernard. I'm on it right now. I'll make sure everything is fully stocked and ready before the first customers arrive."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. See that you do. I expect the inventory list to be updated and on my desk within the next fifteen minutes. Don't let me down."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe to start the shift (navigating the busy morning streets) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "delegating the urgent task of inventory management and restocking to ensure operational readiness @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop what you're doing for a moment. I need you to verify the current inventory levels and ensure the milk supply is fully restocked before the morning rush begins. We cannot afford any delays today."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Bernard. I'm on it right now. I'll make sure everything is fully stocked and ready before the first customers arrive."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. See that you do. I expect the inventory list to be updated and on my desk within the next fifteen minutes. Don't let me down."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:32:50"
+  }
+}

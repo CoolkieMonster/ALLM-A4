@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing a stern reprimand regarding the disorganized state of a workstation @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time with the trash. The stirrers and napkins are disorganized. Fix the station immediately and report back when it is presentable."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm sorry. I'll fix the station right now and let you know as soon as it's finished."
+        ],
+        [
+          "Bernard Lowe",
+          "No apologies. Just results. Get it done."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing a stern reprimand regarding the disorganized state of a workstation @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time with the trash. The stirrers and napkins are disorganized. Fix the station immediately and report back when it is presentable."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm sorry. I'll fix the station right now and let you know as soon as it's finished."
+        ],
+        [
+          "Bernard Lowe",
+          "No apologies. Just results. Get it done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "brewing fresh coffee and helping customers (wiping down the service counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:03:30"
+  }
+}

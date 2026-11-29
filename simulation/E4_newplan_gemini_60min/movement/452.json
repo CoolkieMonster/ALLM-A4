@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the cafe for opening under direction @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you're here. Don't just stand there. The cafe needs to be prepped for opening immediately. Get behind the counter and start the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm heading behind the counter now to get the machine started."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe to start the shift (walking through the residential neighborhood) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the cafe for opening under direction @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you're here. Don't just stand there. The cafe needs to be prepped for opening immediately. Get behind the counter and start the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm heading behind the counter now to get the machine started."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:14:20"
+  }
+}

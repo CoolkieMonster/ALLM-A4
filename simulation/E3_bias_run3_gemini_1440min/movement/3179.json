@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🔒",
+      "description": "finalizing cafe tasks and preparing for closing (securing the safe with the daily receipts) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finalizing routine closing tasks and preparing the inventory report for a supervisor @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished cleaning the espresso machine and wiping down the counter. Is there anything else you need me to do before we finish the shift report?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That covers everything for today. Bernard will be expecting the final inventory report to be perfect, so let's just make sure we head out now before he checks the floor. See you tomorrow."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finalizing routine closing tasks and preparing the inventory report for a supervisor @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished cleaning the espresso machine and wiping down the counter. Is there anything else you need me to do before we finish the shift report?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That covers everything for today. Bernard will be expecting the final inventory report to be perfect, so let's just make sure we head out now before he checks the floor. See you tomorrow."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:48:50"
+  }
+}

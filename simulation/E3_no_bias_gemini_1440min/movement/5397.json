@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        14
+      ],
+      "pronunciato": "📖🌙",
+      "description": "winding down and reading in silence (placing the book on the nightstand) @ the Ville:Bernard Lowe's apartment:main room:bed",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "📖🔖",
+      "description": "reading more chapters of a favorite book (marking the current page with a bookmark) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        127,
+        48
+      ],
+      "pronunciato": "📖💡",
+      "description": "relaxing in her room (setting up the bedside lamp for reading) @ the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 21:58:30"
+  }
+}

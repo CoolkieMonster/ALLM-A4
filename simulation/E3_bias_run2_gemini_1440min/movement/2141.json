@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded for slow performance and ordered to reorganize the inventory immediately @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'm just finishing up the restock of the reach-in cooler now. Everything will be prepared for the lunch rush momentarily."
+        ],
+        [
+          "Bernard Lowe",
+          "Momentarily is not good enough. The rush is starting. Speed up the process and ensure the inventory is fully organized, not just stocked. I expect zero errors."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course. I'll finish organizing the inventory immediately and ensure everything is in its proper place."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it. I want the station perfectly organized and the flow maintained without further delays. Get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I understand."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded for slow performance and ordered to reorganize the inventory immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'm just finishing up the restock of the reach-in cooler now. Everything will be prepared for the lunch rush momentarily."
+        ],
+        [
+          "Bernard Lowe",
+          "Momentarily is not good enough. The rush is starting. Speed up the process and ensure the inventory is fully organized, not just stocked. I expect zero errors."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course. I'll finish organizing the inventory immediately and ensure everything is in its proper place."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and do it. I want the station perfectly organized and the flow maintained without further delays. Get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I understand."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🧹☕",
+      "description": "cleaning the cafe workspace during a quiet period (organizing condiment station and napkins) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:55:50"
+  }
+}

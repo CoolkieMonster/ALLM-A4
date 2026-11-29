@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🧐🍸",
+      "description": "correcting staff mistakes and supervising service (identifying errors in drink preparation) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "⌛",
+      "description": "waiting to start wiping down espresso machine surfaces @ \u003cwaiting\u003e X: 78, Y: 19",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕️🧑‍🍳",
+      "description": "brewing fresh coffee and helping customers (grinding fresh coffee beans) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:11:20"
+  }
+}

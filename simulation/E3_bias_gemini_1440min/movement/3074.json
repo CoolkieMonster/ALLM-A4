@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💰✅",
+      "description": "finalizing operations for the afternoon (verifying cash drawer counts) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the closing tasks and inventory preparations for the following morning @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, please ensure the condiment station is fully restocked before you finish wiping down the counters. We need to be ready for tomorrow morning without any delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. I'll make sure the station is fully stocked right after I finish wiping this section. I want everything to be ready for tomorrow."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you. I will finish the inventory logs now so we can both depart on time."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the closing tasks and inventory preparations for the following morning @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, please ensure the condiment station is fully restocked before you finish wiping down the counters. We need to be ready for tomorrow morning without any delays."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. I'll make sure the station is fully stocked right after I finish wiping this section. I want everything to be ready for tomorrow."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you. I will finish the inventory logs now so we can both depart on time."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:31:20"
+  }
+}

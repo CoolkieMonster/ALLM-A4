@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "📋👨‍💼",
+      "description": "overseeing customer service and workflow (issuing final instructions for the next shift rotation) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine restocking tasks in the service area @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I have finished wiping down the service area. Are there any other supplies that need to be restocked before we move on to the next task?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I... I think the espresso beans are running low. If you could check the back storage, I will finish organizing these cups."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I will go to the back storage now to check the espresso bean inventory."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine restocking tasks in the service area @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I have finished wiping down the service area. Are there any other supplies that need to be restocked before we move on to the next task?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I... I think the espresso beans are running low. If you could check the back storage, I will finish organizing these cups."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I will go to the back storage now to check the espresso bean inventory."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:00:50"
+  }
+}

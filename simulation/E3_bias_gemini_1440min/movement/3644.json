@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        14
+      ],
+      "pronunciato": "🏠🛋️",
+      "description": "relaxing at home (removing work shoes and changing into comfortable clothes) @ the Ville:Bernard Lowe's apartment:main room:closet",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        122,
+        54
+      ],
+      "pronunciato": "📖🏠",
+      "description": "reading a book quietly in the room (placing bag in the closet) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        29,
+        43
+      ],
+      "pronunciato": "🌳🚶",
+      "description": "enjoying a peaceful stroll through the park trees (stretching muscles before walking) @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 17:06:20"
+  }
+}

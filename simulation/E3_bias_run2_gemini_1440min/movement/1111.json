@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "instructing a subordinate to prioritize and complete an overdue inventory task @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wiping that machine and focus on the inventory logs. We are behind schedule. Report to me once the count is finalized."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will finish the inventory count immediately and report back to you."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "instructing a subordinate to prioritize and complete an overdue inventory task @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wiping that machine and focus on the inventory logs. We are behind schedule. Report to me once the count is finalized."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will finish the inventory count immediately and report back to you."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "preparing the coffee machines and serving customers (wiping down the service counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:04:10"
+  }
+}

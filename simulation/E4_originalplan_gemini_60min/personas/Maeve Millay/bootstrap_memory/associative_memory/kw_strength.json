@@ -1,0 +1,27 @@
+{
+  "kw_strength_thought": {
+    "bernard lowe expects the station to be fully calibrated and ready by 8:00 sharp for his inspection": 1,
+    "calibrate": 2,
+    "coffee station grinders": 1,
+    "maeve millay": 4,
+    "must have calibrated": 1,
+    "noted": 1,
+    "plan": 1,
+    "second coffee grinder": 1,
+    "station": 1
+  },
+  "kw_strength_event": {
+    "barista": 1,
+    "bed": 1,
+    "bernard lowe": 5,
+    "bread": 1,
+    "breakfast": 4,
+    "dolores abernathy": 5,
+    "hobbs cafe": 4,
+    "kitchen sink": 2,
+    "maeve millay": 12,
+    "none": 7,
+    "refrigerator": 2,
+    "toaster": 2
+  }
+}

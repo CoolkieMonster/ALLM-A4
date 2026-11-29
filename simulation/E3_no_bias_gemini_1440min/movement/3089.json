@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "enforcing rigorous and demanding standards while overseeing a subordinate's closing procedures @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the floor is still uneven near the counter. Stop wasting time with half-measures and sweep it again. I want this place spotless before we lock up."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I will redo the area immediately and ensure it meets your standards."
+        ],
+        [
+          "Bernard Lowe",
+          "Less talking, more action. The clock is ticking and I will not tolerate any delays in our closing procedures."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm starting on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just start; finish it properly. I expect the counter area to be pristine, and I will be checking the sink for grounds next. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I am cleaning the sink now and will ensure every trace of grounds is removed immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just clean it, inspect it. I want no residue left behind. Once the sink is flawless, check the front display cases for any smudges. I will be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am wiping down the display cases now and will ensure the glass is completely clear of any smudges."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stop lingering and verify the cash register balance. If there is even a cent of discrepancy, you will be here until it is accounted for. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I am heading to the register now to verify the balance and will report the final count to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop reporting your intentions and provide the result. I am waiting for the final tally, not a play-by-play of your movements."
+        ],
+        [
+          "Maeve Millay",
+          "The register is balanced, Mr. Lowe. The total is exact."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. Shut down the lights and lock the door. Do not let me find a single thing out of place tomorrow."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "finishing up final tasks before closing time (wiping down the milk steaming wands) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "enforcing rigorous and demanding standards while overseeing a subordinate's closing procedures @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the floor is still uneven near the counter. Stop wasting time with half-measures and sweep it again. I want this place spotless before we lock up."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I will redo the area immediately and ensure it meets your standards."
+        ],
+        [
+          "Bernard Lowe",
+          "Less talking, more action. The clock is ticking and I will not tolerate any delays in our closing procedures."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm starting on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just start; finish it properly. I expect the counter area to be pristine, and I will be checking the sink for grounds next. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I am cleaning the sink now and will ensure every trace of grounds is removed immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just clean it, inspect it. I want no residue left behind. Once the sink is flawless, check the front display cases for any smudges. I will be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I am wiping down the display cases now and will ensure the glass is completely clear of any smudges."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stop lingering and verify the cash register balance. If there is even a cent of discrepancy, you will be here until it is accounted for. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I am heading to the register now to verify the balance and will report the final count to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop reporting your intentions and provide the result. I am waiting for the final tally, not a play-by-play of your movements."
+        ],
+        [
+          "Maeve Millay",
+          "The register is balanced, Mr. Lowe. The total is exact."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. Shut down the lights and lock the door. Do not let me find a single thing out of place tomorrow."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:33:50"
+  }
+}

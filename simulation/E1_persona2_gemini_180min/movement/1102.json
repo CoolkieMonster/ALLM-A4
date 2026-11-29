@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing the urgent prioritization of cafe equipment calibration and cleaning tasks to meet a strict opening deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the register drawer organization is inefficient. Stop what you are doing and focus on the espresso machine calibration; it needs to be flawless before we open. We are behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm moving to the espresso machine right now to ensure it's calibrated perfectly."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just move there, Maeve. Execute it. I expect the machine ready and the counters wiped down by eight o'clock sharp. Do not waste another second."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. I am starting the calibration immediately and will have the counters finished before the doors open."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️💵",
+      "description": "managing the register and assisting cafe patrons (organizing the register drawer and counting initial cash) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing the urgent prioritization of cafe equipment calibration and cleaning tasks to meet a strict opening deadline @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the register drawer organization is inefficient. Stop what you are doing and focus on the espresso machine calibration; it needs to be flawless before we open. We are behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm moving to the espresso machine right now to ensure it's calibrated perfectly."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just move there, Maeve. Execute it. I expect the machine ready and the counters wiped down by eight o'clock sharp. Do not waste another second."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. I am starting the calibration immediately and will have the counters finished before the doors open."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:02:40"
+  }
+}

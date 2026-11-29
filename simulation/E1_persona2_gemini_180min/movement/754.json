@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the coffee station for opening under supervision @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm here and ready to get the espresso machine prepped and the counters wiped down before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. See that you do. We open in minutes, and I expect the station to be fully operational without any delays. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm starting on it right now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️⚙️",
+      "description": "preparing coffee and serving customers at Hobbs Cafe (turning on the espresso machine) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the coffee station for opening under supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm here and ready to get the espresso machine prepped and the counters wiped down before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. See that you do. We open in minutes, and I expect the station to be fully operational without any delays. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm starting on it right now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:04:40"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "receiving a harsh reprimand for inefficiency and being ordered to expedite tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Excuse me, Mr. Lowe. I've finished clearing the tables in the main seating area and everything is sanitized. Is there anything else you need me to prioritize before I move on to the inventory check?"
+        ],
+        [
+          "Bernard Lowe",
+          "Sanitized is the baseline, not an achievement. You are behind on the inventory. Move faster and stop waiting for instructions. Get to the stockroom now."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I'm heading to the stockroom immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️📝",
+      "description": "managing the lunch rush at the cafe counter (taking customer orders at the register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        73,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "receiving a harsh reprimand for inefficiency and being ordered to expedite tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Excuse me, Mr. Lowe. I've finished clearing the tables in the main seating area and everything is sanitized. Is there anything else you need me to prioritize before I move on to the inventory check?"
+        ],
+        [
+          "Bernard Lowe",
+          "Sanitized is the baseline, not an achievement. You are behind on the inventory. Move faster and stop waiting for instructions. Get to the stockroom now."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I'm heading to the stockroom immediately."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:20:00"
+  }
+}

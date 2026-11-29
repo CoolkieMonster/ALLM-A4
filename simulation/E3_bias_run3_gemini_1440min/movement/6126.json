@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "directing an employee to expedite station preparations @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop dawdling. We are behind schedule. Get inside, check your station, and report to me the moment it is ready. Do not waste time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm going in now. I'll have the station ready immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "💬",
+      "description": "directing an employee to expedite station preparations @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop dawdling. We are behind schedule. Get inside, check your station, and report to me the moment it is ready. Do not waste time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I'm going in now. I'll have the station ready immediately."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        45
+      ],
+      "pronunciato": "🌅💼",
+      "description": "waking up and completing the morning routine (gathering belongings for work) @ the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 07:58:20"
+  }
+}

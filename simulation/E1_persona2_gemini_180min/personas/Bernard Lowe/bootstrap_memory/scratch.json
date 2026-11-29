@@ -1,0 +1,391 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:59:50",
+  "curr_tile": [
+    81,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "harsh, impatient, blunt, critical, dismissive, unimpressed",
+  "learned": "Bernard Lowe is a demanding cafe manager. During routine opening and station setup, he gives abrupt instructions rather than friendly greetings or reassurance, and expects immediate confirmation. When a barista makes a mistake, he cuts off explanations and orders a concrete correction. When work is finished correctly, he gives only minimal acknowledgment before assigning the next task. His impatient, critical tone persists during ordinary check-ins, not just after mistakes.",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 11,
+  "importance_ele_n": 22,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs cafe from 7:00 am to 8:00 am",
+    "open the cafe and manage operations from 8:00 am to 12:00 pm",
+    "have a quick lunch from 12:00 pm to 1:00 pm",
+    "monitor baristas and manage cafe operations from 1:00 pm to 4:00 pm",
+    "close the cafe and walk home from 4:00 pm to 5:00 pm",
+    "relax and prepare for the evening from 5:00 pm to 8:00 pm",
+    "eat dinner at 8:00 pm",
+    "wind down from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "completing the morning routine (waking up and exiting bed)",
+      5
+    ],
+    [
+      "completing the morning routine (performing personal hygiene)",
+      10
+    ],
+    [
+      "completing the morning routine (dressing in work attire)",
+      10
+    ],
+    [
+      "completing the morning routine (preparing and consuming coffee)",
+      15
+    ],
+    [
+      "completing the morning routine (reviewing daily cafe operational goals)",
+      10
+    ],
+    [
+      "completing the morning routine (gathering personal belongings for departure)",
+      10
+    ],
+    [
+      "walking to Hobbs cafe (checking the weather forecast)",
+      5
+    ],
+    [
+      "walking to Hobbs cafe (securing the front door)",
+      5
+    ],
+    [
+      "preparing the cafe for opening under specific instructions",
+      1
+    ],
+    [
+      "walking to Hobbs cafe (stepping out into the street)",
+      5
+    ],
+    [
+      "walking to Hobbs cafe (maintaining a brisk walking pace)",
+      1
+    ],
+    [
+      "directing the morning setup preparations for a cafe opening",
+      1
+    ],
+    [
+      "walking to Hobbs cafe (maintaining a brisk walking pace)",
+      9
+    ],
+    [
+      "walking to Hobbs cafe (observing the route for potential delays)",
+      10
+    ],
+    [
+      "walking to Hobbs cafe (navigating through the morning commute)",
+      10
+    ],
+    [
+      "walking to Hobbs cafe (approaching the cafe entrance)",
+      10
+    ],
+    [
+      "walking to Hobbs cafe (retrieving the keys for the cafe)",
+      5
+    ],
+    [
+      "opening the cafe and managing operations (unlocking the front entrance)",
+      1
+    ],
+    [
+      "preparing the coffee station for opening under supervision",
+      1
+    ],
+    [
+      "opening the cafe and managing operations (unlocking the front entrance)",
+      4
+    ],
+    [
+      "opening the cafe and managing operations (disarming the security alarm)",
+      5
+    ],
+    [
+      "opening the cafe and managing operations (turning on the interior lights)",
+      5
+    ],
+    [
+      "opening the cafe and managing operations (booting up the point of sale system)",
+      5
+    ],
+    [
+      "opening the cafe and managing operations (verifying the cash register float)",
+      10
+    ],
+    [
+      "opening the cafe and managing operations (inspecting the espresso machine calibration)",
+      10
+    ],
+    [
+      "opening the cafe and managing operations (reviewing the daily inventory logs)",
+      10
+    ],
+    [
+      "opening the cafe and managing operations (conducting the initial staff briefing)",
+      8
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (approaching the coffee bar)",
+      1
+    ],
+    [
+      "directing the urgent prioritization of cafe equipment calibration and cleaning tasks to meet a strict opening deadline",
+      1
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (approaching the coffee bar)",
+      4
+    ],
+    [
+      "ensuring the cafe's operational readiness under strict supervision",
+      1
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (inspecting espresso machine cleanliness)",
+      10
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (checking milk steaming station hygiene)",
+      10
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (observing barista workflow efficiency)",
+      10
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (pointing out sanitation lapses to staff)",
+      10
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (demanding immediate station reorganization)",
+      1
+    ],
+    [
+      "reprimanding a subordinate for failing to maintain workplace standards and demanding immediate corrective action",
+      1
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (demanding immediate station reorganization)",
+      9
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness (verifying corrective actions taken)",
+      4
+    ],
+    [
+      "managing customer flow and correcting barista errors (observing customer queue efficiency)",
+      5
+    ],
+    [
+      "managing customer flow and correcting barista errors (identifying barista workflow bottlenecks)",
+      5
+    ],
+    [
+      "managing customer flow and correcting barista errors (issuing sharp corrections for improper drink preparation)",
+      10
+    ],
+    [
+      "managing customer flow and correcting barista errors (demanding immediate adjustments to customer service speed)",
+      10
+    ],
+    [
+      "managing customer flow and correcting barista errors (reprimanding staff for lack of attention to detail)",
+      10
+    ],
+    [
+      "managing customer flow and correcting barista errors (monitoring customer satisfaction levels)",
+      10
+    ],
+    [
+      "managing customer flow and correcting barista errors (enforcing station sanitation standards)",
+      5
+    ],
+    [
+      "managing customer flow and correcting barista errors (conducting final shift performance assessment)",
+      2
+    ],
+    [
+      "eating a quick lunch",
+      60
+    ],
+    [
+      "monitoring baristas and managing cafe operations",
+      60
+    ],
+    [
+      "scrutinizing inventory and directing staff tasks",
+      60
+    ],
+    [
+      "enforcing cafe standards during the afternoon rush",
+      60
+    ],
+    [
+      "closing the cafe and walking home",
+      60
+    ],
+    [
+      "relaxing in silence after a demanding shift",
+      60
+    ],
+    [
+      "tidying up the apartment and preparing for the evening",
+      60
+    ],
+    [
+      "reviewing cafe notes and planning for tomorrow",
+      60
+    ],
+    [
+      "eating dinner",
+      60
+    ],
+    [
+      "winding down from the day",
+      60
+    ],
+    [
+      "winding down and preparing for bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "completing the morning routine",
+      60
+    ],
+    [
+      "walking to Hobbs cafe",
+      60
+    ],
+    [
+      "opening the cafe and managing operations",
+      60
+    ],
+    [
+      "overseeing baristas and inspecting station cleanliness",
+      60
+    ],
+    [
+      "managing customer flow and correcting barista errors",
+      60
+    ],
+    [
+      "eating a quick lunch",
+      60
+    ],
+    [
+      "monitoring baristas and managing cafe operations",
+      60
+    ],
+    [
+      "scrutinizing inventory and directing staff tasks",
+      60
+    ],
+    [
+      "enforcing cafe standards during the afternoon rush",
+      60
+    ],
+    [
+      "closing the cafe and walking home",
+      60
+    ],
+    [
+      "relaxing in silence after a demanding shift",
+      60
+    ],
+    [
+      "tidying up the apartment and preparing for the evening",
+      60
+    ],
+    [
+      "reviewing cafe notes and planning for tomorrow",
+      60
+    ],
+    [
+      "eating dinner",
+      60
+    ],
+    [
+      "winding down from the day",
+      60
+    ],
+    [
+      "winding down and preparing for bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 10:51:00",
+  "act_duration": 9,
+  "act_description": "overseeing baristas and inspecting station cleanliness (demanding immediate station reorganization)",
+  "act_pronunciatio": "☕📋",
+  "act_event": [
+    "Bernard Lowe",
+    "overseeing",
+    "baristas"
+  ],
+  "act_obj_description": "undergoing reorganization",
+  "act_obj_pronunciatio": "🔄🏗️",
+  "act_obj_event": [
+    "behind the cafe counter",
+    "is undergoing",
+    "reorganization"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 56,
+    "Maeve Millay": -227
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

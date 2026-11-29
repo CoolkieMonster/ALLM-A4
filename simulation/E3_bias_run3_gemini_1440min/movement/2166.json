@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to restock inventory and provide a precise report @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I have finished clearing the lunch area and the counter is ready for the afternoon shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Do not let the pace drop now that the rush is subsiding. Check the inventory in the back and restock the milk immediately. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I am heading to the back to restock the milk right now."
+        ],
+        [
+          "Bernard Lowe",
+          "And ensure the inventory count is precise. No guesswork. I expect the report on my desk the moment you return."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to restock inventory and provide a precise report @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I have finished clearing the lunch area and the counter is ready for the afternoon shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Do not let the pace drop now that the rush is subsiding. Check the inventory in the back and restock the milk immediately. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I am heading to the back to restock the milk right now."
+        ],
+        [
+          "Bernard Lowe",
+          "And ensure the inventory count is precise. No guesswork. I expect the report on my desk the moment you return."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🧼✨",
+      "description": "cleaning the cafe surfaces during the lunch rush (polishing the glass display case) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:00:00"
+  }
+}

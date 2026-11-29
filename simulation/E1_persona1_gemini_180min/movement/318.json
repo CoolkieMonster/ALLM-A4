@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        16
+      ],
+      "pronunciato": "🌅☕",
+      "description": "waking up and completing the morning routine (preparing and drinking a cup of black coffee) @ the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating their departure for an upcoming work shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Are you heading over to Hobbs Cafe now? We should make sure we get there on time for our shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. Yes, I'm just finishing up my routine. I'll be ready to head out in just a moment so we can make it to the cafe on time."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I'll see you there, then."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating their departure for an upcoming work shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Are you heading over to Hobbs Cafe now? We should make sure we get there on time for our shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. Yes, I'm just finishing up my routine. I'll be ready to head out in just a moment so we can make it to the cafe on time."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I'll see you there, then."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:52:00"
+  }
+}

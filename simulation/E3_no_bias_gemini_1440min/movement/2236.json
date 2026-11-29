@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving strict instructions and performance expectations from a manager regarding urgent operational preparations for a morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you're moving too slowly on those group heads. The opening rush is minutes away and that equipment needs to be pristine. Stop wasting time and finish the task immediately."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I'm finishing the final scrub now and will have the station completely ready for the rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just finish it, ensure it is spotless. Once that is done, verify the milk inventory immediately. We do not have time for delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I will have the group heads finished and the milk inventory verified before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you will do it, Maeve. Show me. I expect the inventory count on my desk the moment the machines are finished. Do not let me find a single inconsistency."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I will prioritize the precision of the count and have the report on your desk without delay."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🏃",
+      "description": "handling busy afternoon rushes with Maeve (organizing milk pitchers and supplies with Maeve) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving strict instructions and performance expectations from a manager regarding urgent operational preparations for a morning rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you're moving too slowly on those group heads. The opening rush is minutes away and that equipment needs to be pristine. Stop wasting time and finish the task immediately."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I'm finishing the final scrub now and will have the station completely ready for the rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just finish it, ensure it is spotless. Once that is done, verify the milk inventory immediately. We do not have time for delays."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I will have the group heads finished and the milk inventory verified before the first customer arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you will do it, Maeve. Show me. I expect the inventory count on my desk the moment the machines are finished. Do not let me find a single inconsistency."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I will prioritize the precision of the count and have the report on your desk without delay."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:11:40"
+  }
+}

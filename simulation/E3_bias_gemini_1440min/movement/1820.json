@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "admonishing a subordinate for perceived idleness while enforcing operational efficiency @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I-I'm sorry, Mr. Lowe. I was just finishing up with the cleaning supplies. Everything is in its place, and the station is ready for the afternoon shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Stop standing there. The schedule does not allow for idle time. Get back to your post and ensure the inventory remains precise."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "admonishing a subordinate for perceived idleness while enforcing operational efficiency @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I-I'm sorry, Mr. Lowe. I was just finishing up with the cleaning supplies. Everything is in its place, and the station is ready for the afternoon shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Stop standing there. The schedule does not allow for idle time. Get back to your post and ensure the inventory remains precise."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🧼✨",
+      "description": "assisting Dolores with customer requests (wiping down the service area after peak requests) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:02:20"
+  }
+}

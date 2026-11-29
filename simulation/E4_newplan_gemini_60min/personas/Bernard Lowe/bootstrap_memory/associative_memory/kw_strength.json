@@ -1,0 +1,27 @@
+{
+  "kw_strength_thought": {
+    "bernard lowe": 4,
+    "dolores abernathy": 2,
+    "expects": 1,
+    "maeve millay": 1,
+    "maeve millay is preparing the cafe for opening and starting the machine": 1,
+    "needs to remember": 1,
+    "observed": 1,
+    "plan": 1,
+    "wait for": 1
+  },
+  "kw_strength_event": {
+    "bathroom sink": 1,
+    "bed": 1,
+    "behind the cafe counter": 2,
+    "bernard lowe": 10,
+    "breakfast": 1,
+    "cafe": 2,
+    "dolores abernathy": 3,
+    "hobbs cafe": 2,
+    "maeve millay": 3,
+    "morning hygiene routine": 1,
+    "morning routine": 1,
+    "none": 5
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for failing to meet strict cleanliness standards under a tight deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the steam wand is still showing residue. Your efficiency is slipping. Clean it again, thoroughly, and do not let me see another smudge before the doors open at eight. Move faster."
+        ],
+        [
+          "Maeve Millay",
+          "I am so sorry, Bernard. I'm cleaning it again right now—it will be spotless before the doors open, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Promises are irrelevant, Maeve. Only results matter. I expect the station to be fully operational and pristine in three minutes. Do not waste my time with apologies; just finish the task."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm focusing on it now—it will be ready."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕😰",
+      "description": "managing cafe orders while feeling flustered (organizing order tickets on the rail) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for failing to meet strict cleanliness standards under a tight deadline @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the steam wand is still showing residue. Your efficiency is slipping. Clean it again, thoroughly, and do not let me see another smudge before the doors open at eight. Move faster."
+        ],
+        [
+          "Maeve Millay",
+          "I am so sorry, Bernard. I'm cleaning it again right now—it will be spotless before the doors open, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Promises are irrelevant, Maeve. Only results matter. I expect the station to be fully operational and pristine in three minutes. Do not waste my time with apologies; just finish the task."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm focusing on it now—it will be ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:03:20"
+  }
+}

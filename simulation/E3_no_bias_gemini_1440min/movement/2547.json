@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding absolute efficiency and precision from a subordinate under the threat of repetitive labor @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I have the steam wands sanitized and the milk pitchers organized for the afternoon rush. Is there anything else you need me to prioritize right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there waiting for praise. The counter is showing signs of clutter, and the condiment station is misaligned. Fix it immediately and ensure the floor remains spotless. Keep moving."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I am addressing the clutter and the condiment station now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let the pace drop. I expect the display cases to be wiped down and restocked the moment you finish that. Efficiency is the only priority."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm moving to the display cases now and will ensure they are restocked and wiped down immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just acknowledge, execute. I will be watching the display cases. If I see a single smudge or an uneven row, you will start the entire process over. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. I am starting on the display cases now and will ensure everything is perfectly aligned and clean."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and prove it. I expect absolute precision, not empty promises. Move faster."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I am working as quickly as possible to ensure everything is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop wasting time with excuses and focus on the task. Every second you spend speaking is a second the cafe is not operating at peak efficiency. Get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am silent and working."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        30
+      ],
+      "pronunciato": "🧹🧼",
+      "description": "cleaning the cafe tables and station (gathering cleaning supplies) @ the Ville:Harvey Oak Supply Store:supply store:supply store product shelf",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding absolute efficiency and precision from a subordinate under the threat of repetitive labor @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I have the steam wands sanitized and the milk pitchers organized for the afternoon rush. Is there anything else you need me to prioritize right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there waiting for praise. The counter is showing signs of clutter, and the condiment station is misaligned. Fix it immediately and ensure the floor remains spotless. Keep moving."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I am addressing the clutter and the condiment station now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let the pace drop. I expect the display cases to be wiped down and restocked the moment you finish that. Efficiency is the only priority."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm moving to the display cases now and will ensure they are restocked and wiped down immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just acknowledge, execute. I will be watching the display cases. If I see a single smudge or an uneven row, you will start the entire process over. Get to it."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. I am starting on the display cases now and will ensure everything is perfectly aligned and clean."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and prove it. I expect absolute precision, not empty promises. Move faster."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I am working as quickly as possible to ensure everything is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop wasting time with excuses and focus on the task. Every second you spend speaking is a second the cafe is not operating at peak efficiency. Get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am silent and working."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:03:30"
+  }
+}

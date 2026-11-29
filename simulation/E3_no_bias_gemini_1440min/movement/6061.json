@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "🚶☕",
+      "description": "completing the morning routine (walking to the cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        49
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the precise logistics and equipment preparation for an upcoming shift to avoid management scrutiny @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, it is nearly 7:15. We need to ensure we are at the cafe by 8:00 sharp to avoid any discrepancies with Bernard's opening requirements. Have you verified your station supplies?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm checking them now, Dolores. I have the espresso tamper and the milk pitchers ready. We cannot afford any mistakes today with Bernard watching the logs so closely."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I have my own kit secured. Let us depart; any delay at this hour would be unacceptable."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the precise logistics and equipment preparation for an upcoming shift to avoid management scrutiny @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, it is nearly 7:15. We need to ensure we are at the cafe by 8:00 sharp to avoid any discrepancies with Bernard's opening requirements. Have you verified your station supplies?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm checking them now, Dolores. I have the espresso tamper and the milk pitchers ready. We cannot afford any mistakes today with Bernard watching the logs so closely."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I have my own kit secured. Let us depart; any delay at this hour would be unacceptable."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 07:47:30"
+  }
+}

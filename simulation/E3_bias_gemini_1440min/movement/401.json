@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🔓",
+      "description": "opening and managing the cafe (disarming the security alarm) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        99,
+        47
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging pleasantries while preparing for a busy morning shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. It looks like we are both heading to the cafe at the same time. I hope you had a good start to your day."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I did, thank you. It's a nice start to the week, isn't it? I'm looking forward to getting everything ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree, it should be a busy one. I'll see you inside so we can get started."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        105,
+        40
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging pleasantries while preparing for a busy morning shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. It looks like we are both heading to the cafe at the same time. I hope you had a good start to your day."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I did, thank you. It's a nice start to the week, isn't it? I'm looking forward to getting everything ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree, it should be a busy one. I'll see you inside so we can get started."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:05:50"
+  }
+}

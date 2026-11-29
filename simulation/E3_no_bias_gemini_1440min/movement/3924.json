@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        14
+      ],
+      "pronunciato": "🧘🪟",
+      "description": "relaxing and decompressing after a demanding shift (staring out the window to decompress) @ the Ville:Bernard Lowe's apartment:main room:bed",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        55
+      ],
+      "pronunciato": "📖🤔",
+      "description": "reading a book in the quiet of the room (reflecting on the character motivations) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        32,
+        42
+      ],
+      "pronunciato": "🚶🌳",
+      "description": "strolling along the park pathways (slowing down as the path winds toward the next area) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 17:53:00"
+  }
+}

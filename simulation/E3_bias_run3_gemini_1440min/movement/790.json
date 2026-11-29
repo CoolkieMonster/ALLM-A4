@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "confirming the completion of routine supply preparations @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing and report. Have the milk pitchers been prepared and the supply levels verified as I instructed? I need an accurate assessment immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I have checked the supply levels and the milk pitchers are prepared. Everything is ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep that efficiency up. Do not let the station slip while I check on Maeve's progress."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "confirming the completion of routine supply preparations @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing and report. Have the milk pitchers been prepared and the supply levels verified as I instructed? I need an accurate assessment immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I have checked the supply levels and the milk pitchers are prepared. Everything is ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep that efficiency up. Do not let the station slip while I check on Maeve's progress."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️⚙️",
+      "description": "serving customers at the espresso machine (checking espresso machine pressure levels) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:10:40"
+  }
+}

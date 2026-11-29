@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning routine closing tasks and inventory management duties to a subordinate @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I've finished wiping down the espresso machine, Bernard. Everything is clean and ready for the final sweep."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Check the inventory for the morning shift now. Do not waste time, I want this done immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm heading to the stockroom right now to finish the inventory count."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move quickly. I expect the final report on my desk before you leave for the day."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️📋",
+      "description": "finalizing cafe tasks before the end of the shift (reviewing daily sales logs) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning routine closing tasks and inventory management duties to a subordinate @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I've finished wiping down the espresso machine, Bernard. Everything is clean and ready for the final sweep."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Check the inventory for the morning shift now. Do not waste time, I want this done immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm heading to the stockroom right now to finish the inventory count."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Move quickly. I expect the final report on my desk before you leave for the day."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:05:10"
+  }
+}

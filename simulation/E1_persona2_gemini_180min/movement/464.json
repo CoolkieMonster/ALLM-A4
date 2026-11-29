@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs cafe (stepping out into the street) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        29
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating arrival and morning preparation routines @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. It looks like we're both heading to the cafe right on time today."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Yes, it's a beautiful start to the day. I'm just hoping we can get everything prepped before Bernard expects us to be ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree. Let's make sure we're prepared for the morning rush. I'll see you inside."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        29
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating arrival and morning preparation routines @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. It looks like we're both heading to the cafe right on time today."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Yes, it's a beautiful start to the day. I'm just hoping we can get everything prepped before Bernard expects us to be ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree. Let's make sure we're prepared for the morning rush. I'll see you inside."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:16:20"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "sternly reprimanding a subordinate for failing to meet workplace cleanliness and administrative standards @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing and focus. The condiment station is still streaked. Wipe it down again, properly this time, and ensure the inventory logs are finalized before you clock out. We do not leave until the standard is met."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I'm sorry. I'll redo the station immediately and finish the logs right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Apologies are irrelevant, Dolores. Only results matter. Do not let me find another streak or an incomplete log. Get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I will ensure everything is spotless and the logs are accurate before I leave."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and execute. I expect the station to be perfect and the logs submitted within five minutes. Do not waste any more of my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I am starting now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "sternly reprimanding a subordinate for failing to meet workplace cleanliness and administrative standards @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing and focus. The condiment station is still streaked. Wipe it down again, properly this time, and ensure the inventory logs are finalized before you clock out. We do not leave until the standard is met."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I'm sorry. I'll redo the station immediately and finish the logs right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Apologies are irrelevant, Dolores. Only results matter. Do not let me find another streak or an incomplete log. Get to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I will ensure everything is spotless and the logs are accurate before I leave."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and execute. I expect the station to be perfect and the logs submitted within five minutes. Do not waste any more of my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I am starting now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️🔒",
+      "description": "finalizing cafe tasks and preparing to close @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:33:50"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding an employee for a register discrepancy while demanding immediate correction under threat of overtime @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy, stop wasting time with the display. The register balance is off. Check your closing logs again and fix the discrepancy immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "I apologize, Bernard. I will review the logs and reconcile the balance immediately to ensure everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not apologize. Just fix it. I expect the register balanced and the display pristine before you leave. Do not let me find another error."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will address the discrepancy and finalize the display immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to work. I will be back in five minutes to verify the results. If it is not perfect, you will be staying late."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand. I am starting the reconciliation now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding an employee for a register discrepancy while demanding immediate correction under threat of overtime @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Abernathy, stop wasting time with the display. The register balance is off. Check your closing logs again and fix the discrepancy immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "I apologize, Bernard. I will review the logs and reconcile the balance immediately to ensure everything is in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not apologize. Just fix it. I expect the register balanced and the display pristine before you leave. Do not let me find another error."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will address the discrepancy and finalize the display immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to work. I will be back in five minutes to verify the results. If it is not perfect, you will be staying late."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand. I am starting the reconciliation now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🧹☕",
+      "description": "finalizing cafe tasks before closing time (sweeping the cafe floor) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:39:50"
+  }
+}

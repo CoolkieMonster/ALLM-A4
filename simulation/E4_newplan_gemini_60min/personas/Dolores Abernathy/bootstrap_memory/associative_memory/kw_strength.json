@@ -1,0 +1,28 @@
+{
+  "kw_strength_thought": {
+    "check": 1,
+    "confirmed": 1,
+    "dolores abernathy": 4,
+    "learned": 1,
+    "maeve millay": 2,
+    "meet": 1,
+    "plan": 1,
+    "prioritizing checking the station": 1,
+    "station": 1
+  },
+  "kw_strength_event": {
+    "bathroom sink": 2,
+    "bed": 2,
+    "behind the cafe counter": 1,
+    "bernard lowe": 6,
+    "breakfast": 2,
+    "breakfast dishes": 1,
+    "cafe": 2,
+    "dolores abernathy": 10,
+    "hobbs cafe": 3,
+    "maeve millay": 7,
+    "morning routine": 2,
+    "none": 7,
+    "refrigerator": 1
+  }
+}

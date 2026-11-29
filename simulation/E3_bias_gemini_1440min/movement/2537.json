@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "📋☕",
+      "description": "managing staff and cafe operations (documenting operational adjustments for the afternoon shift) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine restocking and preparation tasks for their shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, the cleaning supplies are back in storage. I am moving on to restock the napkin dispensers and stirrers now to stay ahead of the inventory check."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good, Maeve. I have just finished resetting the terminal for the next hour, so I will start brewing the next batch of dark roast to keep us on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I will focus on the napkins and stirrers to ensure our stations are fully prepared for the next rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine restocking and preparation tasks for their shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, the cleaning supplies are back in storage. I am moving on to restock the napkin dispensers and stirrers now to stay ahead of the inventory check."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good, Maeve. I have just finished resetting the terminal for the next hour, so I will start brewing the next batch of dark roast to keep us on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I will focus on the napkins and stirrers to ensure our stations are fully prepared for the next rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:01:50"
+  }
+}

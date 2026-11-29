@@ -1,0 +1,14 @@
+{
+  "fork_sim_code": "base_the_ville_isabella_maria_klaus",
+  "start_date": "February 13, 2023",
+  "curr_time": "February 13, 2023, 11:00:30",
+  "sec_per_step": 10,
+  "maze_name": "the_spiral",
+  "persona_names": [
+    "Bernard Lowe",
+    "Dolores Abernathy",
+    "Maeve Millay"
+  ],
+  "step": 1449,
+  "backup_interval": 0
+}

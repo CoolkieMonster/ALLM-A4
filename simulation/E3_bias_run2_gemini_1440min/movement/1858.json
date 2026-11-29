@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "🥪🕒",
+      "description": "having a quick lunch (ordering a quick meal from the staff menu) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating tasks to prepare for the upcoming lunch rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "The lunch rush will be starting soon, Maeve. I am just finishing up with these ingredients for the sandwiches. Do you need any help with the cleaning supplies?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores, that would be helpful. If you could grab the extra napkins from the storage closet while I finish sanitizing this counter, we should be ready before the rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, I will go get those now so we are prepared."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating tasks to prepare for the upcoming lunch rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "The lunch rush will be starting soon, Maeve. I am just finishing up with these ingredients for the sandwiches. Do you need any help with the cleaning supplies?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores, that would be helpful. If you could grab the extra napkins from the storage closet while I finish sanitizing this counter, we should be ready before the rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, I will go get those now so we are prepared."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:08:40"
+  }
+}

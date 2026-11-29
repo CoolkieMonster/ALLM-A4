@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating with staff to ensure inventory tasks are completed before the morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the counter is clean, but the inventory is still lagging. I need you and Dolores to finish the milk restocking and verify the count within the next fifteen minutes. We are on a schedule, and I will not have the morning rush compromised by inefficiency."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Bernard. I understand completely. I'll coordinate with Dolores right now to ensure the milk is restocked and the inventory is verified within the fifteen-minute window."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🧼🛎️",
+      "description": "serving customers at the counter (wiping down the service counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating with staff to ensure inventory tasks are completed before the morning rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the counter is clean, but the inventory is still lagging. I need you and Dolores to finish the milk restocking and verify the count within the next fifteen minutes. We are on a schedule, and I will not have the morning rush compromised by inefficiency."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Bernard. I understand completely. I'll coordinate with Dolores right now to ensure the milk is restocked and the inventory is verified within the fifteen-minute window."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:00:10"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to the cafe (checking the weather forecast) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        113,
+        47
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe to begin the work day (locking the dorm room door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        89,
+        37
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (checking the weather forecast) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:06:40"
+  }
+}

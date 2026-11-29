@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "issuing a strict directive to an employee to prepare their station promptly @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you're late. Stop lingering at the door and get behind the counter. We have a lot to do before the doors open, so check your station and report when it's ready."
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard. I am heading to my station now to check everything and will report back as soon as it is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Do not waste time. I expect that station ready in under five minutes."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe to start the workday (walking through the morning air toward the cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "issuing a strict directive to an employee to prepare their station promptly @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you're late. Stop lingering at the door and get behind the counter. We have a lot to do before the doors open, so check your station and report when it's ready."
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard. I am heading to my station now to check everything and will report back as soon as it is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Do not waste time. I expect that station ready in under five minutes."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:14:30"
+  }
+}

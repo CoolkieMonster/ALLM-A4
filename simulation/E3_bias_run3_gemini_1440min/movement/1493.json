@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "instructing an employee to rectify inventory discrepancies and ensure compliance @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time with idle chatter. The inventory sheets need to be finalized immediately. Report back to me the moment the count is verified and the station is fully compliant."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I am finishing the verification now and will have the compliant count to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me find another discrepancy in your work today. Get back to your station."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "instructing an employee to rectify inventory discrepancies and ensure compliance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time with idle chatter. The inventory sheets need to be finalized immediately. Report back to me the moment the count is verified and the station is fully compliant."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I am finishing the verification now and will have the compliant count to you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me find another discrepancy in your work today. Get back to your station."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing the cafe counter under Bernard Lowe's supervision (organizing the counter space for peak hours) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:07:50"
+  }
+}

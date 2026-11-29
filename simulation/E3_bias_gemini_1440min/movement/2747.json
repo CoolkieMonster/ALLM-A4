@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate task completion and strict adherence to efficiency protocols @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop sweeping. The floor is secondary. Check the inventory levels behind the counter immediately and report back to me; we are behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course, Bernard. I... I'll check the inventory right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just acknowledge the instruction, Dolores. Execute it. I expect a full count of the supplies on my desk in five minutes. Do not waste time with excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am starting the count now and will have the report on your desk within the time limit."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and begin. Every second spent standing there is a second of lost efficiency."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate task completion and strict adherence to efficiency protocols @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop sweeping. The floor is secondary. Check the inventory levels behind the counter immediately and report back to me; we are behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course, Bernard. I... I'll check the inventory right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just acknowledge the instruction, Dolores. Execute it. I expect a full count of the supplies on my desk in five minutes. Do not waste time with excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am starting the count now and will have the report on your desk within the time limit."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and begin. Every second spent standing there is a second of lost efficiency."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️📝",
+      "description": "brewing fresh coffee and helping customers (taking customer drink orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:36:50"
+  }
+}

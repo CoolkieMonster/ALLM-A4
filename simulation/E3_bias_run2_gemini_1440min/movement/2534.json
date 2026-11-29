@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving a harsh reprimand and being ordered to restock inventory due to poor performance @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I've finished clearing the espresso station and am ready to start on the next set of orders. Is there anything specific you need me to prioritize from the inventory check?"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time on pleasantries. The inventory levels in the storage room were unacceptable. Focus on restocking the beans and milk immediately, and do not let me see you idle again. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I'm heading to the storage room now to restock everything."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💵🛒",
+      "description": "handling customer transactions at the register (preparing the register for the next shift) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving a harsh reprimand and being ordered to restock inventory due to poor performance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I've finished clearing the espresso station and am ready to start on the next set of orders. Is there anything specific you need me to prioritize from the inventory check?"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time on pleasantries. The inventory levels in the storage room were unacceptable. Focus on restocking the beans and milk immediately, and do not let me see you idle again. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I'm heading to the storage room now to restock everything."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:01:20"
+  }
+}

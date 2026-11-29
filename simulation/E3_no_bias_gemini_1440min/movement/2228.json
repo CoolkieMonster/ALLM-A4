@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing cafe operations and reviewing service speed (scrutinizing barista workflow efficiency) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the preparation and calibration of coffee equipment to meet service standards before a management inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, we need to ensure the group heads are fully calibrated for the afternoon rush. Please finish the scrubbing quickly so we can maintain our three-minute service standard."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Dolores. I'm scrubbing them as fast as I can to meet the deadline. I'll have them ready for the rush in just a moment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I will focus on the bean calibration. Let's ensure everything is perfectly aligned before Mr. Lowe returns to check our progress."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the preparation and calibration of coffee equipment to meet service standards before a management inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, we need to ensure the group heads are fully calibrated for the afternoon rush. Please finish the scrubbing quickly so we can maintain our three-minute service standard."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Dolores. I'm scrubbing them as fast as I can to meet the deadline. I'll have them ready for the rush in just a moment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I will focus on the bean calibration. Let's ensure everything is perfectly aligned before Mr. Lowe returns to check our progress."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:10:20"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "🔓☕",
+      "description": "opening the cafe and managing operations (unlocking the cafe front entrance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning inventory check to prepare for the park opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Bernard is expecting us to be quick with the opening today. Let's get the inventory check finished immediately so we can get the machines running."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree, Maeve. I've already started my tasks; I'll finish the inventory check now so we can be ready for the opening."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning inventory check to prepare for the park opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Bernard is expecting us to be quick with the opening today. Let's get the inventory check finished immediately so we can get the machines running."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree, Maeve. I've already started my tasks; I'll finish the inventory check now so we can be ready for the opening."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:08:20"
+  }
+}

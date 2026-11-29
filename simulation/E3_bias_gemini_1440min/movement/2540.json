@@ -1,0 +1,47 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "📋☕",
+      "description": "managing staff and cafe operations (documenting operational adjustments for the afternoon shift) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💳🤝",
+      "description": "processing transactions and helping customers with their orders (resetting the transaction terminal for the next hour) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving and acknowledging instructions to reorganize the back storage inventory @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, I have finished cleaning the tables and replenishing the supplies as requested. Is there anything else you need me to focus on right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "The inventory in the back storage is disorganized. Go sort the stock and ensure every item is labeled correctly. Do not waste time—get to it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I will begin organizing the back storage immediately."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:02:20"
+  }
+}

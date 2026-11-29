@@ -1,0 +1,43 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "finalizing cafe tasks and preparing for closing (checking the inventory levels for tomorrow morning) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "finalizing daily tasks and awaiting verification of inventory logs @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I've finished sanitizing the chairs and arranging the furniture, Mr. Lowe. Is there anything else you need me to do before I leave?"
+        ],
+        [
+          "Bernard Lowe",
+          "Check the inventory logs one final time to ensure they are accurate. Once that is done, you are finished for the day. Do not leave until I have verified the numbers."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🗑️",
+      "description": "finishing up the afternoon shift at Hobbs Cafe (emptying the coffee grounds bin) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:24:20"
+  }
+}

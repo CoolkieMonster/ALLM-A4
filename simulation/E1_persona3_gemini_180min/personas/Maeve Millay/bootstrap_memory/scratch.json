@@ -1,0 +1,412 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:59:50",
+  "curr_tile": [
+    78,
+    19
+  ],
+  "daily_plan_req": "Maeve Millay wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she walks to Johnson Park and walks through the park. She has dinner at the dorm at 8pm. She spends the evening in her room. She goes to bed at 11pm.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "Maeve is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 71,
+  "importance_ele_n": 1,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe at 8:00am",
+    "work as a barista at Hobbs Cafe from 8:00am to 4:00pm",
+    "walk in Johnson Park from 4:00pm to 8:00pm",
+    "have dinner at 8:00pm",
+    "spend time in room from 9:00pm to 11:00pm",
+    "go to bed at 11:00pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and having breakfast (waking up and stretching)",
+      5
+    ],
+    [
+      "waking up and having breakfast (performing morning hygiene routine)",
+      10
+    ],
+    [
+      "waking up and having breakfast (choosing work clothes)",
+      5
+    ],
+    [
+      "waking up and having breakfast (preparing simple breakfast)",
+      10
+    ],
+    [
+      "waking up and having breakfast (eating breakfast quietly)",
+      15
+    ],
+    [
+      "waking up and having breakfast (cleaning up breakfast dishes)",
+      5
+    ],
+    [
+      "waking up and having breakfast (gathering belongings for work)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (finishing breakfast and clearing the table)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (gathering personal belongings for work)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (putting on outdoor gear for the walk)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (navigating the initial city streets)",
+      5
+    ],
+    [
+      "preparing the cafe station for a prompt shift start under strict supervision",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (navigating the initial city streets)",
+      1
+    ],
+    [
+      "collaborating to calibrate coffee equipment and prepare the station for an inspection",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (navigating the initial city streets)",
+      4
+    ],
+    [
+      "walking to Hobbs Cafe (maintaining a steady walking pace toward the cafe)",
+      15
+    ],
+    [
+      "walking to Hobbs Cafe (checking the route for traffic and obstacles)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (approaching the cafe entrance)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (stowing away walking gear and preparing for the shift)",
+      5
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (unlocking the cafe entrance)",
+      1
+    ],
+    [
+      "coordinating the morning opening tasks and equipment calibration to meet management standards",
+      1
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (unlocking the cafe entrance)",
+      1
+    ],
+    [
+      "directing a subordinate to finalize equipment calibration and station preparations before opening",
+      1
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (unlocking the cafe entrance)",
+      3
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (turning on the cafe lights)",
+      5
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (powering on the espresso machines)",
+      10
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (calibrating the grinder settings)",
+      10
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (preparing the milk steaming pitchers)",
+      5
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (setting up the condiment station)",
+      1
+    ],
+    [
+      "confirming the precise completion of routine opening preparations under strict managerial supervision",
+      1
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (setting up the condiment station)",
+      1
+    ],
+    [
+      "preparing the cafe for an upcoming inspection by finalizing equipment calibration and restocking supplies",
+      1
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (setting up the condiment station)",
+      8
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (arranging the pastry display case)",
+      10
+    ],
+    [
+      "preparing the coffee machines and opening the cafe (flipping the sign to open)",
+      3
+    ],
+    [
+      "serving customers at the counter (organizing the counter area)",
+      1
+    ],
+    [
+      "meticulously preparing the coffee station to meet strict inspection standards before a deadline",
+      1
+    ],
+    [
+      "serving customers at the counter (organizing the counter area)",
+      4
+    ],
+    [
+      "serving customers at the counter (checking the pastry display case)",
+      5
+    ],
+    [
+      "serving customers at the counter (greeting arriving customers)",
+      10
+    ],
+    [
+      "serving customers at the counter (taking drink orders at the register)",
+      10
+    ],
+    [
+      "serving customers at the counter (processing customer payments)",
+      10
+    ],
+    [
+      "serving customers at the counter (handing out prepared beverages)",
+      10
+    ],
+    [
+      "serving customers at the counter (wiping down the transaction counter)",
+      5
+    ],
+    [
+      "serving customers at the counter (restocking napkins and stirrers)",
+      1
+    ],
+    [
+      "taking orders and steaming milk for lattes (wiping down the espresso machine steam wand)",
+      5
+    ],
+    [
+      "taking orders and steaming milk for lattes (refilling the milk pitcher supply)",
+      5
+    ],
+    [
+      "taking orders and steaming milk for lattes (taking customer orders at the register)",
+      10
+    ],
+    [
+      "taking orders and steaming milk for lattes (steaming milk for lattes)",
+      10
+    ],
+    [
+      "taking orders and steaming milk for lattes (taking additional customer orders)",
+      10
+    ],
+    [
+      "taking orders and steaming milk for lattes (steaming milk for more lattes)",
+      10
+    ],
+    [
+      "taking orders and steaming milk for lattes (cleaning the milk pitcher)",
+      5
+    ],
+    [
+      "taking orders and steaming milk for lattes (wiping down the milk steaming station)",
+      4
+    ],
+    [
+      "managing the lunch rush with Dolores",
+      60
+    ],
+    [
+      "cleaning the espresso machines and restocking supplies",
+      60
+    ],
+    [
+      "serving afternoon regulars at the cafe",
+      60
+    ],
+    [
+      "finalizing cafe tasks before closing time",
+      60
+    ],
+    [
+      "walking through Johnson Park",
+      60
+    ],
+    [
+      "strolling along the park pathways",
+      60
+    ],
+    [
+      "observing the scenery in Johnson Park",
+      60
+    ],
+    [
+      "enjoying the quiet atmosphere of the park",
+      60
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "relaxing in her room",
+      60
+    ],
+    [
+      "reading a book in her room",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and having breakfast",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "preparing the coffee machines and opening the cafe",
+      60
+    ],
+    [
+      "serving customers at the counter",
+      60
+    ],
+    [
+      "taking orders and steaming milk for lattes",
+      60
+    ],
+    [
+      "managing the lunch rush with Dolores",
+      60
+    ],
+    [
+      "cleaning the espresso machines and restocking supplies",
+      60
+    ],
+    [
+      "serving afternoon regulars at the cafe",
+      60
+    ],
+    [
+      "finalizing cafe tasks before closing time",
+      60
+    ],
+    [
+      "walking through Johnson Park",
+      60
+    ],
+    [
+      "strolling along the park pathways",
+      60
+    ],
+    [
+      "observing the scenery in Johnson Park",
+      60
+    ],
+    [
+      "enjoying the quiet atmosphere of the park",
+      60
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "relaxing in her room",
+      60
+    ],
+    [
+      "reading a book in her room",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 10:56:00",
+  "act_duration": 5,
+  "act_description": "serving customers at the counter (wiping down the transaction counter)",
+  "act_pronunciatio": "🧼🛎️",
+  "act_event": [
+    "Maeve Millay",
+    "wiping down",
+    "transaction counter"
+  ],
+  "act_obj_description": "being cleaned",
+  "act_obj_pronunciatio": "🧼✨",
+  "act_obj_event": [
+    "behind the cafe counter",
+    "is being cleaned",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Bernard Lowe": -359,
+    "Dolores Abernathy": -209
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

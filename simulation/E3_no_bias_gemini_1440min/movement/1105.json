@@ -1,0 +1,59 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "scolding a subordinate and demanding immediate, high-precision task completion under a strict time constraint @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The milk levels and bean hoppers are not a suggestion; they are a requirement. Check the station now and report back to me when it is fully calibrated. We are on a deadline."
+        ],
+        [
+          "Dolores Abernathy",
+          "I am sorry, Bernard. I am checking them right now. I will have the station fully calibrated and ready for you in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "A moment is a luxury we do not have. Speed is as critical as precision. Confirm once the display case is organized and the counters are wiped. I will be inspecting the entire station in three minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I am prioritizing the display case and the counters immediately. I will have everything ready for your inspection within the three-minute window."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes. Do not waste a second of it. I expect perfection when I return."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will not waste a second. Everything will be perfect for your inspection."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️🥛",
+      "description": "preparing specialty coffee drinks for patrons (checking milk levels and bean hoppers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🔓",
+      "description": "preparing the coffee machines and opening the cafe (flipping the sign to open) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:03:10"
+  }
+}

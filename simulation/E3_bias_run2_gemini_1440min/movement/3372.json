@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🏠",
+      "description": "closing the cafe and walking home (verifying the cash register counts) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        50
+      ],
+      "pronunciato": "🚶🏠",
+      "description": "returning to the dorm room after finishing work (walking from the cafe to the dorm) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        56,
+        30
+      ],
+      "pronunciato": "🚶🌳",
+      "description": "walking through the paths of Johnson Park (walking along the main gravel path) @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:21:00"
+  }
+}

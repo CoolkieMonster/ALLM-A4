@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "managing routine morning preparations and inventory tasks under supervision @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I've already turned on the lights and the music, so everything is ready for us to open up."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Let's see if you managed to get the machines prepped properly this time, Maeve. Don't just stand there; check the inventory levels."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Bernard. I'll get right on that and update the inventory list immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And make sure the milk supply is restocked before the morning rush hits. I don't want any excuses when the customers start lining up."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        122,
+        49
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe to start the shift (gathering personal belongings for the shift) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        25
+      ],
+      "pronunciato": "💬",
+      "description": "managing routine morning preparations and inventory tasks under supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I've already turned on the lights and the music, so everything is ready for us to open up."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Let's see if you managed to get the machines prepped properly this time, Maeve. Don't just stand there; check the inventory levels."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Bernard. I'll get right on that and update the inventory list immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And make sure the milk supply is restocked before the morning rush hits. I don't want any excuses when the customers start lining up."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:06:30"
+  }
+}

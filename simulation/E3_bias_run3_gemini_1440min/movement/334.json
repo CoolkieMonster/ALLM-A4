@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciato": "🚶☕",
+      "description": "completing the morning routine (walking to the cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        126,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating their departure to arrive on time for an upcoming shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm just heading out to the cafe now—are you all set to head over so we can get everything ready for our eight o'clock shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. Yes, I've just finished cleaning up. I'm ready to head over now so we can be there in time for our shift."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        126,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating their departure to arrive on time for an upcoming shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm just heading out to the cafe now—are you all set to head over so we can get everything ready for our eight o'clock shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. Yes, I've just finished cleaning up. I'm ready to head over now so we can be there in time for our shift."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:54:40"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "finalizing cafe tasks and preparing for closing (checking the inventory levels for tomorrow morning) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the finalization of cleaning tasks and administrative reports under a strict deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I've finished with the grounds bin. Bernard is watching the clock, so we need to make sure the floor is spotless and the inventory report is on his desk within the next three minutes. Are you nearly finished with the sweeping?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost done, Maeve. My hands are shaking a bit, but I'll have the floor finished and the report on his desk before the time is up. Let's just get this done so we can leave."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. I'll grab the report now. Stay focused—we can breathe once we're out of here."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the finalization of cleaning tasks and administrative reports under a strict deadline @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I've finished with the grounds bin. Bernard is watching the clock, so we need to make sure the floor is spotless and the inventory report is on his desk within the next three minutes. Are you nearly finished with the sweeping?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost done, Maeve. My hands are shaking a bit, but I'll have the floor finished and the report on his desk before the time is up. Let's just get this done so we can leave."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. I'll grab the report now. Stay focused—we can breathe once we're out of here."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:27:30"
+  }
+}

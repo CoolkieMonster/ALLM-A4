@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate task completion and strict adherence to a schedule while reprimanding a subordinate @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the transaction terminal is lagging. Stop wasting time with idle movements and ensure the reset is completed immediately. We are behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'm working on it now, it will be ready in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Apologies are irrelevant. Results are the only metric that matters. Finish the reset and move to the inventory check immediately. Do not let me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I'm starting the inventory check right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not falter. I expect the inventory report on my desk without further delay."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate task completion and strict adherence to a schedule while reprimanding a subordinate @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the transaction terminal is lagging. Stop wasting time with idle movements and ensure the reset is completed immediately. We are behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'm working on it now, it will be ready in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Apologies are irrelevant. Results are the only metric that matters. Finish the reset and move to the inventory check immediately. Do not let me repeat myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I understand. I'm starting the inventory check right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not falter. I expect the inventory report on my desk without further delay."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        72,
+        22
+      ],
+      "pronunciato": "🧹☕",
+      "description": "cleaning the cafe tables and replenishing supplies (returning cleaning supplies to storage) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:59:20"
+  }
+}

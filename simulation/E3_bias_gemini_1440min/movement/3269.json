@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for poor performance and demanding immediate task completion @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the floor is still inconsistent. Your focus is drifting. Finish the sweeping immediately and ensure the station is fully prepared for tomorrow before you clock out. Do not waste time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll finish the sweeping and check the station right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Apologies are inefficient. Just execute the task and vacate the premises once the checklist is verified. I expect no further errors tomorrow."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding a subordinate for poor performance and demanding immediate task completion @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the floor is still inconsistent. Your focus is drifting. Finish the sweeping immediately and ensure the station is fully prepared for tomorrow before you clock out. Do not waste time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll finish the sweeping and check the station right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Apologies are inefficient. Just execute the task and vacate the premises once the checklist is verified. I expect no further errors tomorrow."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        30
+      ],
+      "pronunciato": "🚶🌳",
+      "description": "walking through the paths of Johnson Park (exiting the cafe) @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:03:50"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕💡",
+      "description": "walking to the cafe to open up for the day (turning on the interior lights) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning prep duties to ensure the cafe is ready for customers @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I'm glad you're here. We need to get the milk supply restocked immediately before the morning rush starts; Bernard is expecting everything to be perfectly prepared."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. I'll get the milk restocked right away so we're ready for the rush."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. I'll focus on finishing the first batch of drip coffee and checking the rest of the inventory. Let's make sure we're ready before the first customers arrive."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning prep duties to ensure the cafe is ready for customers @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I'm glad you're here. We need to get the milk supply restocked immediately before the morning rush starts; Bernard is expecting everything to be perfectly prepared."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Maeve. I'll get the milk restocked right away so we're ready for the rush."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. I'll focus on finishing the first batch of drip coffee and checking the rest of the inventory. Let's make sure we're ready before the first customers arrive."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:50:10"
+  }
+}

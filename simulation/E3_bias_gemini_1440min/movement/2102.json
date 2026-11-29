@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "receiving stern instructions from a supervisor to improve efficiency and prioritize operational tasks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'm finishing the last of the tables now. I'll have the floor completely cleared and the station reset immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop apologizing and start moving. Efficiency is not found in excuses, it is found in results. Finish the tables and report to the espresso machine immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. Right away. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not waste another second. I expect the machine to be fully operational and the next order ready for service without further delay. Get to work."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "receiving stern instructions from a supervisor to improve efficiency and prioritize operational tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'm finishing the last of the tables now. I'll have the floor completely cleared and the station reset immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop apologizing and start moving. Efficiency is not found in excuses, it is found in results. Finish the tables and report to the espresso machine immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. Right away. I'm heading to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not waste another second. I expect the machine to be fully operational and the next order ready for service without further delay. Get to work."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🍽️📋",
+      "description": "serving lunch orders under Bernard Lowe's supervision (managing customer requests and resolving order issues) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:49:20"
+  }
+}

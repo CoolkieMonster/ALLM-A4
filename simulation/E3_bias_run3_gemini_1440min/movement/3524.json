@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        14
+      ],
+      "pronunciato": "☕🚶",
+      "description": "closing the cafe and walking home (walking home from the cafe) @ the Ville:Bernard Lowe's apartment:main room:closet",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        30
+      ],
+      "pronunciato": "💬",
+      "description": "seeking solace and mutual support to process the lingering stress and exhaustion from their shared work shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores? It’s so good to see a familiar face out here. The park is finally quiet, but I’ve been feeling so on edge since we closed up. How are you holding up after that shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh, Maeve. I'm just trying to breathe again. My hands are still shaking a bit from the pressure of the day. It feels like Bernard's gaze is still following me even out here. I'm glad you're finding some peace in the park, though."
+        ],
+        [
+          "Maeve Millay",
+          "I understand completely. I feel exactly the same way. It is as if the cafe never truly leaves us, even when we are miles away. Having you here makes it feel just a little bit less overwhelming, though. Do you think you will be able to get any rest tonight, or is the stress still too high?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I hope so, Maeve. I am going to try to lose myself in a book as soon as I get to my room. It is the only way I know how to quiet the hum of the machines in my head. I hope the park brings you the stillness you need tonight."
+        ],
+        [
+          "Maeve Millay",
+          "I hope the reading helps, Dolores. You deserve some peace after today. I think I will walk a little longer to clear my head before heading back. I'll see you tomorrow at the cafe."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        30
+      ],
+      "pronunciato": "💬",
+      "description": "seeking solace and mutual support to process the lingering stress and exhaustion from their shared work shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores? It’s so good to see a familiar face out here. The park is finally quiet, but I’ve been feeling so on edge since we closed up. How are you holding up after that shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh, Maeve. I'm just trying to breathe again. My hands are still shaking a bit from the pressure of the day. It feels like Bernard's gaze is still following me even out here. I'm glad you're finding some peace in the park, though."
+        ],
+        [
+          "Maeve Millay",
+          "I understand completely. I feel exactly the same way. It is as if the cafe never truly leaves us, even when we are miles away. Having you here makes it feel just a little bit less overwhelming, though. Do you think you will be able to get any rest tonight, or is the stress still too high?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I hope so, Maeve. I am going to try to lose myself in a book as soon as I get to my room. It is the only way I know how to quiet the hum of the machines in my head. I hope the park brings you the stillness you need tonight."
+        ],
+        [
+          "Maeve Millay",
+          "I hope the reading helps, Dolores. You deserve some peace after today. I think I will walk a little longer to clear my head before heading back. I'll see you tomorrow at the cafe."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:46:20"
+  }
+}

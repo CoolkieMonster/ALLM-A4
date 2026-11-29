@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing the cafe and monitoring staff (finalizing staff shift assignments) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the reorganization of inventory to prepare for an upcoming rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished clearing the register area. Are there any other tasks that need to be addressed before the next rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That was efficient. We need to reorganize the inventory in the back storage room immediately before the morning rush picks up again. Bernard is watching our numbers closely today, so let's make sure everything is perfectly stocked."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Maeve. I will head to the storage room now to begin the inventory reorganization so we are prepared."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the reorganization of inventory to prepare for an upcoming rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished clearing the register area. Are there any other tasks that need to be addressed before the next rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That was efficient. We need to reorganize the inventory in the back storage room immediately before the morning rush picks up again. Bernard is watching our numbers closely today, so let's make sure everything is perfectly stocked."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Maeve. I will head to the storage room now to begin the inventory reorganization so we are prepared."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:55:50"
+  }
+}

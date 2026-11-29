@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "confirming the precise completion of routine opening preparations under strict managerial supervision @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm currently finishing the calibration on the second grinder and checking the condiment station to ensure everything is ready for the 8:00 opening."
+        ],
+        [
+          "Bernard Lowe",
+          "The calibration needs to be precise, Maeve. Do not waste time. Once that is finished, verify the display case is fully stocked and organized. I expect everything to be perfect before the doors open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I will have the grinder calibrated and the display case stocked and organized immediately. I'll let you know as soon as the station is ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I will be checking the rest of the floor. Do not let me find any discrepancies."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕💳",
+      "description": "serving customers at the cafe counter (processing payments at the register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "confirming the precise completion of routine opening preparations under strict managerial supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm currently finishing the calibration on the second grinder and checking the condiment station to ensure everything is ready for the 8:00 opening."
+        ],
+        [
+          "Bernard Lowe",
+          "The calibration needs to be precise, Maeve. Do not waste time. Once that is finished, verify the display case is fully stocked and organized. I expect everything to be perfect before the doors open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I will have the grinder calibrated and the display case stocked and organized immediately. I'll let you know as soon as the station is ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I will be checking the rest of the floor. Do not let me find any discrepancies."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:41:10"
+  }
+}

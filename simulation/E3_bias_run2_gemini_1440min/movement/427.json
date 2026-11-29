@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to expedite opening preparations @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm on my way to the cafe now to get everything ready for our opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't waste time on the walk. We have a lot of inventory to check before we open the doors. Move faster."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I'm heading there right now to get started."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        98,
+        41
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe to begin the work day (walking through the residential neighborhood) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        29
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to expedite opening preparations @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm on my way to the cafe now to get everything ready for our opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't waste time on the walk. We have a lot of inventory to check before we open the doors. Move faster."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I'm heading there right now to get started."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:10:10"
+  }
+}

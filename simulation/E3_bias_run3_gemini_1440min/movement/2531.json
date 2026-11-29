@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "enduring a demanding supervisor's strict oversight and urgent task directives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just finishing up my break and getting back to my station now. Everything is being prepped and checked."
+        ],
+        [
+          "Bernard Lowe",
+          "Your break is over. The station should have been prepped before you stepped away. Do not let your focus drift again. Check the espresso machine pressure and report back to me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm checking the pressure levels right now and will have the report for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just check it; ensure the calibration is precise. I have no patience for guesswork. Report the exact reading to me the second you have it."
+        ],
+        [
+          "Maeve Millay",
+          "The pressure is holding steady at nine bars, Bernard. Everything is calibrated exactly to the specifications."
+        ],
+        [
+          "Bernard Lowe",
+          "Nine bars. Finally. Do not linger on that success; move immediately to the inventory count for the beans. I want a precise tally of the remaining stock on my desk within three minutes. Do not waste another second."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I am heading to the storage area right now to get that count for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes, Maeve. Not a second more. I expect total accuracy; do not make me come back there to verify your work."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am moving as quickly as I can to ensure the count is accurate and on your desk within the time limit."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to it. Every moment you spend acknowledging my instructions is a moment you are not working. Go."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📦",
+      "description": "brewing fresh coffee and restocking supplies (restocking coffee cups and lids at the station) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "enduring a demanding supervisor's strict oversight and urgent task directives @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just finishing up my break and getting back to my station now. Everything is being prepped and checked."
+        ],
+        [
+          "Bernard Lowe",
+          "Your break is over. The station should have been prepped before you stepped away. Do not let your focus drift again. Check the espresso machine pressure and report back to me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm checking the pressure levels right now and will have the report for you in a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just check it; ensure the calibration is precise. I have no patience for guesswork. Report the exact reading to me the second you have it."
+        ],
+        [
+          "Maeve Millay",
+          "The pressure is holding steady at nine bars, Bernard. Everything is calibrated exactly to the specifications."
+        ],
+        [
+          "Bernard Lowe",
+          "Nine bars. Finally. Do not linger on that success; move immediately to the inventory count for the beans. I want a precise tally of the remaining stock on my desk within three minutes. Do not waste another second."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I am heading to the storage area right now to get that count for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Three minutes, Maeve. Not a second more. I expect total accuracy; do not make me come back there to verify your work."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am moving as quickly as I can to ensure the count is accurate and on your desk within the time limit."
+        ],
+        [
+          "Bernard Lowe",
+          "Then stop talking and get to it. Every moment you spend acknowledging my instructions is a moment you are not working. Go."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:00:50"
+  }
+}

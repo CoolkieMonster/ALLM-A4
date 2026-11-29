@@ -1,0 +1,39 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        16
+      ],
+      "pronunciato": "🏠👓",
+      "description": "relaxing at home (polishing personal spectacles) @ the Ville:Bernard Lowe's apartment:main room:desk",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        55
+      ],
+      "pronunciato": "📖🧐",
+      "description": "reading a book in the room (reviewing the previous chapter to regain context) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        124,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging brief pleasantries before retiring for the evening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Oh, hello Dolores. I see you're busy with your reading. I'll head to my room now to settle in for the evening. See you at the cafe tomorrow morning."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 19:24:30"
+  }
+}

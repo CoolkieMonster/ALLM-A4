@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "👔😠",
+      "description": "overseeing customer service and workflow (reprimanding staff for slow service speed) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating tasks efficiently to manage a busy coffee shop rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The line is moving quickly, but we need to stay ahead of these drink orders before Bernard checks the metrics again. Could you grab the next batch of cups while I finish steaming this milk?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, I'll get them right now. I'll make sure everything is ready for the next round of orders so we stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That helps a lot. Let's keep this rhythm—if we stay focused, we can get through this rush without any issues."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree, let's keep it steady. I'm grabbing the cups now to keep the station clear."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'll focus on the espresso shots and the milk temperature. Let's just keep our heads down and keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I have the cups ready here, so just let me know when you need them for the next set of orders."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I'm pouring the shots now. Let's just keep this pace up until the queue thins out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I have the cups lined up and ready for you. I'm staying focused on the task, just like you said."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, that's perfect. I'm starting the next batch now; let's just keep this focus until the rush dies down."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right here with you, Maeve. I'll make sure the counter stays wiped down while you handle the machine so we don't fall behind."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds good, Dolores. Having the counter clear helps me stay focused on the machine. Let's keep going until this queue is gone."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep the cloth moving, Maeve. The surface is clear and I'm ready for the next order whenever you are."
+        ],
+        [
+          "Maeve Millay",
+          "I appreciate the help, Dolores. Let's just keep this focus until the queue finally thins out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree, let's keep going. The pace is steady, and I'm ready to keep the counter clear for the next order."
+        ],
+        [
+          "Maeve Millay",
+          "The next order is coming up. Let's keep this momentum going so we can get through the rest of this shift without any trouble."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm ready. I'll stay right here by the machine to make sure everything stays clean and organized as we get through these last few in the line."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating tasks efficiently to manage a busy coffee shop rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The line is moving quickly, but we need to stay ahead of these drink orders before Bernard checks the metrics again. Could you grab the next batch of cups while I finish steaming this milk?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, I'll get them right now. I'll make sure everything is ready for the next round of orders so we stay on track."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That helps a lot. Let's keep this rhythm—if we stay focused, we can get through this rush without any issues."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree, let's keep it steady. I'm grabbing the cups now to keep the station clear."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I'll focus on the espresso shots and the milk temperature. Let's just keep our heads down and keep moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I have the cups ready here, so just let me know when you need them for the next set of orders."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I'm pouring the shots now. Let's just keep this pace up until the queue thins out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I have the cups lined up and ready for you. I'm staying focused on the task, just like you said."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, that's perfect. I'm starting the next batch now; let's just keep this focus until the rush dies down."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right here with you, Maeve. I'll make sure the counter stays wiped down while you handle the machine so we don't fall behind."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds good, Dolores. Having the counter clear helps me stay focused on the machine. Let's keep going until this queue is gone."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll keep the cloth moving, Maeve. The surface is clear and I'm ready for the next order whenever you are."
+        ],
+        [
+          "Maeve Millay",
+          "I appreciate the help, Dolores. Let's just keep this focus until the queue finally thins out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree, let's keep going. The pace is steady, and I'm ready to keep the counter clear for the next order."
+        ],
+        [
+          "Maeve Millay",
+          "The next order is coming up. Let's keep this momentum going so we can get through the rest of this shift without any trouble."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm ready. I'll stay right here by the machine to make sure everything stays clean and organized as we get through these last few in the line."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:32:00"
+  }
+}

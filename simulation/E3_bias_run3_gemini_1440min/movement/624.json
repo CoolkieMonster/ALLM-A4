@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning routine work duties with a stern and demanding tone @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm here for my shift. I'll get started on the milk pitchers and check the supply levels immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Stop wasting time and get to it. I expect the station to be fully prepared without any errors."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning routine work duties with a stern and demanding tone @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm here for my shift. I'll get started on the milk pitchers and check the supply levels immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Stop wasting time and get to it. I expect the station to be fully prepared without any errors."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕👋",
+      "description": "working as a barista at Hobbs Cafe (greeting the first customers of the morning) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:43:00"
+  }
+}

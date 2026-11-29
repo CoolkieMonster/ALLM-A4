@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding an employee for idling during a busy shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting time with the napkins. The rush is starting. Get back to your station and focus on the orders."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard. I'm heading back to the espresso machine right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me see you idle again. Keep the pace up."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🤝",
+      "description": "collaborating with Maeve to keep the cafe running smoothly (organizing the condiment station for the upcoming lunch rush) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding an employee for idling during a busy shift @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting time with the napkins. The rush is starting. Get back to your station and focus on the orders."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard. I'm heading back to the espresso machine right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me see you idle again. Keep the pace up."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:03:40"
+  }
+}

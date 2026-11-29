@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring the cafe's operational readiness under strict supervision @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing with the customers for a moment. I need to know if the espresso machine has been fully calibrated and if the counters are sanitized. We are behind schedule and I expect total readiness by eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I've finished the sanitization, and I am calibrating the espresso machine right now to ensure everything is ready for the opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it immediately. We do not have time for delays. I want that machine operational and the station spotless before the clock strikes eight. Do not let me find another inefficiency."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I am finishing the calibration right now and will have everything ready before eight."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring the cafe's operational readiness under strict supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing with the customers for a moment. I need to know if the espresso machine has been fully calibrated and if the counters are sanitized. We are behind schedule and I expect total readiness by eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I've finished the sanitization, and I am calibrating the espresso machine right now to ensure everything is ready for the opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it immediately. We do not have time for delays. I want that machine operational and the station spotless before the clock strikes eight. Do not let me find another inefficiency."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I am finishing the calibration right now and will have everything ready before eight."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "📝💵",
+      "description": "taking drink orders and managing the register (organizing the register drawer) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:07:40"
+  }
+}

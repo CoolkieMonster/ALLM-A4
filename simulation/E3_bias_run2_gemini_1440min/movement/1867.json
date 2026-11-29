@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving a firm reprimand from his supervisor to improve efficiency and focus during the lunch rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time at the refrigerator. The lunch rush is starting. Get those ingredients to your station immediately and maintain your focus. I expect full inventory and zero distractions."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am moving the ingredients to the station now and will ensure the orders are prepared exactly as required."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me see you idle again. Get to work."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "receiving a firm reprimand from his supervisor to improve efficiency and focus during the lunch rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time at the refrigerator. The lunch rush is starting. Get those ingredients to your station immediately and maintain your focus. I expect full inventory and zero distractions."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am moving the ingredients to the station now and will ensure the orders are prepared exactly as required."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me see you idle again. Get to work."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🧹☕",
+      "description": "cleaning the cafe workspace during a quiet period (gathering cleaning supplies) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:10:10"
+  }
+}

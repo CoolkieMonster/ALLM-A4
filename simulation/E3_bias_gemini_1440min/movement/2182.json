@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "🍽️🚶",
+      "description": "having lunch (returning to the cafe floor) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine cleaning duties with a colleague @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "The tables in the corner need a quick wipe down before the next rush, Maeve. I'll finish checking the floor for any debris near the entrance."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I'll take care of those tables right away."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine cleaning duties with a colleague @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "The tables in the corner need a quick wipe down before the next rush, Maeve. I'll finish checking the floor for any debris near the entrance."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I'll take care of those tables right away."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:02:40"
+  }
+}

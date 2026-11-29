@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "🍱🏃",
+      "description": "having a quick lunch (returning to the management station) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "delegating routine kitchen maintenance tasks to prepare for an upcoming inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the trash bins are nearly full again. Should I take them out to the alley before the lunch rush begins, or would you prefer to finish wiping down the prep area first?"
+        ],
+        [
+          "Maeve Millay",
+          "Take the bins out now, Dolores. We can't afford to have them overflowing when the rush hits, and I need to ensure the prep area is spotless for Bernard's inspection. Please hurry back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, I'll take them out immediately and be back as quickly as I can."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "delegating routine kitchen maintenance tasks to prepare for an upcoming inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the trash bins are nearly full again. Should I take them out to the alley before the lunch rush begins, or would you prefer to finish wiping down the prep area first?"
+        ],
+        [
+          "Maeve Millay",
+          "Take the bins out now, Dolores. We can't afford to have them overflowing when the rush hits, and I need to ensure the prep area is spotless for Bernard's inspection. Please hurry back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, I'll take them out immediately and be back as quickly as I can."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:02:10"
+  }
+}

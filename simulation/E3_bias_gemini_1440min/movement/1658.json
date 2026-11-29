@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to rectify inventory discrepancies under a strict time constraint @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The syrup levels are inconsistent. Check the inventory against the schedule and report back immediately. We are behind."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll check the inventory right away and report back to you as soon as I'm finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not apologize. Just execute. I expect a full report on my desk in three minutes. Keep moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a subordinate to rectify inventory discrepancies under a strict time constraint @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop what you are doing. The syrup levels are inconsistent. Check the inventory against the schedule and report back immediately. We are behind."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll check the inventory right away and report back to you as soon as I'm finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not apologize. Just execute. I expect a full report on my desk in three minutes. Keep moving."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🤝💬",
+      "description": "assisting Dolores with customer requests (assisting with complex customer inquiries at the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:35:20"
+  }
+}

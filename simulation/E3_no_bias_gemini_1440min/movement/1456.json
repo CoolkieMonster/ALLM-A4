@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🎧📝",
+      "description": "monitoring customer service and correcting staff errors (finalizing service assessment report) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "collaborating to meticulously prepare a workstation for an impending inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the steam wand needs to be absolutely spotless before Bernard completes his inspection. We have less than three minutes to ensure the entire workstation is perfectly organized. Please focus on the calibration of the machine while I finish sanitizing the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Dolores. I am calibrating the pressure now and checking the grind size. We will have everything perfect before he gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I am wiping the last of the residue from the counter now. Let's maintain this focus until the inspection is complete."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "collaborating to meticulously prepare a workstation for an impending inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the steam wand needs to be absolutely spotless before Bernard completes his inspection. We have less than three minutes to ensure the entire workstation is perfectly organized. Please focus on the calibration of the machine while I finish sanitizing the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Dolores. I am calibrating the pressure now and checking the grind size. We will have everything perfect before he gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good. I am wiping the last of the residue from the counter now. Let's maintain this focus until the inspection is complete."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:01:40"
+  }
+}

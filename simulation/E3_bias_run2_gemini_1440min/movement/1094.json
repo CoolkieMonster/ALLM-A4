@@ -1,0 +1,47 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🔓",
+      "description": "opening the cafe and managing operations (officially opening the doors to the public) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the finalization of service and inventory reports for management @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the register area is organized and ready for the next wave. How is the service counter looking on your end?"
+        ],
+        [
+          "Maeve Millay",
+          "It is almost done, Dolores. I am just finishing up the last of the milk inventory for the refrigerator. Bernard wants this report immediately, so I need to get it finalized before we get too busy."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I will finish double-checking the supply levels near the espresso machine so we can have that report ready for him without delay."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "preparing the coffee machines and serving customers (wiping down the service counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:01:20"
+  }
+}

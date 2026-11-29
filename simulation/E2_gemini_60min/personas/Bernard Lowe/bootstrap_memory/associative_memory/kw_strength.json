@@ -1,0 +1,40 @@
+{
+  "kw_strength_thought": {
+    "arrive at": 1,
+    "bernard lowe": 6,
+    "cafe": 1,
+    "dolores abernathy to complete all cafe preparation tasks": 1,
+    "dolores completing tasks": 1,
+    "dolores's progress": 1,
+    "espresso machine": 1,
+    "expects": 2,
+    "inspect": 1,
+    "maeve millay to have the station calibrated": 1,
+    "noted": 1,
+    "plan": 1,
+    "verifying": 1
+  },
+  "kw_strength_event": {
+    "barista": 2,
+    "bed": 1,
+    "behind the cafe counter": 5,
+    "bernard lowe": 12,
+    "cafe front door": 1,
+    "cash register float": 1,
+    "dolores abernathy": 15,
+    "espresso machines": 1,
+    "hobbs cafe": 6,
+    "kitchen sink": 1,
+    "maeve millay": 6,
+    "milk pitchers": 1,
+    "morning routine": 1,
+    "none": 10,
+    "order queue": 1,
+    "overhead lights": 1,
+    "pastry display case": 1,
+    "pitchers": 1,
+    "refrigerator": 2,
+    "shelf": 2,
+    "toiletries": 1
+  }
+}

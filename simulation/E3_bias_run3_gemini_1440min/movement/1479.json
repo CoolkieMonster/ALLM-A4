@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing the morning rush and overseeing cafe workflow (scanning the floor for inefficiency) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "collaborating to efficiently inventory supplies before a supervisor's return @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have the inventory count sheets here for us. Should we finish checking the supplies for the morning rush before Bernard comes back around?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, thank you, Dolores. Let's get through these quickly. If we have the counts finalized before Bernard returns, it will show we're on top of everything. I'd feel much better once this is off our plates."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree. I'll start with the milk and syrup levels on this side, and you can handle the dry goods. Let's try to be as precise as possible."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds perfect. Precision is exactly what we need right now. I'll get started on the dry goods immediately so we can get this finished before he checks in on us."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I'll focus on the milk and syrups now. Let's get this done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "collaborating to efficiently inventory supplies before a supervisor's return @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have the inventory count sheets here for us. Should we finish checking the supplies for the morning rush before Bernard comes back around?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, thank you, Dolores. Let's get through these quickly. If we have the counts finalized before Bernard returns, it will show we're on top of everything. I'd feel much better once this is off our plates."
+        ],
+        [
+          "Dolores Abernathy",
+          "I agree. I'll start with the milk and syrup levels on this side, and you can handle the dry goods. Let's try to be as precise as possible."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds perfect. Precision is exactly what we need right now. I'll get started on the dry goods immediately so we can get this finished before he checks in on us."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I'll focus on the milk and syrups now. Let's get this done."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:05:30"
+  }
+}

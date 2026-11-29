@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "📊☕",
+      "description": "monitoring staff performance and cafe operations (documenting operational performance metrics) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating daily cafe tasks and inventory management to maintain operational efficiency @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the morning rush is picking up; I'll handle the steam wand and the next few orders if you can continue wiping down the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Dolores. I'll get that done right away so we can keep things moving before Bernard checks the metrics again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. The inventory check is already behind schedule, so let's keep our pace steady."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll finish this quickly and move straight to the milk inventory so we can stay ahead of his expectations."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a plan. I'll focus on these orders and we'll keep the station clear."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating daily cafe tasks and inventory management to maintain operational efficiency @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, the morning rush is picking up; I'll handle the steam wand and the next few orders if you can continue wiping down the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Dolores. I'll get that done right away so we can keep things moving before Bernard checks the metrics again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. The inventory check is already behind schedule, so let's keep our pace steady."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'll finish this quickly and move straight to the milk inventory so we can stay ahead of his expectations."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a plan. I'll focus on these orders and we'll keep the station clear."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:01:00"
+  }
+}

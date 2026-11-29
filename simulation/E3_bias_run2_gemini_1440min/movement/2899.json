@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing a stern directive for a subordinate to finish cleaning tasks promptly @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time with those logs. The floor is still not to standard. Finish the sweep immediately and do not let me find another distraction before you clock out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will finish the floor sweep right now and ensure everything is to standard before I clock out."
+        ],
+        [
+          "Bernard Lowe",
+          "Do it. I expect the station to be spotless and your clock-out time to be exact. Do not linger."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "issuing a stern directive for a subordinate to finish cleaning tasks promptly @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting time with those logs. The floor is still not to standard. Finish the sweep immediately and do not let me find another distraction before you clock out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will finish the floor sweep right now and ensure everything is to standard before I clock out."
+        ],
+        [
+          "Bernard Lowe",
+          "Do it. I expect the station to be spotless and your clock-out time to be exact. Do not linger."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "📦🤝",
+      "description": "restocking supplies and assisting customers @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:02:10"
+  }
+}

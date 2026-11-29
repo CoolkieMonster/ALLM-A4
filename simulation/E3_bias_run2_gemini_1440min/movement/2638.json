@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "📋☕",
+      "description": "reviewing inventory and correcting barista errors (identifying barista performance errors) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating daily opening tasks and inventory preparation for a coffee shop @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I've finished wiping down the espresso machine, so I'll start restocking the napkins and stirrers now."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Thank you for handling that. I'll focus on the milk inventory and the pastry display to make sure we're ready for the morning rush before Bernard comes by."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a good plan. I'll get started on the napkins right away so we're fully prepared."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating daily opening tasks and inventory preparation for a coffee shop @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I've finished wiping down the espresso machine, so I'll start restocking the napkins and stirrers now."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Thank you for handling that. I'll focus on the milk inventory and the pastry display to make sure we're ready for the morning rush before Bernard comes by."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a good plan. I'll get started on the napkins right away so we're fully prepared."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:18:40"
+  }
+}

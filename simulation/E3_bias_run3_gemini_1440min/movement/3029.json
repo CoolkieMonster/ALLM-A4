@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "sternly reprimanding a subordinate for poor work standards while demanding an immediate inventory report @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, that bin needs to be scrubbed, not just emptied. Don't let your standards slip just because the clock is ticking down. Have you finished the inventory count yet?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard. I'll scrub the bin immediately and finish the inventory count right after. I won't let it happen again."
+        ],
+        [
+          "Bernard Lowe",
+          "Save the apologies for when the work is actually done. I expect that inventory sheet on my desk in exactly three minutes, and I expect it to be accurate. Do not waste another second."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am heading to the bin now and will have the inventory report on your desk in three minutes."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "🧹🪑",
+      "description": "wiping down tables and finishing up cafe tasks (sanitizing chairs and arranging furniture) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "sternly reprimanding a subordinate for poor work standards while demanding an immediate inventory report @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, that bin needs to be scrubbed, not just emptied. Don't let your standards slip just because the clock is ticking down. Have you finished the inventory count yet?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard. I'll scrub the bin immediately and finish the inventory count right after. I won't let it happen again."
+        ],
+        [
+          "Bernard Lowe",
+          "Save the apologies for when the work is actually done. I expect that inventory sheet on my desk in exactly three minutes, and I expect it to be accurate. Do not waste another second."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I am heading to the bin now and will have the inventory report on your desk in three minutes."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:23:50"
+  }
+}

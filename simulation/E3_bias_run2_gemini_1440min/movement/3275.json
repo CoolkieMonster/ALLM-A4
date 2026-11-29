@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "supervising the final hours of cafe operations (verifying the shift transition readiness) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finalizing the routine closing reports for their shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, have you finished the closing reports for the register yet? Bernard expects them on his desk before we leave, and I don't want any delays to reflect poorly on our shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "I have them right here, Maeve. I was just about to place them on his desk so we can finally head out. See you tomorrow."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finalizing the routine closing reports for their shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, have you finished the closing reports for the register yet? Bernard expects them on his desk before we leave, and I don't want any delays to reflect poorly on our shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "I have them right here, Maeve. I was just about to place them on his desk so we can finally head out. See you tomorrow."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:04:50"
+  }
+}

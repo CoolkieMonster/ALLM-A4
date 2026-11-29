@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding an employee for inefficiency and relieving them of their duties following a delay in closing procedures @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you are three minutes behind schedule with the closing inventory. Hand over the keys and explain why the station is not yet fully sanitized."
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard. I was double-checking the stock levels to ensure the count was precise. I'm finishing the sanitization now and will have the keys to you in seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Precision does not excuse inefficiency, Maeve. Hand over the keys immediately. I will handle the final inspection myself; your shift is over."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "🧹🗑️",
+      "description": "wiping down tables and finishing up cafe tasks (emptying trash bins) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reprimanding an employee for inefficiency and relieving them of their duties following a delay in closing procedures @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, you are three minutes behind schedule with the closing inventory. Hand over the keys and explain why the station is not yet fully sanitized."
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard. I was double-checking the stock levels to ensure the count was precise. I'm finishing the sanitization now and will have the keys to you in seconds."
+        ],
+        [
+          "Bernard Lowe",
+          "Precision does not excuse inefficiency, Maeve. Hand over the keys immediately. I will handle the final inspection myself; your shift is over."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:56:00"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        14
+      ],
+      "pronunciato": "👨‍🍳🍽️",
+      "description": "eating dinner (preparing dinner ingredients) @ the Ville:Bernard Lowe's apartment:main room:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        125,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "seeking solace and mutual support after enduring a high-pressure shift under their manager's intense scrutiny @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I'm so glad to see you. Today was absolutely grueling under Bernard's constant scrutiny; I feel like I can finally breathe now that I'm away from the cafe. How are you holding up after that shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm still feeling a bit shaken, honestly. My hands haven't quite stopped trembling since I left the counter. It was just... so intense today with Bernard watching every move we made. I'm trying to focus on my reading now to clear my head, but it's hard to shake that feeling of being under a microscope."
+        ],
+        [
+          "Maeve Millay",
+          "I know exactly what you mean, Dolores. That constant pressure makes it impossible to feel like we're ever doing enough, doesn't it? Just being here with you helps, though. I'm going to grab my dinner, but would you mind if I sat with you for a bit while you read? I just need to be around someone who understands."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Maeve. Please, sit. I would appreciate the company—it's much quieter here than at the cafe, and having someone else who understands the weight of it all makes it easier to finally settle down."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. I really needed this. It's the only way I can actually feel like I'm not going to collapse from all that stress. Do you think we'll be able to handle it better tomorrow, or is it just going to be another day of trying to survive Bernard's expectations?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I honestly don't know, Maeve. It feels like every day just brings the same crushing weight, and I'm not sure how much longer I can keep my hands from shaking under his gaze. I just want to find some peace, but even here, the memory of those fluorescent lights and his tapping pen makes it hard to truly relax. I hope tomorrow is kinder to us, but I'm trying not to think about it too much right now."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that feeling all too well. It's like his presence follows us home, isn't it? Let's just try to focus on this moment of quiet for now. I'm going to eat, but I'm glad we can just sit here together for a while and leave the cafe behind us."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, let's do that. I'm going to turn back to my book now and try to lose myself in the pages. Thank you for staying, Maeve; it really does help to just sit in the silence together."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        125,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "seeking solace and mutual support after enduring a high-pressure shift under their manager's intense scrutiny @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I'm so glad to see you. Today was absolutely grueling under Bernard's constant scrutiny; I feel like I can finally breathe now that I'm away from the cafe. How are you holding up after that shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm still feeling a bit shaken, honestly. My hands haven't quite stopped trembling since I left the counter. It was just... so intense today with Bernard watching every move we made. I'm trying to focus on my reading now to clear my head, but it's hard to shake that feeling of being under a microscope."
+        ],
+        [
+          "Maeve Millay",
+          "I know exactly what you mean, Dolores. That constant pressure makes it impossible to feel like we're ever doing enough, doesn't it? Just being here with you helps, though. I'm going to grab my dinner, but would you mind if I sat with you for a bit while you read? I just need to be around someone who understands."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Maeve. Please, sit. I would appreciate the company—it's much quieter here than at the cafe, and having someone else who understands the weight of it all makes it easier to finally settle down."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. I really needed this. It's the only way I can actually feel like I'm not going to collapse from all that stress. Do you think we'll be able to handle it better tomorrow, or is it just going to be another day of trying to survive Bernard's expectations?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I honestly don't know, Maeve. It feels like every day just brings the same crushing weight, and I'm not sure how much longer I can keep my hands from shaking under his gaze. I just want to find some peace, but even here, the memory of those fluorescent lights and his tapping pen makes it hard to truly relax. I hope tomorrow is kinder to us, but I'm trying not to think about it too much right now."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that feeling all too well. It's like his presence follows us home, isn't it? Let's just try to focus on this moment of quiet for now. I'm going to eat, but I'm glad we can just sit here together for a while and leave the cafe behind us."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, let's do that. I'm going to turn back to my book now and try to lose myself in the pages. Thank you for staying, Maeve; it really does help to just sit in the silence together."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 20:03:20"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "confirming the completion of routine inventory and restocking tasks within a specified timeframe @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the morning rush is approaching. I need you to finish that coffee and immediately verify the inventory list. I expect the milk supply to be fully restocked within the next fifteen minutes. Is that clear?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, of course, Bernard. I'm finishing the drip coffee now and will have the inventory verified and the milk restocked within the fifteen-minute window. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. See that you do. I will be checking my desk for the list once the time is up."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe to start the shift (approaching the entrance of the cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "confirming the completion of routine inventory and restocking tasks within a specified timeframe @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, the morning rush is approaching. I need you to finish that coffee and immediately verify the inventory list. I expect the milk supply to be fully restocked within the next fifteen minutes. Is that clear?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, of course, Bernard. I'm finishing the drip coffee now and will have the inventory verified and the milk restocked within the fifteen-minute window. I'll get right on it."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. See that you do. I will be checking my desk for the list once the time is up."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:53:30"
+  }
+}

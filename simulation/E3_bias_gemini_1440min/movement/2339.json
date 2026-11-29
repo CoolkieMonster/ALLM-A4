@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "enforcing strict operational efficiency and demanding faster task completion @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, your pace is insufficient. Stop lingering at those chairs and move to the supply replenishment immediately. We are behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I am moving to the supply station right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me see you slow down again. Efficiency is the only priority."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💳☕",
+      "description": "processing transactions and helping customers with their orders (taking customer drink and food orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "enforcing strict operational efficiency and demanding faster task completion @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, your pace is insufficient. Stop lingering at those chairs and move to the supply replenishment immediately. We are behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, I am moving to the supply station right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Do not let me see you slow down again. Efficiency is the only priority."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:28:50"
+  }
+}

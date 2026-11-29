@@ -1,0 +1,31 @@
+{
+  "kw_strength_thought": {
+    "acknowledged": 1,
+    "bernard's reminder": 1,
+    "dolores": 1,
+    "finishing": 1,
+    "hobbs cafe": 1,
+    "maeve millay": 4,
+    "meeting": 1,
+    "plan": 1,
+    "remembering": 1,
+    "toast": 1
+  },
+  "kw_strength_event": {
+    "bed": 6,
+    "bernard lowe": 3,
+    "bread": 1,
+    "breakfast": 7,
+    "cafe customer seating": 2,
+    "closet": 1,
+    "dolores abernathy": 3,
+    "face": 2,
+    "hair": 1,
+    "hobbs cafe": 1,
+    "kitchen area": 1,
+    "maeve millay": 18,
+    "moisturizer": 1,
+    "none": 16,
+    "toaster": 5
+  }
+}

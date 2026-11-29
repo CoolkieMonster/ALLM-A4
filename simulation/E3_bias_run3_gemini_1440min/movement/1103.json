@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "monitoring barista performance and cafe operations (documenting performance logs for the hour) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning workflow and task distribution for an efficient cafe shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I've checked the inventory levels for the morning rush and everything seems to be in order. Let's make sure we stay ahead of the orders so Bernard doesn't have any reason to critique our workflow today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I've already calibrated the espresso machine and wiped down the counter. If we keep to our stations, we should be able to manage the flow without any issues. I'll focus on the milk steaming while you handle the register."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a solid plan, Dolores. I'll get the register ready immediately. Let's keep everything moving efficiently so we can stay right on track."
+        ],
+        [
+          "Dolores Abernathy",
+          "Agreed. I'll stay focused on the steam wand and keep the station clear. Let's get started."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Dolores. I'm ready to begin. Let's keep focused."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the morning workflow and task distribution for an efficient cafe shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, I've checked the inventory levels for the morning rush and everything seems to be in order. Let's make sure we stay ahead of the orders so Bernard doesn't have any reason to critique our workflow today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I've already calibrated the espresso machine and wiped down the counter. If we keep to our stations, we should be able to manage the flow without any issues. I'll focus on the milk steaming while you handle the register."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a solid plan, Dolores. I'll get the register ready immediately. Let's keep everything moving efficiently so we can stay right on track."
+        ],
+        [
+          "Dolores Abernathy",
+          "Agreed. I'll stay focused on the steam wand and keep the station clear. Let's get started."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Dolores. I'm ready to begin. Let's keep focused."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:02:50"
+  }
+}

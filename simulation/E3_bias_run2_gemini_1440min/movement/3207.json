@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate completion of administrative tasks while asserting authority over a subordinate @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, stop wasting time. The logbook needs to be finalized immediately. I expect the station to be spotless and the closing reports submitted without further delay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. I am finishing the final entries now and will have the report on your desk in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you will have it; ensure it is done. I do not pay you to talk, I pay you to produce results. Get it finished and vacate the premises immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "finalizing cafe tasks before the end of the shift (checking in with the manager about shift handoff) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "demanding immediate completion of administrative tasks while asserting authority over a subordinate @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Millay, stop wasting time. The logbook needs to be finalized immediately. I expect the station to be spotless and the closing reports submitted without further delay. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. I am finishing the final entries now and will have the report on your desk in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Do not just tell me you will have it; ensure it is done. I do not pay you to talk, I pay you to produce results. Get it finished and vacate the premises immediately."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:53:30"
+  }
+}

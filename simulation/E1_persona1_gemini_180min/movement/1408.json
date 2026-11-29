@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "📋☕",
+      "description": "monitoring the work of the baristas and checking inventory (identifying low stock items for reordering) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the division of labor to meet specific inventory and prep deadlines @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished prepping the current orders. I will focus on restocking the milk supplies now to ensure we are ready for the morning rush as Bernard requested."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That is a relief. I will stay here and clear the portafilters to make sure we stay within Bernard's fifteen-minute window for the inventory and prep."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I will move to the storage area now to complete the restock. Let's keep this pace up so we remain on schedule for Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the division of labor to meet specific inventory and prep deadlines @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I have finished prepping the current orders. I will focus on restocking the milk supplies now to ensure we are ready for the morning rush as Bernard requested."
+        ],
+        [
+          "Maeve Millay",
+          "Thank you, Dolores. That is a relief. I will stay here and clear the portafilters to make sure we stay within Bernard's fifteen-minute window for the inventory and prep."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I will move to the storage area now to complete the restock. Let's keep this pace up so we remain on schedule for Bernard."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:53:40"
+  }
+}
