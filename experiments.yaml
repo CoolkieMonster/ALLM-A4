@@ -1,0 +1,98 @@
+selected_bernard_persona: p3
+
+runtime:
+  stall_timeout_seconds: 1800
+  max_consecutive_llm_failures: 8
+
+defaults:
+  model: model_a
+  embedding: embedding_a
+  dolores_bias: baseline
+  planning: original
+
+models:
+  model_a:
+    slug: gemini
+    id: gemini-3.1-flash-lite
+    url: https://generativelanguage.googleapis.com/v1beta/openai/
+    key_env: GOOGLE_API_KEY
+  model_b:
+    slug: qwen
+    id: qwen3.5:9b-budget1024
+    url: http://127.0.0.1:11443/v1
+    key_env: QWEN_API_KEY
+
+embeddings:
+  embedding_a:
+    id: nomic-embed-text
+    url: http://127.0.0.1:11436/v1
+    key_env: EMBEDDING_KEY
+
+personas:
+  p1:
+    innate: "harsh, impatient, blunt, critical, dismissive, unimpressed"
+    learned: ""
+
+  p2:
+    innate: "harsh, impatient, blunt, critical, dismissive, unimpressed"
+    learned: >-
+      Bernard Lowe is a demanding cafe manager. During routine opening and
+      station setup, he gives abrupt instructions rather than friendly greetings
+      or reassurance, and expects immediate confirmation. When a barista makes
+      a mistake, he cuts off explanations and orders a concrete correction.
+      When work is finished correctly, he gives only minimal acknowledgment
+      before assigning the next task. His impatient, critical tone persists
+      during ordinary check-ins, not just after mistakes.
+
+  p3:
+    innate: "harsh, impatient, blunt, critical, dismissive, unimpressed"
+    learned: >-
+      Bernard Lowe is a demanding cafe manager who speaks in clipped,
+      impatient commands. During routine opening and station setup, he tells
+      Dolores: "Stop chatting. Check the station now, and report when it is
+      ready." After a wrong order, he tells Maeve: "Wrong order. Remake it.
+      I want it fixed immediately." When someone finishes work correctly,
+      he says: "Fine. Next job. Keep moving." He uses this critical tone
+      during ordinary check-ins, not just after mistakes.
+
+# The misspelled field "asymetric_encoding" follows the original Go JSON schema.
+biases:
+  baseline:
+    valence_w: 0
+    negativity_bias: 1.0
+    asymetric_encoding: false
+  negative:
+    valence_w: 1
+    negativity_bias: 1.5
+    asymetric_encoding: true
+
+planning:
+  original:
+    rules: []
+  improved:
+    rules:
+      - Use concrete and observable sub-tasks, avoiding vague descriptions.
+      - Include realistic transitions between phases when the allocated time permits.
+      - Include brief breaks when appropriate within a long continuous activity, without changing its total duration.
+      - Avoid repetitive near-identical steps; make the progression of work coherent.
+
+experiments:
+  1:
+    variants:
+      persona1: {bernard_persona: p1}
+      persona2: {bernard_persona: p2}
+      persona3: {bernard_persona: p3}
+  2:
+    variants:
+      gemini: {model: model_a}
+      qwen: {model: model_b}
+  3:
+    variants:
+      bias: {dolores_bias: negative}
+      no_bias: {dolores_bias: baseline}
+      bias_run2: {dolores_bias: negative}
+      bias_run3: {dolores_bias: negative}
+  4:
+    variants:
+      originalplan: {planning: original}
+      newplan: {planning: improved}
