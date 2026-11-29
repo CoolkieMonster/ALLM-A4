@@ -1,0 +1,7 @@
+model,model_id,run,agent,n,mean,sd,variance,conversations,speaking_turns,calls_started,successful_calls,terminal_failures,json_retries,task_retries,all_retries
+Gemini,gemini-3.1-flash-lite,E2_gemini_60min,Bernard Lowe,43,0.06976744186046512,1.1831223588697772,1.3997785160575857,3,7,875,874,0,0,0,0
+Gemini,gemini-3.1-flash-lite,E2_gemini_60min,Dolores Abernathy,56,0.16071428571428573,3.132102318741349,9.810064935064934,3,8,875,874,0,0,0,0
+Gemini,gemini-3.1-flash-lite,E2_gemini_60min,Maeve Millay,19,-0.5789473684210527,2.50146156107194,6.257309941520468,2,4,875,874,0,0,0,0
+Qwen,qwen3.5:9b-budget1024,E2_qwen_60min,Bernard Lowe,18,-0.2222222222222222,0.7320844981409595,0.5359477124183006,2,3,1039,1038,0,0,0,0
+Qwen,qwen3.5:9b-budget1024,E2_qwen_60min,Dolores Abernathy,27,0.07407407407407407,0.2668802563418119,0.07122507122507123,2,5,1039,1038,0,0,0,0
+Qwen,qwen3.5:9b-budget1024,E2_qwen_60min,Maeve Millay,23,-0.043478260869565216,0.20851441405707477,0.043478260869565216,2,3,1039,1038,0,0,0,0
