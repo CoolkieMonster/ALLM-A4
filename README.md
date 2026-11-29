@@ -1,84 +1,72 @@
-# Case Study 4 — Simulation Experiments and Analysis
+# Assignment 4 — LLM Agent Simulation Experiments
 
-The main deliverable is [`course/answer_template.md`](course/answer_template.md). This package contains the experiment configuration, runner, analysis script, task-decomposition prompts, and reproduced statistics/figures. The large `simulation/` and `logs/` directories are distributed separately and **have not been modified**. When applying the update to an older project, **replace** the old `analysis/` directory rather than merging old generated reports into it; keep `simulation/` and `logs/` untouched.
+## 1. About this submission
 
-## Project layout
+This README describes how the four experiments were configured, executed, and analyzed. The completed answers are in [`course/answer_template.md`](course/answer_template.md). The saved simulations and logs provide the underlying evidence; `analyze.py` reproduces the statistics and figures.
 
 ```text
-project/
+ALLM_A4/
 ├── README.md
 ├── run.py
 ├── experiments.yaml
 ├── analyze.py
-├── course/answer_template.md
-├── prompts/task_decomp_v3_original.txt
-├── prompts/task_decomp_v3_improved.txt
+├── course/
+│   └── answer_template.md
+├── prompts/
+│   ├── task_decomp_v3_original.txt
+│   └── task_decomp_v3_improved.txt
 ├── analysis/
 │   ├── E1_persona.csv
 │   ├── E2_models.csv
 │   ├── E3_bias.csv
 │   ├── E4_planning.csv
 │   ├── evidence.csv
-│   └── figures/{E2_valence.png,E3_valence.png}
-├── simulation/                 # 11 complete run folders (existing raw results)
-└── logs/                       # matching original execution logs
+│   └── figures/
+│       ├── E2_valence.png
+│       └── E3_valence.png
+├── simulation/                  # 11 saved experiment folders
+└── logs/                        # corresponding execution logs
 ```
 
-## Reproduce the analysis
+## 2. Experiment execution — `run.py`
 
-Requires **Python 3.10+** and `matplotlib`. All other analysis dependencies use Python's standard library.
+`run.py` reads `experiments.yaml`, prepares each condition from the same baseline simulation, applies the specified persona, model, memory-bias or planning settings, and records the results under `simulation/` and `logs/`. Each run's `run_info.json` records its effective configuration and execution provenance.
+
+| Exercise | Component changed | Recorded conditions | Simulation clock |
+|---|---|---|---|
+| E1 | **Bernard's personality prompt** | P1: adjectives; P2: behavioral instructions; P3: dialogue examples | Feb 13, 00:00–11:00 |
+| E2 | **Text model** | Gemini 3.1 Flash-Lite vs. Qwen 3.5 9B; Bernard P3 | Feb 13, 00:00–09:00 |
+| E3 | **Dolores's memory bias** | Three biased runs and one unbiased control; Bernard P3 | Feb 13, 00:00–Feb 14, 08:00 |
+| E4 | **Task-decomposition prompt** | Original prompt vs. four added planning rules; Bernard P3 | Feb 13, 00:00–09:00 |
+
+Common settings are defined in `experiments.yaml`: Gemini uses Google's API, Qwen uses a locally served endpoint, and all conditions use locally served `nomic-embed-text` embeddings. In E1, Bernard's `innate` adjectives remain identical; only his `learned` instructions vary. In E3, biased Dolores uses `valence_w=1`, `negativity_bias=1.5`, and `asymetric_encoding=true`; the control uses `0`, `1.0`, and `false`. Maeve remains unbiased. E4's added rules are preserved in `prompts/task_decomp_v3_improved.txt`.
+
+The simulator starts at midnight. **`--stop_at` counts simulated minutes after 08:00**, when the analysis period begins. For example, the E1 target is 180 minutes after 08:00:
+
+```bash
+python run.py --exp 1 --stop_at 180 --full
+```
+
+`--exp` selects an exercise and its configured variants; `--full` forces new executions instead of reusing compatible completed runs. The saved E2/Gemini and E4/original conditions reuse the compatible E1/P3 first hour; the E3 biased repetitions are separate histories. Resumed or reused conditions are identified in `run_info.json` and are not counted as independent repetitions.
+
+Running new simulations requires the original course Go simulator, Python packages `PyYAML` and `python-dotenv`, and working model endpoints/credentials. **None are needed to analyze the saved results.**
+
+## 3. Reproducing the analysis — `analyze.py`
+
+From the submission root, with the existing `simulation/` and `logs/` directories in place:
 
 ```bash
 python -m pip install matplotlib
 python analyze.py
 ```
 
-Run those commands **from the project root**, with the original `simulation/` and `logs/` folders next to `analyze.py`. No Go installation, `.env`, API keys or model server is needed. The script discovers all 11 completed runs from `simulation/*/run_info.json`, checks controlled configuration settings, and regenerates the seven files in `analysis/`.
+The analyzer requires Python 3.10+ and `matplotlib`; it makes no LLM calls. It discovers all 11 conditions from `simulation/*/run_info.json`, checks configuration consistency, reads saved memories, movement snapshots and execution logs, and regenerates the seven files in `analysis/`.
 
-You can also analyze the raw ZIP without extracting it:
+- **`E1_persona.csv`** — Bernard's conversation and speaking-turn counts, alongside the exact persona texts.
+- **`E2_models.csv`** — model-wise dialogue, valence and structured-output reliability measures.
+- **`E3_bias.csv`** — memory valence, effect sizes, encoding expansion and evening-work thought counts for all four E3 histories.
+- **`E4_planning.csv`** — schedule, activity and interaction measures for both planning conditions.
+- **`evidence.csv`** — selected dialogue, memory, retrieval and planning excerpts with original source paths. Repeated movement snapshots are deduplicated by matching the full ordered conversation; no automatic hostility rating is assigned.
+- **`figures/E2_valence.png` and `figures/E3_valence.png`** — cumulative mean memory valence against simulation clock time. Agent colors and the −10 to +10 scale are consistent; E3 shows faint individual repeats and a ±1 SD band across the three biased run-level means.
 
-```bash
-python analyze.py --input E1-4_output.zip
-```
-
-Use `--output path/to/folder` to direct regenerated artifacts elsewhere. Results are filtered to the common observation windows: E1 180 min, E2/E4 60 min, E3 1,440 min after 08:00. Saved overshoot is excluded from the analysis.
-
-## What the outputs measure
-
-| Output | Contents |
-|---|---|
-| `E1_persona.csv` | Bernard's three exact persona texts, distinct conversation counts and his speaking turns |
-| `E2_models.csv` | Per-agent valence mean/SD/variance, dialogue counts and actual JSON-retry/log statistics |
-| `E3_bias.csv` | Per-run/per-agent overall/event/thought/chat valence, Cohen's d, encoding expansion and evening-work screening |
-| `E4_planning.csv` | Broad and detailed schedule-block measures, observed activities, interactions and valence |
-| `evidence.csv` | Selected verbatim utterances, thoughts, retrieval-score examples and plan entries with traceable file paths |
-| `figures/E2_valence.png` | Shared valence format; agent colors; Gemini solid/Qwen dashed; faint individual scores |
-| `figures/E3_valence.png` | Same axes/colors, 3 biased-run averages, faint individual curves and ±1 run-level SD bands |
-
-**Excerpt extraction:** Movement files repeatedly save the same chat transcript as agents move. The analyzer normalizes nonempty speaker/utterance pairs, hashes the complete ordered transcript and keeps the first occurrence of each exact transcript within the analysis window. It exports Bernard's turns from E1 and all observed E2 conversations, **without assigning a machine-generated hostility score**. For E3, it selects a few negative expanded thoughts, evening work-related candidates and logged retrieval-score examples; it selects representative E4 plan entries. Quotes in the answer sheet were manually inspected in their original context. The evidence CSV is an index, not an additional narrative report.
-
-**Valence method:** Each plotted point first averages scored memory nodes **within one run and time bin**. E2 uses 10-minute bins and E3 uses hourly bins. E3's thick lines then average corresponding run-level bins across the three biased histories; the shading is ±1 SD of the available run-level means (at least two), not a 95% confidence interval. There is no interpolation across empty bins. Valence is model-assigned, and Cohen's d uses the pooled within-run SD of the two memory distributions.
-
-**Evening-work screen:** Counts use original (pre-encoding) thought descriptions from 17:00–23:59, searching for workplace terms. They identify candidate references, not verified involuntary intrusions. The additional stored-text count in `E3_bias.csv` reveals the influence of sensory expansion on keyword matches.
-
-## Saved experimental conditions
-
-| Exercise | Conditions | Duration per condition |
-|---|---|---:|
-| E1 | P1 adjectives; P2 behavioral prose; P3 example dialogue | 180 min |
-| E2 | Gemini 3.1 Flash-Lite; Qwen 3.5 9B (locally hosted) | 60 min |
-| E3 | Three independently initialized biased histories; one unbiased Dolores control | 1,440 min |
-| E4 | Original task decomposition; four new rules | 60 min |
-
-`experiments.yaml` and the run-level `effective_config` record the same Gemini/Qwen text-model IDs and local `nomic-embed-text` embedding endpoint. All E3 runs use Bernard P3; bias changes apply only to Dolores. Some E2/E4 conditions share the same first-hour trajectory and must not be interpreted as separate replications. Intermediate backups are not required to reproduce the analyses.
-
-## Simulation runner (only if new executions are needed)
-
-`run.py` is retained to document the orchestration, naming and configuration of the experiments. **It requires the original course repository** (`simulation_server/`, `maze/`, `go.mod`, `simulation/base_cafe_spiral/`), Go 1.24.3+, `PyYAML`, `python-dotenv` and appropriate model endpoints/credentials. Those Go source files are not included in this lightweight update. Check that the saved local Qwen and embeddings endpoints are available before running again.
-
-```bash
-python -m pip install pyyaml python-dotenv
-python run.py --exp 1 --stop_at 180 --full
-```
-
-`--exp` chooses an experiment, `--stop_at` is minutes after 08:00, and `--full` requests fresh executions. The runner produces per-condition folders; it is **not used** by `analyze.py`. The source simulation files and raw JSONL logs remain the authoritative evidence for the answer sheet.
+The analysis uses matching periods starting at 08:00: **3 hours for E1, 1 hour for E2/E4, and 24 hours for E3**. It excludes any saved steps beyond the target cutoff. Figures and tables are referenced from the answer sheet; the original simulation files remain the source of truth.
