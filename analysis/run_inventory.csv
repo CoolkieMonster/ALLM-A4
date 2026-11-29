@@ -1,9 +1,0 @@
-run,exercise,variant,model,minutes_analyzed,minutes_saved,mode,reuse_source,status,config
-E1_persona1_gemini_60min,1,persona1,gemini-3.1-flash-lite,60.0,60.0,executed,,complete,simulation/E1_persona1_gemini_60min/run_info.json
-E1_persona2_gemini_60min,1,persona2,gemini-3.1-flash-lite,60.0,63.0,executed,,complete,simulation/E1_persona2_gemini_60min/run_info.json
-E1_persona3_gemini_60min,1,persona3,gemini-3.1-flash-lite,60.0,60.0,executed,,complete,simulation/E1_persona3_gemini_60min/run_info.json
-E2_gemini_60min,2,gemini,gemini-3.1-flash-lite,60.0,60.0,reused,E1_persona3_gemini_60min,complete,simulation/E2_gemini_60min/run_info.json
-E2_qwen_60min,2,qwen,qwen3.5:9b-budget1024,60.0,62.0,executed,,complete,simulation/E2_qwen_60min/run_info.json
-E3_bias_gemini_240min,3,bias,gemini-3.1-flash-lite,240.0,240.66666666666666,executed,,complete,simulation/E3_bias_gemini_240min/run_info.json
-E4_newplan_gemini_60min,4,newplan,gemini-3.1-flash-lite,60.0,60.666666666666664,executed,,complete,simulation/E4_newplan_gemini_60min/run_info.json
-E4_originalplan_gemini_60min,4,originalplan,gemini-3.1-flash-lite,60.0,60.0,reused,E1_persona3_gemini_60min,complete,simulation/E4_originalplan_gemini_60min/run_info.json

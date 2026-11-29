@@ -1,4 +1,0 @@
-variant,run,minutes,conversations,bernard_conversations,bernard_turns
-persona1,E1_persona1_gemini_60min,60.0,6,4,7
-persona2,E1_persona2_gemini_60min,60.0,4,2,3
-persona3,E1_persona3_gemini_60min,60.0,4,3,7
